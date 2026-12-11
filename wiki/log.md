@@ -28,3 +28,4 @@
 - 2026-12-11: Hail Damage posted and verified live. Service Areas hub markup handed over (Census and NOAA comparison tables).
 - 2026-12-11: Service Areas posted and verified live. Normal, IL markup handed over (permit wording kept at 'check with the Inspections Department'; historic-district roof review stated as unverified).
 - 2026-12-11: Normal posted and verified live. Hudson, IL markup handed over.
+- 2026-12-11: Hudson posted and verified live. Clinton, IL markup handed over.

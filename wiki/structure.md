@@ -114,8 +114,8 @@ Page markup lives in `pages/NN-slug.html`; schema files are built by `scripts/bu
 | 5 | Hail Damage and Insurance Claims | /services/hail-damage/ | posted, verified live 2026-12-11 |
 | 6 | Service Areas (hub) | /service-areas/ | posted, verified live 2026-12-11 |
 | 7 | Normal, IL | /service-areas/normal-il/ | posted, verified live 2026-12-11 |
-| 8 | Hudson, IL | /service-areas/hudson-il/ | markup handed to owner 2026-12-11 |
-| 9 | Clinton, IL | /service-areas/clinton-il/ | |
+| 8 | Hudson, IL | /service-areas/hudson-il/ | posted, verified live 2026-12-11 |
+| 9 | Clinton, IL | /service-areas/clinton-il/ | markup handed to owner 2026-12-11 |
 | 10 | Pontiac, IL | /service-areas/pontiac-il/ | |
 | 11 | Roof Permits and Roofer Licenses | /roof-permits-licenses/ | |
 | 12 | About | /about/ | |
