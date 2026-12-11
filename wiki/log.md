@@ -32,3 +32,4 @@
 - 2026-12-11: Clinton posted and verified live. Pontiac, IL markup handed over (TIF roof grant, ice shield design criteria).
 - 2026-12-11: Pontiac posted and verified live. Roof Permits and Roofer Licenses markup handed over (five-town permit table; license, contract and payment points from the IDFPR brochure).
 - 2026-12-11: Permits page posted and verified live. About markup handed over (modelled on Metairie's About; no team, years, numbers, reviews or prices).
+- 2026-12-11: About posted and verified live. Contact markup handed over with Fluent Forms build steps (7 fields, 4-option dropdown, button 'Request My Free Estimate', matching Metairie); shortcode id left as X for the owner to set.

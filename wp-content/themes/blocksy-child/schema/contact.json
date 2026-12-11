@@ -1,0 +1,100 @@
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "RoofingContractor",
+   "@id": "{{HOME}}/#business",
+   "name": "Bloomington Roofing",
+   "url": "{{HOME}}/",
+   "description": "Bloomington Roofing is a residential roofing contractor serving homes in Bloomington, IL and nearby towns, including Normal, Hudson, Clinton and Pontiac.",
+   "areaServed": [
+    {
+     "@type": "Place",
+     "name": "Bloomington, IL",
+     "containedInPlace": {
+      "@type": "AdministrativeArea",
+      "name": "McLean County, IL"
+     }
+    },
+    {
+     "@type": "Place",
+     "name": "Normal, IL",
+     "containedInPlace": {
+      "@type": "AdministrativeArea",
+      "name": "McLean County, IL"
+     }
+    },
+    {
+     "@type": "Place",
+     "name": "Hudson, IL",
+     "containedInPlace": {
+      "@type": "AdministrativeArea",
+      "name": "McLean County, IL"
+     }
+    },
+    {
+     "@type": "Place",
+     "name": "Clinton, IL",
+     "containedInPlace": {
+      "@type": "AdministrativeArea",
+      "name": "DeWitt County, IL"
+     }
+    },
+    {
+     "@type": "Place",
+     "name": "Pontiac, IL",
+     "containedInPlace": {
+      "@type": "AdministrativeArea",
+      "name": "Livingston County, IL"
+     }
+    }
+   ]
+  },
+  {
+   "@type": "WebSite",
+   "@id": "{{HOME}}/#website",
+   "url": "{{HOME}}/",
+   "name": "Bloomington Roofing",
+   "inLanguage": "en-US",
+   "publisher": {
+    "@id": "{{HOME}}/#business"
+   }
+  },
+  {
+   "@type": "ContactPage",
+   "@id": "{{HOME}}/contact/#webpage",
+   "url": "{{HOME}}/contact/",
+   "name": "Schedule a Free Roof Estimate in Bloomington, IL",
+   "headline": "Schedule a Free Roof Estimate in Bloomington, IL",
+   "description": "To schedule a free roof estimate in Bloomington, IL, call Bloomington Roofing or send the short form, and we reply within one business day.",
+   "inLanguage": "en-US",
+   "isPartOf": {
+    "@id": "{{HOME}}/#website"
+   },
+   "about": {
+    "@id": "{{HOME}}/#business"
+   },
+   "breadcrumb": {
+    "@id": "{{HOME}}/contact/#breadcrumb"
+   }
+  },
+  {
+   "@type": "BreadcrumbList",
+   "@id": "{{HOME}}/contact/#breadcrumb",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Home",
+     "item": "{{HOME}}/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "Schedule a Free Roof Estimate in Bloomington, IL",
+     "item": "{{HOME}}/contact/"
+    }
+   ]
+  }
+ ]
+}
