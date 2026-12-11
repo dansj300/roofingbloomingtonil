@@ -34,3 +34,4 @@
 - 2026-12-11: Permits page posted and verified live. About markup handed over (modelled on Metairie's About; no team, years, numbers, reviews or prices).
 - 2026-12-11: About posted and verified live. Contact markup handed over with Fluent Forms build steps (7 fields, 4-option dropdown, button 'Request My Free Estimate', matching Metairie); shortcode id left as X for the owner to set.
 - 2026-12-11: Contact posted; live check: shortcode shows as raw text with id X, Fluent Forms plugin file 404 (not installed). Fix steps sent to owner. FAQ markup handed over (14 questions, FAQPage schema).
+- 2026-12-11: Form fixed by owner; verified live (name, phone, email, address, town, 4-option dropdown, message; button reads 'Submit Form'). FAQ posted and verified (FAQPage schema). Privacy Policy markup handed over.
