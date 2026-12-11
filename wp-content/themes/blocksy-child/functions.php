@@ -243,6 +243,10 @@ add_filter( 'wp_sitemaps_add_provider', 'br_sitemap_providers', 10, 2 );
 
 // Anything that is not one of the pages (blog posts, author, category and date archives) goes to the home page.
 function br_pages_only() {
+	// Never redirect the front page itself: before a static front page is set, it is also is_home(), and would loop.
+	if ( is_front_page() ) {
+		return;
+	}
 	if ( is_author() || is_category() || is_tag() || is_date() || is_home() || is_singular( 'post' ) || is_attachment() ) {
 		wp_safe_redirect( home_url( '/' ), 301 );
 		exit;
