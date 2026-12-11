@@ -1,0 +1,20 @@
+# Secrets never go to GitHub
+.env
+.env.*
+
+# Zip files
+*.zip
+
+# Deploy script's local memory of what was last uploaded
+.deploy-manifest
+
+# OS junk
+.DS_Store
+._*
+.Spotlight-V100
+.Trashes
+Thumbs.db
+desktop.ini
+
+# Owner's photo originals (compressed copies go into the theme)
+Roofing Pics/

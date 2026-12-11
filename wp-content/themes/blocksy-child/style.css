@@ -1,0 +1,16 @@
+/*
+Theme Name: Bloomington Roofing
+Template: blocksy
+Description: Child theme for Bloomington Roofing, a residential roofing contractor in Bloomington, Illinois. All site customization lives here so Blocksy can update safely.
+Version: 1.0
+Text Domain: blocksy-child
+*/
+
+/* Brand colors. PLACEHOLDER values: to be confirmed by the owner. */
+:root {
+	--br-primary: #1f3f73;   /* main brand color: header, headings */
+	--br-accent:  #b8401f;   /* buttons and calls to action */
+	--br-dark:    #161616;   /* body text */
+	--br-light:   #fcfbf7;   /* page background */
+	--br-alt:     #f3f1ea;   /* alternate section background */
+}
