@@ -1,0 +1,126 @@
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "RoofingContractor",
+   "@id": "{{HOME}}/#business",
+   "name": "Bloomington Roofing",
+   "url": "{{HOME}}/",
+   "description": "Bloomington Roofing is a residential roofing contractor serving homes in Bloomington, IL and nearby towns, including Normal, Hudson, Clinton and Pontiac.",
+   "areaServed": [
+    {
+     "@type": "Place",
+     "name": "Bloomington, IL",
+     "containedInPlace": {
+      "@type": "AdministrativeArea",
+      "name": "McLean County, IL"
+     }
+    },
+    {
+     "@type": "Place",
+     "name": "Normal, IL",
+     "containedInPlace": {
+      "@type": "AdministrativeArea",
+      "name": "McLean County, IL"
+     }
+    },
+    {
+     "@type": "Place",
+     "name": "Hudson, IL",
+     "containedInPlace": {
+      "@type": "AdministrativeArea",
+      "name": "McLean County, IL"
+     }
+    },
+    {
+     "@type": "Place",
+     "name": "Clinton, IL",
+     "containedInPlace": {
+      "@type": "AdministrativeArea",
+      "name": "DeWitt County, IL"
+     }
+    },
+    {
+     "@type": "Place",
+     "name": "Pontiac, IL",
+     "containedInPlace": {
+      "@type": "AdministrativeArea",
+      "name": "Livingston County, IL"
+     }
+    }
+   ]
+  },
+  {
+   "@type": "WebSite",
+   "@id": "{{HOME}}/#website",
+   "url": "{{HOME}}/",
+   "name": "Bloomington Roofing",
+   "inLanguage": "en-US",
+   "publisher": {
+    "@id": "{{HOME}}/#business"
+   }
+  },
+  {
+   "@type": "WebPage",
+   "@id": "{{HOME}}/service-areas/normal-il/#webpage",
+   "url": "{{HOME}}/service-areas/normal-il/",
+   "name": "Residential Roofing Contractor in Normal, IL",
+   "headline": "Residential Roofing Contractor in Normal, IL",
+   "description": "Bloomington Roofing replaces and repairs roofs on homes in Normal, IL, with the Town of Normal permit checked first. Free estimate, reply in one business day.",
+   "inLanguage": "en-US",
+   "isPartOf": {
+    "@id": "{{HOME}}/#website"
+   },
+   "about": {
+    "@id": "{{HOME}}/#business"
+   },
+   "breadcrumb": {
+    "@id": "{{HOME}}/service-areas/normal-il/#breadcrumb"
+   }
+  },
+  {
+   "@type": "Service",
+   "@id": "{{HOME}}/service-areas/normal-il/#service",
+   "name": "Residential Roofing Contractor in Normal, IL",
+   "serviceType": "Residential roofing",
+   "url": "{{HOME}}/service-areas/normal-il/",
+   "provider": {
+    "@id": "{{HOME}}/#business"
+   },
+   "areaServed": [
+    {
+     "@type": "Place",
+     "name": "Normal, IL",
+     "containedInPlace": {
+      "@type": "AdministrativeArea",
+      "name": "McLean County, IL"
+     }
+    }
+   ]
+  },
+  {
+   "@type": "BreadcrumbList",
+   "@id": "{{HOME}}/service-areas/normal-il/#breadcrumb",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Home",
+     "item": "{{HOME}}/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "Roofing Service Areas Near Bloomington, IL",
+     "item": "{{HOME}}/service-areas/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 3,
+     "name": "Residential Roofing Contractor in Normal, IL",
+     "item": "{{HOME}}/service-areas/normal-il/"
+    }
+   ]
+  }
+ ]
+}
