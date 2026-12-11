@@ -121,5 +121,27 @@ Page markup lives in `pages/NN-slug.html`; schema files are built by `scripts/bu
 | 12 | About | /about/ | posted, verified live 2026-12-11 |
 | 13 | Contact (free estimate) | /contact/ | posted, form verified live 2026-12-11 |
 | 14 | FAQ | /faq/ | posted, verified live 2026-12-11 (14 questions in FAQPage schema) |
-| 15 | Privacy Policy | /privacy-policy/ | markup handed to owner 2026-12-11 |
+| 15 | Privacy Policy | /privacy-policy/ | posted, verified live 2026-12-11 |
 Page order: hubs before their spokes, so each spoke can be given its parent when created. Permits page sits at the top level (no guides hub in Option C).
+
+### Live sitemap and link audit (2026-12-11, all 15 pages posted)
+Counted from the live pages, page content only (header menu and footer links not counted). "Links" = in-content internal links; "to" = distinct other pages linked; "from" = distinct pages linking in.
+
+```
+/                                   Home                         H2 7   links 14  to 12  from 5
+├── /services/                      Services hub                 H2 5   links 14  to 11  from 9
+│   ├── roof-replacement/           Roof Replacement             H2 7   links  9  to  5  from 10
+│   ├── roof-repair/                Roof Repair                  H2 7   links  8  to  5  from 9
+│   └── hail-damage/                Hail Damage and Claims       H2 7   links  8  to  7  from 12
+├── /service-areas/                 Service Areas hub            H2 5   links 11  to 10  from 9
+│   ├── normal-il/                  Normal, IL                   H2 6   links  8  to  7  from 6
+│   ├── hudson-il/                  Hudson, IL                   H2 5   links  8  to  7  from 6
+│   ├── clinton-il/                 Clinton, IL                  H2 5   links  8  to  7  from 7
+│   └── pontiac-il/                 Pontiac, IL                  H2 6   links  8  to  7  from 8
+├── /roof-permits-licenses/         Permits and Licenses         H2 6   links 11  to 10  from 12
+├── /about/                         About                        H2 4   links  6  to  5  from 0 (menu + footer only)
+├── /contact/                       Contact (Fluent Forms)       H2 4   links  5  to  5  from 14
+├── /faq/                           FAQ (FAQPage, 14 Qs)         H2 14  links 12  to 11  from 3
+└── /privacy-policy/                Privacy Policy               H2 7   links  3  to  2  from 1
+```
+133 in-content internal links; no links to missing pages. Every page has 1 H1 and its JSON-LD schema.
