@@ -1,16 +1,111 @@
 /*
 Theme Name: Bloomington Roofing
 Template: blocksy
-Description: Child theme for Bloomington Roofing, a residential roofing contractor in Bloomington, Illinois. All site customization lives here so Blocksy can update safely.
-Version: 1.0
+Description: Child theme for Bloomington Roofing, a residential roofing contractor serving Bloomington, IL. Header, footer, page layout, titles and schema live here so Blocksy can update safely. Built to match the Harrisburg and Metairie sister sites.
+Version: 1.1
 Text Domain: blocksy-child
 */
-
-/* Brand colors. PLACEHOLDER values: to be confirmed by the owner. */
-:root {
-	--br-primary: #1f3f73;   /* main brand color: header, headings */
-	--br-accent:  #b8401f;   /* buttons and calls to action */
-	--br-dark:    #161616;   /* body text */
-	--br-light:   #fcfbf7;   /* page background */
-	--br-alt:     #f3f1ea;   /* alternate section background */
+/* Brand colors. PLACEHOLDER values carried from the sister sites: owner to confirm. */
+:root{--br-ink:#161616;--br-bg:#fcfbf7;--br-alt:#f3f1ea;--br-accent:#b8401f;--br-accent-d:#96311a;--br-navy:#1f3f73;--br-line:#e4e0d6;--br-w:1180px}
+body.br{margin:0;background:var(--br-bg);color:var(--br-ink);font-family:Poppins,system-ui,sans-serif;font-size:17px;line-height:1.65}
+.br h1,.br h2,.br h3,.br .br-brand{font-family:Domine,Georgia,serif;font-weight:700;line-height:1.2;color:var(--br-ink);margin:0 0 .6em}
+.br h1{font-size:clamp(30px,4.2vw,42px)}.br h2{font-size:clamp(25px,3.2vw,34px)}.br h3{font-size:20px}
+.br p{margin:0 0 1em}.br a{color:var(--br-accent)}.br img{max-width:100%;height:auto;display:block}
+.br-wrap{max-width:var(--br-w);margin:0 auto;padding:0 24px}
+/* top bar and header */
+.br-topbar{background:var(--br-accent);color:#fff;text-align:center;font-size:14px;padding:6px 12px}
+.br-topbar a{color:#fff;font-weight:600}
+.br-header{background:#fff;border-bottom:1px solid var(--br-line);position:sticky;top:0;z-index:50}
+.br-header .br-wrap{display:flex;align-items:center;gap:24px;min-height:72px}
+.br-brand{font-size:20px;text-decoration:none;color:var(--br-ink)!important;margin:0 auto 0 0!important}
+.br-nav ul{list-style:none;display:flex;gap:26px;margin:0;padding:0}
+.br-nav li{position:relative}
+.br-nav a{color:var(--br-ink);text-decoration:none;font-size:15px;font-weight:500;padding:8px 0;display:block}
+.br-nav a:hover{color:var(--br-accent)}
+.br-nav ul ul{display:none;position:absolute;top:100%;left:-14px;background:#fff;border:1px solid var(--br-line);border-radius:8px;padding:8px 14px;min-width:230px;flex-direction:column;gap:0;box-shadow:0 8px 24px rgba(0,0,0,.08)}
+.br-nav li:hover>ul,.br-nav li:focus-within>ul{display:flex}
+.br-btn,.br .wp-block-button__link{display:inline-block;background:var(--br-accent);color:#fff!important;border:2px solid var(--br-accent);border-radius:8px;padding:11px 22px;font-weight:600;font-size:16px;text-decoration:none;line-height:1.3}
+.br-btn:hover,.br .wp-block-button__link:hover{background:var(--br-accent-d);border-color:var(--br-accent-d)}
+.br .is-style-outline .wp-block-button__link,.br-btn--ghost{background:transparent;color:var(--br-accent)!important}
+.br .is-style-outline .wp-block-button__link:hover,.br-btn--ghost:hover{background:var(--br-accent);color:#fff!important}
+.br-toggle{display:none;background:none;border:1px solid var(--br-line);border-radius:8px;padding:8px 12px;font:inherit;font-size:15px;cursor:pointer}
+/* page sections: every top level group in the content is a band */
+.br-main>*{padding:0 24px}
+.br-main>.wp-block-group{padding:64px 24px}
+.br-main>.wp-block-group>*{max-width:var(--br-w);margin-left:auto;margin-right:auto}
+.br-main>.wp-block-group.br-alt{background:var(--br-alt)}
+.br-main>.wp-block-group.br-narrow>*{max-width:820px}
+.br-main>:not(.wp-block-group){max-width:820px;margin-left:auto;margin-right:auto}
+.br-hero{padding-top:56px!important;padding-bottom:56px!important}
+.br-hero .wp-block-columns{align-items:center;gap:48px}
+.br-hero img,.br-card img{border-radius:12px;width:100%;object-fit:cover}
+.br-hero p{font-size:18px}
+.br .wp-block-buttons{display:flex;flex-wrap:wrap;gap:14px;margin-top:1.2em}
+.br-strip{background:var(--br-navy)!important;padding:14px 24px!important;color:#fff}
+.br-strip ul{list-style:none;margin:0 auto;padding:0;display:flex;flex-wrap:wrap;justify-content:space-around;gap:10px 28px;font-size:15px;font-weight:500}
+.br-strip li:before{content:"\2713";margin-right:8px}
+.br-cards.wp-block-columns{gap:24px;margin-top:28px}
+.br-card{background:#fff;border:1px solid var(--br-line);border-radius:12px;overflow:hidden;padding:0 0 20px}
+.br-card>*{margin-left:20px!important;margin-right:20px!important}
+.br-card>.wp-block-image{margin:0 0 18px!important}
+.br-card .wp-block-image img{border-radius:0;aspect-ratio:4/3}
+.br-card p{font-size:15.5px}
+.br-card a{font-weight:600;text-decoration:none}
+.br-steps.wp-block-columns{gap:32px;margin-top:28px;counter-reset:br}
+.br-steps .wp-block-column{counter-increment:br;position:relative;padding-left:60px}
+.br-steps .wp-block-column:before{content:counter(br);position:absolute;left:0;top:0;width:42px;height:42px;border-radius:50%;background:var(--br-accent);color:#fff;font-weight:700;display:flex;align-items:center;justify-content:center}
+.br-source{font-size:14px;color:#555}
+.br-main ul.wp-block-list{padding-left:1.2em;margin:0 auto 1em}
+/* footer */
+.br-cta{background:var(--br-accent);color:#fff;text-align:center;padding:60px 24px}
+.br-cta .br-cta-title{font-family:Domine,Georgia,serif;font-weight:700;line-height:1.2;font-size:clamp(25px,3.2vw,34px);color:#fff;margin:0 auto .6em}.br-cta p{max-width:640px;margin:0 auto 1.4em}
+.br-cta .br-btn{background:#fff;color:var(--br-accent)!important;border-color:#fff;margin:6px}
+.br-cta .br-btn--ghost{background:transparent;color:#fff!important}
+.br-footer{background:var(--br-ink);color:#d9d6ce;padding:56px 0 28px;font-size:15px}
+.br-footer .br-cols{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:36px}
+.br-footer .br-foot-title,.br-footer .br-brand{color:#fff;font-size:17px;margin-bottom:.8em}.br-footer .br-foot-title{font-family:Domine,Georgia,serif;font-weight:700;line-height:1.25}
+.br-footer ul{list-style:none;margin:0;padding:0}.br-footer li{margin-bottom:8px}
+.br-footer a{color:#d9d6ce;text-decoration:none}.br-footer a:hover{color:#fff;text-decoration:underline}
+.br-legal{border-top:1px solid #333;margin-top:36px;padding-top:20px;font-size:13.5px;color:#a9a69e}
+@media(max-width:900px){
+.br-toggle{display:block}.br-header .br-btn{display:none}
+.br-nav{display:none;position:absolute;left:0;right:0;top:100%;background:#fff;border-bottom:1px solid var(--br-line);padding:10px 24px 18px}
+.br-nav.is-open{display:block}.br-nav ul{flex-direction:column;gap:2px}
+.br-nav ul ul{display:flex;position:static;border:0;box-shadow:none;padding:0 0 0 16px}
+.br-main>.wp-block-group{padding:44px 20px}
+.br-footer .br-cols{grid-template-columns:1fr 1fr}
+.br-steps .wp-block-column{margin-bottom:8px}
 }
+@media(max-width:560px){.br-footer .br-cols{grid-template-columns:1fr}}
+
+/* Contact form (Fluent Forms) */
+.br-form .fluentform{margin-top:1.4em}
+.br-form .fluentform .ff-el-input--label label{font-weight:600;font-size:15px;color:var(--br-ink)}
+.br-form .fluentform .ff-el-form-control{font:inherit;font-size:16px;padding:12px 14px;border:1px solid #cfcabd;border-radius:8px;background:#fff;color:var(--br-ink);width:100%;box-sizing:border-box}
+.br-form .fluentform .ff-el-form-control:focus{outline:2px solid #1f3f73;outline-offset:1px;border-color:#1f3f73}
+.br-form .fluentform .ff-btn-submit{font:inherit;font-weight:600;background:#b8401f!important;color:#fff!important;border:0;border-radius:8px;padding:14px 26px;cursor:pointer}
+.br-form .fluentform .ff-btn-submit:hover{background:#9c3519!important}
+
+.br-outside{margin-top:1.4em;font-size:16px}
+
+/* Tables (Census figures on the service area pages) */
+.br .wp-block-table{margin:0 0 1em;overflow-x:auto}
+.br .wp-block-table table{width:100%;border-collapse:collapse;font-size:15px;background:#fff}
+.br .wp-block-table th,.br .wp-block-table td{border:1px solid var(--br-line);padding:8px 10px;text-align:left;vertical-align:top}
+.br .wp-block-table th{background:var(--br-alt);font-weight:600}
+
+
+/* Phone menu: sub-items stack under their parent (from the Metairie launch inspection) */
+@media (max-width:900px){.br-nav ul li.menu-item,.br-nav ul li.page_item{display:block}.br-nav ul ul{flex-direction:column;min-width:0;margin:0 0 4px}.br-nav ul ul a{font-size:14px;padding:6px 0}}
+
+/* Blue ribbon: the list carries a bottom margin from block styles; zero it so the text sits centred */
+.br-strip ul.wp-block-list{margin:0 auto!important}
+.br-strip{padding-top:21px!important;padding-bottom:21px!important}
+
+/* Text brand until the owner supplies a logo */
+.br-header .br-brand{font-size:22px;letter-spacing:.01em}
+.br-header .br-brand span{color:var(--br-accent)}
+/* Owner's matching-service disclosure (homepage footer, wording from the owner) */
+.br-disclosure{font-size:13.5px;color:#a9a69e;margin:14px 0 0}
+/* Data tables and source lines */
+.br-main .wp-block-table figcaption{font-size:14px;color:#555}
