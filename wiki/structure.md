@@ -107,8 +107,8 @@ Page markup lives in `pages/NN-slug.html`; schema files are built by `scripts/bu
 
 | # | Page | Slug | Status |
 |---|---|---|---|
-| 1 | Home | / (front page) | markup handed to owner 2026-12-11 |
-| 2 | Services (hub) | /services/ | |
+| 1 | Home | / (front page) | posted by owner 2026-12-11; verified live (front page setting still pending) |
+| 2 | Services (hub) | /services/ | markup handed to owner 2026-12-11 |
 | 3 | Roof Replacement | /services/roof-replacement/ | |
 | 4 | Roof Repair | /services/roof-repair/ | |
 | 5 | Hail Damage and Insurance Claims | /services/hail-damage/ | |
