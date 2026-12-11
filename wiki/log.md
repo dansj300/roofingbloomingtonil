@@ -30,3 +30,4 @@
 - 2026-12-11: Normal posted and verified live. Hudson, IL markup handed over.
 - 2026-12-11: Hudson posted and verified live. Clinton, IL markup handed over.
 - 2026-12-11: Clinton posted and verified live. Pontiac, IL markup handed over (TIF roof grant, ice shield design criteria).
+- 2026-12-11: Pontiac posted and verified live. Roof Permits and Roofer Licenses markup handed over (five-town permit table; license, contract and payment points from the IDFPR brochure).
