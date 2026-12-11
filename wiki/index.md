@@ -9,7 +9,7 @@ The wiki is Claude's memory and instructions for this build. Read this first, th
 - [aeo-rules.md](aeo-rules.md): answer engine rules: quotable content, identical name/service/town, schema, index eligibility
 - [recon-report.md](recon-report.md): competitor recon summary: comparison table, price of entry, gaps, what it takes to win
 - [competitors.md](competitors.md): per-site detail for the nine sites (Bloomington, Normal, Clinton)
-- [structure.md](structure.md): the three proposed site structures (A mirror, B competitor informed, C hybrid); owner to pick
+- [structure.md](structure.md): site structure: Option C chosen (15 pages); A and B kept as the growth path
 - [theme.md](theme.md): the Blocksy child theme, its files, prefix and placeholder colors
 - [deploy.md](deploy.md): the deploy script, the change loop, test run, GitHub
 - [hosting.md](hosting.md): Kinsta hosting, the domain roofing-bloomingtonil.com (Namecheap), the other spelling to avoid

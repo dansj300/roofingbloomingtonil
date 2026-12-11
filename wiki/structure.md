@@ -1,6 +1,6 @@
 # Site structure
 
-Three options proposed 2026-12-11 from [recon-report.md](recon-report.md) and the keyword data in [niche.md](niche.md) (Source: Ahrefs, 2026-12-11). **Not yet chosen: waiting on the owner's letter.** Nothing built. Related: [competitors.md](competitors.md), [towns.md](towns.md), [business.md](business.md), [on-page-rules.md](on-page-rules.md), [aeo-rules.md](aeo-rules.md).
+Three options proposed 2026-12-11 from [recon-report.md](recon-report.md) and the keyword data in [niche.md](niche.md) (Source: Ahrefs, 2026-12-11). **Owner chose Option C on 2026-12-11.** A and B are kept below as the growth path. Nothing built yet. Related: [competitors.md](competitors.md), [towns.md](towns.md), [business.md](business.md), [on-page-rules.md](on-page-rules.md), [aeo-rules.md](aeo-rules.md).
 
 Recon codes: **CP** = common pattern, **G** = gap, numbered as in [recon-report.md](recon-report.md). Volumes are US monthly searches (Ahrefs).
 
@@ -97,3 +97,7 @@ The three recon findings it carries:
 | Build time, this session | 5-7 hours | 2-3 days (sourcing is the bottleneck) | 4-5 hours |
 
 Build time covers the theme (header, footer, title map, schema script, copied and adapted from the sister sites), page markup, sourcing facts, and the owner creating and pasting each page. Metairie's 14-page C build went from structure to all pages live on 2026-12-03 in one day.
+
+## Decision
+**Option C, chosen by the owner 2026-12-11** (15 pages). Grow toward B after launch, starting with Metal Roofs (80 searches a month) and the guide pages (hail history, repair or replace, neighborhoods).
+- Surrounding towns: the four with search demand, Normal, Clinton, Pontiac and Hudson. Choosing C settles the town count at four for launch; a 5th or 6th town (owner's Q3 asked for 5 to 6) waits for data or the owner's word.
