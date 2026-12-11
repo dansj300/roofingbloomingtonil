@@ -1,0 +1,39 @@
+===  https://roofingnormal.com/storm-damage-roof-repair/
+status/final: 200 https://roofingnormal.com/storm-damage-roof-repair/ | html bytes: 130973 | words: 2708
+TITLE: Storm Damage Roof Repair in Normal, IL - Normal Roofing Company (63 chars)
+META: {'description': 'Storm Damage Roof Repair in Normal, IL 4.91 / 5 stars (141 reviews).', 'robots': 'follow, index, max-snippet:-1, max-video-preview:-1, max-image-preview:large', 'og:site_name': 'Normal Roofing Company', 'generator': 'Elementor 3.29.2; features: e_font_icon_svg, additional_custom_breakpoints, e_local_google_fonts, e_element_cache; settings: css_print_method-external, google_font-enabled, font_display-swap'}
+H1: ['Storm Damage Roof Repair in Normal, IL']
+H2: ['Why us?', 'Protect Your Home with a Reliable Roof\u200b in Normal', 'Claim a 100% free quote today', 'Your Trusted Roofing Experts in Normal, Illinois', 'Why Choose Normal Roofing Company', 'Our Thorough Roofing Services Explained', 'Common Roofing Problems in Normal, Illinois', 'Signs You Need Roofing Services', 'Frequently Asked Questions', 'Give Normal Roofing Company a Call Today!', 'Address your roof troubles in no time']
+H3 count: 27 ['Top-Grade Supplies', 'Best Value for Your Money', 'Experienced Professionals', 'Efficient & On–Time Solutions', 'Dedicated to Your Needs', 'Officially Licensed Roofing Experts', 'Roof Repair Services', 'Roof Replacement Services', 'Roof Inspection Services', 'Additional Services', 'Roof Leaks', 'Damaged Shingles', 'Ice Dams', 'Algae and Moss Growth', 'Poor Ventilation']
+SCHEMA: ['BreadcrumbList', 'ListItem']
+FORMS: 0
+TEL count: 14 by region: {'body': 14} numbers: {'9202499554': 14}
+phone-pattern in text: 13
+BUTTONS: [('body', 'Call (309) 249-9554'), ('body', 'Call Us: (309) 249-9554'), ('body', 'Call Now: (309) 249-9554')]
+TRUST KEYWORDS: {'licensed': 2, 'insured': 1, 'warranty': 2, 'guarantee': 2, 'years': 2, 'financing': 2, 'free estimate': 1, 'reviews': 4, 'emergency': 3, '24/7': 1, 'storm': 10, 'insurance': 1, 'ice dam': 4, 'Bloomington': 3, 'Normal': 32, 'Champaign': 3, 'Peoria': 3, 'family': 1}
+  snip: 91 / 5 stars (141 reviews) Normal Roofing Company 4
+  snip: 91 stars - 141 reviews reviews 4
+INTERNAL LINKS: 23
+   b / | 
+   n /bloomington/ | Bloomington
+   n /champaign/ | Champaign
+   n /chimney-repair/ | Chimney Repair
+   n /commercial/ | Commercial
+   n /decatur/ | Decatur
+   n /emergency-roofer/ | Emergency Roofer
+   n /flat-roof-installation-repair/ | Flat Roofs
+   n /gutter-installation/ | Gutter Installation
+   n /lincoln/ | Lincoln
+   n /metal-roofing/ | Metal Roofing
+   n /peoria/ | Peoria
+   n /residential/ | Residential
+   n /roof-cleaning/ | Roof Cleaning
+   n /roof-inspection/ | Roof Inspection
+   n /roof-installation/ | Roof Installation
+   n /roof-maintenance/ | Roof Maintenance
+   n /roof-repair/ | Roof Repair
+   n /roof-replacement/ | Roof Replacement
+   n /shingle-roofing/ | Shingle Roofing
+   n /skylight-installation/ | Skylight Installation
+   n /storm-damage-roof-repair/ | Storm Damage Roof Repair
+   n /tile-roofing/ | Tile Roofing

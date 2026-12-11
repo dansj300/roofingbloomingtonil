@@ -2,7 +2,7 @@
 
 The house rules every page is written to. Related: [aeo-rules.md](aeo-rules.md), [business.md](business.md), [niche.md](niche.md), [towns.md](towns.md).
 
-Sources: the owner's step 7 prompt (marked **Owner**), and the owner's SEO book, *Maverick Method* (marked **Book** with page numbers), as read in full and filed by the Metairie build (`../RoofingMetairieLA.com/wiki/on-page-rules.md`, book at `../RoofingMetairieLA.com/raw/SEO Book.pdf`). The book is not in this project's `raw/`; the owner may copy it in. The book is written for blogs; apply it with judgment to a local service site.
+Sources: the owner's step 7 prompt (marked **Owner**), and the owner's SEO book, *Maverick Method* (marked **Book** with page numbers), now in this project at `raw/SEO Book.pdf` (owner added it 2026-12-11; kept out of git). Page references were taken from the Metairie build, which read it in full (`../RoofingMetairieLA.com/wiki/on-page-rules.md`). The book is written for blogs; apply it with judgment to a local service site.
 
 ## The five core rules (Owner)
 1. **Liftable first paragraph.** The opening paragraph answers the page's main question outright, in a form that can be lifted and quoted on its own.

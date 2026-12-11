@@ -1,0 +1,24 @@
+===  https://www.alohaconstructioninc.net/
+status/final: 200 https://alohabuilds.com/ | html bytes: 903388 | words: 4040
+TITLE: Roofing & Exterior Contractor | Northern IL & Southern WI | Aloha Construction (78 chars)
+META: {'description': 'Roofing contractor serving Northern Illinois & Southern Wisconsin. Expert roofing, siding, windows & gutters. Schedule a free inspection.', 'robots': 'follow, index, max-snippet:-1, max-video-preview:-1, max-image-preview:large', 'og:site_name': 'Aloha Construction, Inc.', 'generator': 'Elementor 4.4.3; features: e_font_icon_svg, additional_custom_breakpoints; settings: css_print_method-external, google_font-enabled, font_display-swap'}
+H1: ['Residential Roofing, Siding, Gutters & Windows in Illinois & Wisconsin', 'Hail Damage Roof Inspection in Illinois and Wisconsin', 'Why Post-Winter Exterior Home Inspections Matter', '3 Signs That You Need a New Roof']
+H2: ['Illinois Service Areas', 'Wisconsin Service Areas', 'Expert Roofing, Siding, Windows & Gutters', 'Why Choose Aloha Construction, Inc?', 'Exterior Services in Illinois & Wisconsin', 'Our Process', "Here's what our satisfied customers are saying...", 'Our Recent Work', 'Roofing Emergency Services', 'FREQUENTLY ASKED QUESTIONS', 'Resources', 'Schedule your free inspection']
+H3 count: 25 ['17 Years ofExperience', 'Free Inspections& Estimates', '24/7 Emergency Services', '10-Year Craftmanship Warranty', 'Insurance Claim Assistance', 'Licensed, Bonded & Insured', 'Family-Owned& Locally Operated', '17 Years ofExperience', '17 Years of Experience', 'Free Inspections & Estimates', 'Free Inspections & Estimates', '24/7 Emergency Services', '24/7 Emergency Services', '10-Year Craftmanship Warranty', '10-Year Craftmanship Warranty']
+SCHEMA: ['Article', 'ContactPoint', 'GeoCoordinates', 'ImageObject', 'Organization', 'Person', 'Place', 'PostalAddress', 'QuantitativeValue', 'SearchAction', 'WebPage', 'WebSite']
+FORMS: 2
+TEL count: 9 by region: {'header': 1, 'body': 5, 'footer': 3} numbers: {'8005551234': 1, '8475407711': 7, '3095735806': 1}
+phone-pattern in text: 7
+BUTTONS: [('nav', 'Close Residential Services Open Residential Services'), ('nav', 'Close Service Areas Open Service Areas'), ('nav', 'Close About Us Open About Us'), ('header', 'SCHEDULE YOUR FREE INSPECTION'), ('body', 'SCHEDULE YOUR FREE INSPECTION'), ('body', 'SPEAK WITH OUR TEAM'), ('body', 'Learn More'), ('body', 'Learn More'), ('body', 'Learn More'), ('body', 'Learn More'), ('body', 'Speak With Our Team'), ('body', 'Leave A Review'), ('body', 'Call Now!'), ('body', 'Read More'), ('body', 'Read More'), ('body', 'Read More'), ('footer', 'REQUEST INSPECTION'), ('footer', 'Submit'), ('body', 'Call (847) 540-7711'), ('body', 'Lake Zurich Office'), ('body', 'Bloomington Office')]
+TRUST KEYWORDS: {'licensed': 4, 'insured': 4, 'warranty': 8, 'guarantee': 1, 'years': 10, 'financing': 7, 'free estimate': 1, 'free inspection': 19, 'reviews': 7, 'GAF': 3, 'Owens Corning': 3, 'emergency': 12, '24/7': 5, 'hail': 5, 'storm': 19, 'wind': 29, 'insurance claim': 13, 'insurance': 20, 'ice dam': 1, 'McLean County': 4, 'Bloomington': 6, 'Normal': 2, 'family': 6}
+  snip: , we bring over 17 years of trusted experience to homeowners acr
+  snip: , we bring over 17 years of trusted experience to homeowners acr
+  snip: , we bring over 17 years of trusted experience to homeowners acr
+  snip: loha Construction today for a free inspection and estimate! 17 Years of Experience Free Inspections & Estima
+  snip: Licensed, Bonded & Insured Family-Owned & Locally Operated 17 Years of Experience 17 Years of Experience Fr
+  snip: With over 17 years of experience in storm damage restorati
+  snip: f last? In our experience, asphalt shingle roofs last 12 to 15 years, and architectural shingle roofs last u
+  snip: p to 30 years
+INTERNAL LINKS: 2
+   b /3-signs-you-need-a-new-roof | notice any of these signs
+   b /what-to-look-for-in-a-roofing-and-siding-company | reliable roofing companies

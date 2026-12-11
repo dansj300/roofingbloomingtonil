@@ -26,6 +26,14 @@ Recon checks each against search demand (Ahrefs), competitor coverage and availa
 - **Housing.** Housing age and type to come from Census ACS table DP04, as for the sister sites.
 - **Neighborhoods.** Names to come from city sources, not guesswork.
 
+## Recon findings (2026-12-11)
+Source: Ahrefs keyword batch (286 units) and [recon-report.md](recon-report.md).
+- **Search demand by town (US monthly, roofing variants):** Normal about 430 (roof repair 100, roofing companies 80, roofing 70, roofers 70, contractors 60, roof replacement 50); Clinton 30; Pontiac 30; Hudson 20. **Zero recorded** for Towanda, Downs, Heyworth, Le Roy, Lexington, Danvers, Carlock, Ellsworth, Eureka, El Paso.
+- **Flag for the owner (Q3 asked for 5 to 6 towns "if search demand proves present"):** only **four** towns show any demand: Normal, Clinton, Pontiac, Hudson. Ahrefs undercounts small towns, so a 5th or 6th would rest on judgment, not data. Decide at the structure step (step 9).
+- Clinton is understood to be the DeWitt County seat (Popejoy's Clinton page says DeWitt County; verify from official sources); Pontiac is in Livingston County (unverified). Both are outside McLean County. Distances from Bloomington not yet sourced.
+- **Competitor town coverage:** Normal has one strong page (Cupples, 3,105 words, named neighborhoods, Illinois State University). Clinton: Popejoy 750 words, Aloha's page is a 404. No dedicated Hudson or Pontiac page among the nine sites (All Seasons names Pontiac in a heading). Town pages that name permits or official sources: none.
+- Recon towns were Bloomington, Normal and Clinton (Clinton tied Pontiac on searches and is nearer). The owner's prompt left towns 2 and 3 as placeholders.
+
 ## Research recon must bring back
 - Which 5 to 6 surrounding towns, with search numbers and reasons.
 - Bloomington, Normal and McLean County permit offices and roof permit rules, from official pages.

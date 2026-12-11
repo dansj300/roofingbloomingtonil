@@ -1,0 +1,51 @@
+===  https://www.cupplesconstruction.com/our-services-roofing/
+status/final: 200 https://www.cupplesconstruction.com/our-services-roofing/ | html bytes: 116982 | words: 2428
+TITLE: Roofing Contractor Central Illinois | GAF Master Elite | Cupples (64 chars)
+META: {'robots': 'index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1', 'description': 'GAF Master Elite roofing contractor serving Central Illinois. Free inspections, 24/7 storm response, and Golden Pledge warranty coverage.', 'og:site_name': 'Cupples Construction and Roofing', 'generator': 'Elementor 4.4.3; features: e_font_icon_svg, additional_custom_breakpoints; settings: css_print_method-external, google_font-enabled, font_display-swap'}
+H1: ['Roofing']
+H2: ['Central Illinois Roofing, Done Right', 'Roofing Services We Provide Across Central Illinois', 'Roofing Materials & Warranty Coverage', 'Recent Central Illinois Roofing Projects', 'Central Illinois Cities We Serve', 'Why Central Illinois Homeowners Choose Cupples', 'Central Illinois Roofing FAQ', 'Ready for a Free Roof Inspection?', 'Common Questions', 'Other Services']
+H3 count: 20 ['roofing service', 'Roofing Contractor in Central Illinois', 'Roof Replacement', 'Roof Repair', 'Storm Damage Roof Repair', 'Emergency Roofing Services', 'Roof Leak Detection & Repair', 'Roof Inspections', 'Commercial Roofing', 'GAF Golden Pledge Warranty', 'How much does a roof replacement cost in Central Illinois?', 'How long does a roof replacement take?', 'Do you work with insurance companies on storm damage claims?', 'What’s the difference between a Master Elite contractor and a standard roofer?', 'How long does a roof last in Central Illinois?']
+SCHEMA: ['Answer', 'BreadcrumbList', 'City', 'EducationalOccupationalCredential', 'EntryPoint', 'FAQPage', 'GeoCoordinates', 'ImageObject', 'ListItem', 'OpeningHoursSpecification', 'Organization', 'Person', 'PostalAddress', 'PropertyValueSpecification', 'Question', 'ReadAction', 'RoofingContractor', 'SearchAction', 'WebPage', 'WebSite']
+FORMS: 0
+TEL count: 2 by region: {'header': 1, 'footer': 1} numbers: {'3098264377': 2}
+phone-pattern in text: 6
+BUTTONS: [('nav', 'X'), ('header', "Let's Talk"), ('body', 'Lets Talk About Your Roofing'), ('body', 'Call Brian & The Family')]
+TRUST KEYWORDS: {'licensed': 3, 'insured': 3, 'warranty': 10, 'years': 4, 'free inspection': 4, 'BBB': 1, 'GAF': 18, 'emergency': 7, '24/7': 4, 'permit': 5, 'hail': 5, 'storm': 19, 'wind': 4, 'insurance claim': 2, 'insurance': 11, 'ice dam': 1, 'tarp': 2, 'Bloomington': 5, 'Normal': 7, 'Pontiac': 1, 'Champaign': 6, 'Peoria': 7, 'family': 10}
+  snip: Ultimately, the difference between a roof that lasts 15 years and one that lasts 30 comes down to the
+  snip: , your roof is eligible for the GAF Golden Pledge warranty: 50 years on materials 25 years on GAF-certified
+  snip: ality architectural shingles installed correctly last 25 to 30 years in Central Illinois
+INTERNAL LINKS: 34
+   h / | 
+   b /2026/01/08/class-4-roof-shingles-advanced-impact-protection-for-modern-roofing-systems/ | Class 4 roof shingles and impact protection
+   b /2026/01/21/what-homeowners-should-know-about-illinois-roofing-requirements/ | what homeowners should know about Illinois roofing
+   b /2026/01/31/winter-proofing-your-roof-illinois-snow-seasons/ | winter-proofing your roof for Illinois snow season
+   b /2026/02/09/the-silent-roof-failures-that-dont-leak-until-its-too-late/ | the silent roof failures that don’t leak until it’
+   b /2026/02/11/how-roof-design-choices-impact-energy-bills-for-decades/ | how roof design choices impact energy bills for de
+   b /2026/02/13/why-good-enough-roofing-installations-fail-prematurely/ | why “good enough” roofing installations fail prema
+   b /2026/02/18/how-roof-ventilation-mistakes-shorten-shingle-lifespan/ | how roof ventilation mistakes shorten shingle life
+   b /2026/03/12/complete-guide-to-roof-inspections-in-illinois/ | complete guide to roof inspections in Illinois
+   b /2026/03/14/signs-you-need-roof-repair-before-it-starts-leaking/ | signs you need roof repair before it starts leakin
+   b /2026/03/17/roof-repair-vs-roof-replacement-which-is-better-for-illinois-homes/ | roof repair vs roof replacement for Illinois homes
+   b /2026/03/24/how-to-spot-hail-damage-on-your-roof/ | how to spot hail damage on your roof
+   b /2026/03/26/storm-damage-roof-inspection-checklist-for-illinois-homeowners/ | storm damage roof inspection checklist for Illinoi
+   b /2026/03/29/what-to-do-after-a-roof-storm-in-illinois/ | what to do after a roof storm in Illinois
+   b /2026/04/06/what-is-fortified-roofing-illinois-homeowners/ | Fortified Roofing upgrades
+   b /2026/07/14/black-streaks-on-roof-shingles/ | black streaks that show up on aging shingles
+   n /about-us-blog/ | Blog
+   n /about-us-our-team/ | Our Team
+   n /about-us-our-work/ | Our Work
+   n /contact-us/ | Contact Us
+   n /our-services-commercial/ | Commercial
+   n /our-services-gutters/ | Gutters
+   b /our-services-roofing-bloomington/ | Roofing in Bloomington
+   b /our-services-roofing-champaign/ | Roofing in Champaign
+   b /our-services-roofing-decatur/ | Roofing in Decatur
+   b /our-services-roofing-effingham/ | Roofing in Effingham
+   b /our-services-roofing-normal/ | Roofing in Normal
+   b /our-services-roofing-peoria/ | Roofing in Peoria
+   b /our-services-roofing-springfield/ | Roofing in Springfield
+   b /our-services-roofing-urbana/ | Roofing in Urbana
+   n /our-services-roofing/ | Roofing
+   n /our-services-siding/ | Siding
+   n /service-area/ | Service Area
+   f /terms-and-conditions/ | © 2026 Cupples Construction. All rights reserved. 

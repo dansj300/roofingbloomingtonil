@@ -1,0 +1,41 @@
+===  https://roofingnormal.com/
+status/final: 200 https://roofingnormal.com/ | html bytes: 120246 | words: 2512
+TITLE: Roofing Normal, IL | Roof Repair & Replacement (46 chars)
+META: {'description': 'Best Reviewed Roofing in Normal, IL! ⭐⭐⭐⭐⭐4.91 / 5 stars (141 reviews) for Roofing. Give us a call now at (309) 249-9554 to obtain your free quote.', 'robots': 'follow, index, max-snippet:-1, max-video-preview:-1, max-image-preview:large', 'og:site_name': 'Normal Roofing Company', 'generator': 'Elementor 3.29.2; features: e_font_icon_svg, additional_custom_breakpoints, e_local_google_fonts, e_element_cache; settings: css_print_method-external, google_font-enabled, font_display-swap'}
+H1: ['Roofing in Normal, IL']
+H2: ['Shield Your Home with Experienced Local Roofing Professionals in Normal', 'Roofing company in Normal, Illinois', 'need a roof repair in Normal?', 'Roofing contractor Normal', 'Best Roofer in Normal', 'Why Choose Us', 'Service Areas', 'Detailed Service Section', 'Common Problems & Signs You Need Our Service', 'Common Questions Answered', 'Call Today for a Free Roofing in Normal, IL Quote']
+H3 count: 29 ['Experienced Professionals', 'Top-Grade Supplies', 'Dedicated to Your Needs', 'Affordable Pricing', 'Officially Licensed Roofing Experts', 'Fast & Reliable Service', "Increase your home's lifespan in Normal with a more durable roof.", 'Request a free quote in minutes', 'Roof Inspections', 'Roof Repairs', 'Roof Replacements', 'Roof Maintenance', 'Storm Damage Repair', 'Roof Leaks', 'Missing or Damaged Shingles']
+SCHEMA: ['GeoCoordinates', 'ImageObject', 'LocalBusiness', 'Organization', 'Place', 'PostalAddress', 'SearchAction', 'WebPage', 'WebSite']
+FORMS: 0
+TEL count: 11 by region: {'body': 11} numbers: {'9202499554': 11}
+phone-pattern in text: 10
+BUTTONS: [('body', 'Call (309) 249-9554'), ('body', 'Call Now: (309) 249-9554')]
+TRUST KEYWORDS: {'licensed': 3, 'insured': 2, 'guarantee': 3, 'years': 7, 'reviews': 2, 'emergency': 4, 'hail': 1, 'storm': 9, 'insurance claim': 3, 'insurance': 3, 'tarp': 1, 'Bloomington': 4, 'Normal': 34, 'Champaign': 3, 'Peoria': 3}
+  snip: 91 stars - 141 reviews Call Now: (309) 249-9554 Rapid response
+  snip: If your roof is more than 20 years old, it may be nearing the end of its l
+  snip: Asphalt shingle roofs typically last 15-30 years, while metal roofs can last 40-70 years
+  snip: Clay or tile roofs can even last over 100 years with proper maintenance
+INTERNAL LINKS: 23
+   b / | 
+   n /bloomington/ | Bloomington
+   n /champaign/ | Champaign
+   n /chimney-repair/ | Chimney Repair
+   n /commercial/ | Commercial
+   n /decatur/ | Decatur
+   n /emergency-roofer/ | Emergency Roofer
+   n /flat-roof-installation-repair/ | Flat Roofs
+   n /gutter-installation/ | Gutter Installation
+   n /lincoln/ | Lincoln
+   n /metal-roofing/ | Metal Roofing
+   n /peoria/ | Peoria
+   n /residential/ | Residential
+   n /roof-cleaning/ | Roof Cleaning
+   n /roof-inspection/ | Roof Inspection
+   n /roof-installation/ | Roof Installation
+   n /roof-maintenance/ | Roof Maintenance
+   n /roof-repair/ | Roof Repair
+   n /roof-replacement/ | Roof Replacement
+   n /shingle-roofing/ | Shingle Roofing
+   n /skylight-installation/ | Skylight Installation
+   n /storm-damage-roof-repair/ | Storm Damage Roof Repair
+   n /tile-roofing/ | Tile Roofing

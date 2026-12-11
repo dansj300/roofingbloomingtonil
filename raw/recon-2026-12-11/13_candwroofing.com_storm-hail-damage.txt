@@ -1,0 +1,28 @@
+===  https://candwroofing.com/storm-hail-damage/
+status/final: 200 https://candwroofing.com/storm-hail-damage/ | html bytes: 77174 | words: 874
+TITLE: Storm & Hail Damage - C & W Roofing (35 chars)
+META: {'description': 'Hail and Storm Damage Roof Repair and Replacement in Bloomington, Normal, and Surrounding Central Illinois Communities WHAT TO KNOW ABOUT Hail & STORM DAMAGE', 'robots': 'follow, index, max-snippet:-1, max-video-preview:-1, max-image-preview:large', 'og:site_name': 'C and W Roofing', 'generator': 'Site Kit by Google 1.191.0'}
+H1: ['Hail and Storm Damage Roof Repair and Replacement in Bloomington, Normal, and Surrounding Central Illinois Communities', 'WHAT TO KNOW ABOUT Hail & STORM DAMAGE']
+H2: ['WORKING WITH INSURANCE COMPANIES AFTER HAIL & STORM DAMAGE', 'WORKING WITH INSURANCE COMPANIES AFTER HAIL & STORM DAMAGE', 'Services', 'Contact Info', 'Service Areas']
+H3 count: 0 []
+SCHEMA: ['Article', 'ImageObject', 'Organization', 'Person', 'WebPage', 'WebSite']
+FORMS: 1
+TEL count: 4 by region: {'header': 1, 'body': 1, 'footer': 2} numbers: {'3092751440': 4}
+phone-pattern in text: 2
+BUTTONS: [('nav', 'Search'), ('header', '(309) 275-1440'), ('body', 'Get Free Estimate'), ('body', 'Emergency Repair')]
+TRUST KEYWORDS: {'licensed': 1, 'insured': 1, 'years': 4, 'free estimate': 1, 'reviews': 1, 'emergency': 4, '24/7': 2, 'hail': 17, 'storm': 21, 'wind': 3, 'insurance claim': 4, 'insurance': 8, 'Bloomington': 8, 'Normal': 8, 'Clinton': 2, 'Hudson': 1}
+  snip: With over 40 years of experience, our certified roofing pr
+  snip: With over 40 years of experience, our certified roofing pr
+  snip: W ABOUT Hail & STORM DAMAGE At C & W Roofing, we bring over 40 years of experience to every storm and hail d
+  snip: ssional Roofing Services in Bloomington-Normal, IL for Over 40 Years — Quality Craftsmanship, Honest Service
+INTERNAL LINKS: 10
+   h / | 
+   n /about/ | About
+   n /contact/ | Contact
+   n /gallery/ | Gallery
+   n /inspections-repairs/ | Inspections & Repairs
+   n /multi-home-roofing/ | Multi-Home Roofing
+   n /reviews/ | Reviews
+   n /services/ | Services
+   n /storm-hail-damage/ | Storm & Hail Damage
+   n /tear-off-replacement/ | Tear Off & Replacement

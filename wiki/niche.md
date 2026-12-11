@@ -50,6 +50,34 @@ Is roofing in Bloomington, IL worth a microsite, and what do we know about the n
 - Ahrefs batch: service variants (hail damage, storm damage, roof inspection, insurance claim, roof leak, gutters) for Bloomington, IL and Normal, IL, plus each candidate town in [towns.md](towns.md).
 - Page-1 sites for the core searches: their service pages, town pages, headings, FAQs, word counts. Capture to a dated `raw/recon-…/` folder, as the sister sites did.
 
+## Keyword data, recon batch (Source: Ahrefs, 2026-12-11; US monthly volume; blank KD = no score; 286 units)
+| Keyword | Volume |
+|---|---|
+| roof repair normal il | 100 |
+| roofing companies normal il | 80 |
+| metal roofing bloomington il | 80 |
+| hail damage roof bloomington il | 70 |
+| roofing contractors normal il | 60 |
+| roof replacement normal il | 50 |
+| gutters bloomington il | 40 |
+| roofers clinton il | 30 |
+| roofers pontiac il | 30 |
+| roof inspection bloomington il | 20 |
+| roofers hudson il | 20 |
+No data (zero): storm damage roof repair, roof leak repair (Bloomington); roofing in Towanda, Downs, Heyworth, Le Roy, Lexington, Danvers, Carlock, Ellsworth, Eureka, El Paso, McLean County.
+- **Hail is real demand:** "hail damage roof bloomington il" at 70 a month backs the owner's Q2 pillar.
+- **Metal roofing** (80) is a candidate for its own page at the structure step; Sundown and Central have one.
+- Gutters (40) is off our roofing-only brief; note only.
+
+## What recon showed (2026-12-11)
+Source: [recon-report.md](recon-report.md), per-site detail in [competitors.md](competitors.md), raw in `raw/recon-2026-12-11/`.
+- **Price of entry:** free estimate or inspection CTA; tap-to-call phone repeated down the page; a storm/hail/insurance page; separate roof replacement and repair pages; town pages; service and town pages of 2,000 to 3,100 words among the leaders.
+- **Competitors' proof** (reviews, GAF/CertainTeed/Owens Corning tiers, license numbers, years, warranties) is barred for us by the claims rules. We win on usefulness, sourcing and question-and-answer structure.
+- **Gaps we can own:** official sources (zero on 25 pages); roof permits in Bloomington, Normal and Clinton; how to check a roofer's Illinois license; hail facts with sources; question-style headings; a Bloomington-first, roofing-only, residential-only site.
+- **Results page shape** ("roofing bloomington il"): map pack (All Seasons, Sundown, Aloha), then Angi, GAF, Sundown, Yelp, BBB, All Seasons, TJ's, Action Roofing, Collins, Expertise, Nordine. Four of the top eight organic spots are directories.
+- **Exact-match competitor:** roofingnormal.com (Normal Roofing Company), a 23-page lead-gen-style template. It shows the model can rank here; it has no local depth.
+- **Insurance claim content to beat:** Sundown's `/insurance-claims/` (1,568 words; claim steps, ACV vs RCV, timeline; unsourced). Ours needs the same ground, sourced to the Illinois Department of Insurance, and must promise nothing about payouts.
+
 ## Watch-outs
 - **Name clash:** Bloomington, Indiana and Bloomington, Minnesota are both larger in search. Always write "Bloomington, Illinois" or "Bloomington, IL" in titles, headings and schema, and name McLean County.
 - Ahrefs cost: 470 units (320 keyword batch, 150 results page).

@@ -1,0 +1,65 @@
+===  https://sundownexteriors.com/roof-replacement-and-roof-installation/
+status/final: 200 https://sundownexteriors.com/roof-replacement-and-roof-installation/ | html bytes: 162803 | words: 2664
+TITLE: Professional Roofing Installation, Repair & Replacement Services (64 chars)
+META: {'robots': 'index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1', 'description': 'Roof leaking or damaged? For expert roof repair, replacement, and installation contact Sundown Exteriors today. Get a FREE roof inspection!', 'og:site_name': 'Sundown Exteriors', 'generator': 'Elementor 4.4.2; features: e_font_icon_svg, additional_custom_breakpoints; settings: css_print_method-external, google_font-enabled, font_display-auto; capabilities: elements,publish'}
+H1: ['Roof Replacement in Bloomington, IL']
+H2: ['Get A Free Estimate', 'Roof Leaks, Ceiling Stains, or Signs of Mold?', 'The Nation’s Most Durable and Attractive Roofing', 'Explore Our Roofing Options', 'Why Trust Sundown Exteriors with Your Roof?', 'Roof Replacement Reviews from Local Homeowners', 'Is Price a Concern?', 'Award-Winning Roofing Contractor in Bloomington, IL', 'Asphalt Shingles', 'Metal Roofing', 'Low Slope Roofing', 'For Information and Pricing, Contact Us Below']
+H3 count: 10 ['Low Slope Roofing', 'Metal Roofing', 'Asphalt Shingles', 'A Focus on Communication', 'Thorough Clean Up', 'We Go the Extra Mile', '3 Types of Asphalt Shingles for Ultimate Customization', 'Choosing a Metal Roofing Style', 'The Benefits of Metal Roofing', 'What You Need to Know']
+SCHEMA: ['BreadcrumbList', 'EntryPoint', 'ImageObject', 'ListItem', 'Organization', 'PropertyValueSpecification', 'ReadAction', 'SearchAction', 'WebPage', 'WebSite']
+FORMS: 0
+TEL count: 12 by region: {'header': 2, 'body': 8, 'footer': 2} numbers: {'3092756801': 11, '2177379117': 1}
+phone-pattern in text: 11
+BUTTONS: [('body', '(309) 275-6801'), ('body', 'Schedule Your Roof Consultation Today'), ('body', 'Get My Free Estimate'), ('body', 'Call Us Now (309) 275-6801'), ('body', 'Call (309) 275-6801'), ('body', 'Contact Us'), ('body', 'Call Us at (309) 275-6801'), ('body', 'Head Over to Asphalt Shingles'), ('body', 'Head Over to Metal Roofing'), ('body', 'Head Over to Low Slope Roofing'), ('body', 'Repair or Replace? Learn the Difference'), ('body', 'Request a Free Estimate')]
+TRUST KEYWORDS: {'licensed': 1, 'licen[cs]e ?(?:#|no\\.?|number)? ?:? ?\\d{4,}': 1, 'warranty': 4, 'years': 6, 'free estimate': 4, 'reviews': 2, 'testimonial': 2, 'CertainTeed': 3, 'Owens Corning': 3, 'hail': 2, 'storm': 5, 'wind': 18, 'insurance claim': 2, 'insurance': 3, 'tarp': 1, 'McLean County': 1, 'Bloomington': 9, 'Normal': 1, 'Peoria': 3}
+  snip: t peace of mind | Proudly Serving Central Illinois for Over 20 Years (309) 275-6801 Roofing Asphalt Shingles
+  snip: They’re lightweight and durable, with a lifespan of up to 20 years
+  snip: o blow-off during severe weather, they typically last 15 to 20 years if installed properly
+  snip: multi-dimensional texture, which allows them to last up to 30 years
+  snip: nty on your roof replacement could last anywhere from 20 to 50 years
+  snip: Illinois License #104016185 Privacy Policy
+INTERNAL LINKS: 45
+   h / | 
+   n /about-our-bloomington-general-contractor/ | About Us
+   n /areas-we-serve/ | Areas We Serve
+   n /asphalt-shingles/ | Asphalt Shingles
+   n /bay-windows/ | Bay Windows
+   n /blog/ | Learning Center
+   n /bow-windows/ | Bow Windows
+   n /casement-windows/ | Casement Windows
+   n /community-involvement/ | Community Involvement
+   n /door-replacement-installation/ | Doors
+   n /double-hung-windows/ | Double Hung Windows
+   n /entry-doors/ | Entry Doors
+   n /fixed-windows/ | Fixed Windows
+   n /frequently-asked-questions/ | Frequently Asked Questions
+   n /get-in-touch/ | Contact
+   n /gutter-installation/ | Gutters
+   n /insurance-claims/ | Insurance Claims
+   n /low-slope-roofing/ | Low Slope Roofing
+   n /metal-roofing/ | Metal Roofing
+   n /metal-siding/ | Metal Siding
+   n /our-team/ | Our Team
+   n /patio-doors/ | Patio Doors
+   n /price-comparison-guide/ | Price Comparison Guide
+   f /privacy-policy/ | Privacy Policy
+   n /recent-projects/ | Recent Projects
+   n /referrals/ | Referrals
+   n /repair-or-replace/ | Repair or Replace?
+   n /replacement-window-options/ | Replacement Window Options
+   n /roof-replacement-and-roof-installation/ | Roofing
+   n /roofing-company-bloomington-il/ | Bloomington
+   n /roofing-company-lincoln-il/ | Lincoln
+   n /roofing-company-peoria-il/ | Peoria
+   n /safety-and-warranties/ | Safety And Warranties
+   n /shutters/ | Shutters
+   n /siding-replacement-installation/ | Siding
+   n /skylight-windows/ | Skylights
+   n /slider-windows/ | Slider Windows
+   n /soffits-and-fascia/ | Soffits and Fascia
+   n /storm-doors/ | Storm Doors
+   n /sundown-exterior-careers/ | Careers
+   n /testimonials/ | Testimonials
+   n /video-gallery/ | Video Gallery
+   n /vinyl-siding/ | Vinyl Siding
+   n /window-replacement-installation/ | Windows
+   f /wp-content/uploads/2026/10/LICENSED-ROOFING-CONTRACTOR.pdf | Licensed Roofing Contractor

@@ -1,0 +1,61 @@
+===  https://sundownexteriors.com/insurance-claims/
+status/final: 200 https://sundownexteriors.com/insurance-claims/ | html bytes: 133780 | words: 1568
+TITLE: Insurance Claims for Storm Damage | Sundown Exteriors (53 chars)
+META: {'robots': 'index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1', 'description': 'Storm damage insurance claims explained: when to file, the 8-step claim process, ACV vs. RCV, deductibles and supplements. Free estimates in Bloomington.', 'og:site_name': 'Sundown Exteriors', 'generator': 'Elementor 4.4.2; features: e_font_icon_svg, additional_custom_breakpoints; settings: css_print_method-external, google_font-enabled, font_display-auto; capabilities: elements,publish'}
+H1: ['Insurance Claims']
+H2: ['Get A Free Estimate', 'What Is an Insurance Claim?', 'When Should You File a Claim?', 'What Is the Claim Process?', 'Be Prepared and Avoid Common Mistakes', 'Understanding Your Insurance Estimate', 'What If the Estimate Seems Too Low?', 'Typical Storm Claim Timeline', 'Contact Us for a Free Estimate']
+H3 count: 20 ['A Damaging Event Occurred', 'Evidence of Damage Exists', 'The Damage Is Significant', 'A Qualified Inspection Confirms Damage', "It's a Covered Event, Not Normal Aging", "You're Within the Reporting Requirements", 'Document the Damage', 'Prevent Further Damage', 'Contact Your Insurance Company', 'Schedule an Inspection', 'Review the Insurance Estimate', 'Select a Contractor', 'Complete Repairs', 'Final Payment', "Information You'll Typically Need"]
+SCHEMA: ['BreadcrumbList', 'EntryPoint', 'ImageObject', 'ListItem', 'Organization', 'PropertyValueSpecification', 'ReadAction', 'SearchAction', 'WebPage', 'WebSite']
+FORMS: 0
+TEL count: 6 by region: {'header': 2, 'body': 2, 'footer': 2} numbers: {'3092756801': 5, '2177379117': 1}
+phone-pattern in text: 5
+BUTTONS: [('body', '(309) 275-6801'), ('body', 'Book a Storm Damage Inspection'), ('body', 'Repair or Replace? Learn the Difference'), ('body', 'Request a Free Estimate'), ('body', 'Call (309) 275-6801')]
+TRUST KEYWORDS: {'licensed': 2, 'insured': 1, 'licen[cs]e ?(?:#|no\\.?|number)? ?:? ?\\d{4,}': 1, 'warranty': 2, 'years': 1, 'free estimate': 3, 'testimonial': 2, 'emergency': 3, 'permit': 1, 'hail': 5, 'storm': 16, 'wind': 23, 'insurance claim': 9, 'insurance': 36, 'tarp': 1, 'Bloomington': 4, 'Normal': 1, 'Peoria': 2}
+  snip: t peace of mind | Proudly Serving Central Illinois for Over 20 Years (309) 275-6801 Roofing Asphalt Shingles
+  snip: Illinois License #104016185 Privacy Policy
+INTERNAL LINKS: 45
+   h / | 
+   n /about-our-bloomington-general-contractor/ | About Us
+   n /areas-we-serve/ | Areas We Serve
+   n /asphalt-shingles/ | Asphalt Shingles
+   n /bay-windows/ | Bay Windows
+   n /blog/ | Learning Center
+   n /bow-windows/ | Bow Windows
+   n /casement-windows/ | Casement Windows
+   n /community-involvement/ | Community Involvement
+   n /door-replacement-installation/ | Doors
+   n /double-hung-windows/ | Double Hung Windows
+   n /entry-doors/ | Entry Doors
+   n /fixed-windows/ | Fixed Windows
+   n /frequently-asked-questions/ | Frequently Asked Questions
+   n /get-in-touch/ | Contact
+   n /gutter-installation/ | Gutters
+   n /insurance-claims/ | Insurance Claims
+   n /low-slope-roofing/ | Low Slope Roofing
+   n /metal-roofing/ | Metal Roofing
+   n /metal-siding/ | Metal Siding
+   n /our-team/ | Our Team
+   n /patio-doors/ | Patio Doors
+   n /price-comparison-guide/ | Price Comparison Guide
+   f /privacy-policy/ | Privacy Policy
+   n /recent-projects/ | Recent Projects
+   n /referrals/ | Referrals
+   n /repair-or-replace/ | Repair or Replace?
+   n /replacement-window-options/ | Replacement Window Options
+   n /roof-replacement-and-roof-installation/ | Roofing
+   n /roofing-company-bloomington-il/ | Bloomington
+   n /roofing-company-lincoln-il/ | Lincoln
+   n /roofing-company-peoria-il/ | Peoria
+   n /safety-and-warranties/ | Safety And Warranties
+   n /shutters/ | Shutters
+   n /siding-replacement-installation/ | Siding
+   n /skylight-windows/ | Skylights
+   n /slider-windows/ | Slider Windows
+   n /soffits-and-fascia/ | Soffits and Fascia
+   n /storm-doors/ | Storm Doors
+   n /sundown-exterior-careers/ | Careers
+   n /testimonials/ | Testimonials
+   n /video-gallery/ | Video Gallery
+   n /vinyl-siding/ | Vinyl Siding
+   n /window-replacement-installation/ | Windows
+   f /wp-content/uploads/2026/10/LICENSED-ROOFING-CONTRACTOR.pdf | Licensed Roofing Contractor

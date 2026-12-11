@@ -52,7 +52,7 @@ Carried from the sister sites, with hail and storms moved up for Bloomington (ow
 5. **Trust.**
 6. **Easy to reach.** Phone and estimate button at the top and repeated down every page (proved out in Metairie's recon).
 7. **Plain, sourced answers.** Headings are homeowners' questions, answered with official sources.
-Recon (step 8) may add or reorder pillars.
+Recon (step 8, [recon-report.md](recon-report.md)) confirmed the order: hail and storm is the shared language, and pillar 7 (plain, sourced answers) is the clearest gap: no competitor page cites an official source. Pillar 6 also holds: four of nine competitors make the phone hard to tap.
 
 ## Voice
 - Authoritative. Sounds like a native of the area who knows the people, knows the houses and roofs, and loves the area for its beauty and residential architecture.

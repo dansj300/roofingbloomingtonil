@@ -1,0 +1,42 @@
+===  https://roofingnormal.com/bloomington/
+status/final: 200 https://roofingnormal.com/bloomington/ | html bytes: 126308 | words: 2203
+TITLE: Roofing Contractor in Bloomington, IL - Normal Roofing Company (62 chars)
+META: {'description': 'Roofing Contractor in Bloomington, IL 4.91 / 5 stars (141 reviews).', 'robots': 'follow, index, max-snippet:-1, max-video-preview:-1, max-image-preview:large', 'og:site_name': 'Normal Roofing Company', 'generator': 'Elementor 3.29.2; features: e_font_icon_svg, additional_custom_breakpoints, e_local_google_fonts, e_element_cache; settings: css_print_method-external, google_font-enabled, font_display-swap'}
+H1: ['Roofing Contractor in Bloomington, IL']
+H2: ['Why us?', 'Protect Your Home with a Reliable Roof\u200b in Normal', 'Request a free consultation in minutes', 'Best Roofer in Bloomington', 'Why Choose Normal Roofing Company?', 'Our Bloomington Service Areas', 'Detailed Roofing Services', 'Common Roofing Problems in Bloomington', 'Signs You Need Bloomington Roofing Services', 'Give us a call / Get a Free Quote in Bloomington Today!', 'Fix your damaged roof this week']
+H3 count: 24 ['Premium Roofing Components', 'Cost-Effective Solutions', 'Skilled Roofing Experts', 'Quick & Trustworthy Assistance', 'Customer Satisfaction', 'Qualified & Secure', 'Roof Repair', 'Roof Replacement', 'Roof Maintenance', 'Hail Damage', 'Wind Damage', 'Ice Dams', 'Water Leaks', 'Aging and Wear', 'Moss and Algae Growth']
+SCHEMA: ['BreadcrumbList', 'ListItem']
+FORMS: 0
+TEL count: 14 by region: {'body': 14} numbers: {'9202499554': 14}
+phone-pattern in text: 13
+BUTTONS: [('body', 'Call (309) 249-9554'), ('body', 'Call Us: (309) 249-9554'), ('body', 'Call Now: (309) 249-9554')]
+TRUST KEYWORDS: {'licensed': 2, 'insured': 2, 'guarantee': 2, 'years': 3, 'free inspection': 1, 'reviews': 3, 'emergency': 2, 'hail': 5, 'storm': 8, 'wind': 4, 'ice dam': 4, 'Bloomington': 23, 'Normal': 22, 'Hudson': 1, 'Champaign': 3, 'Peoria': 4, 'family': 1}
+  snip: 91 / 5 stars (141 reviews) Normal Roofing Company 4
+  snip: 91 stars - 141 reviews reviews 4
+  snip: hy Choose Normal Roofing Company? Extensive Experience Over 15 years serving the Bloomington community
+  snip: The average asphalt shingle roof lasts 15 to 20 years in Bloomington
+  snip: Most asphalt shingle roofs last 15-20 years
+INTERNAL LINKS: 23
+   b / | 
+   n /bloomington/ | Bloomington
+   n /champaign/ | Champaign
+   n /chimney-repair/ | Chimney Repair
+   n /commercial/ | Commercial
+   n /decatur/ | Decatur
+   n /emergency-roofer/ | Emergency Roofer
+   n /flat-roof-installation-repair/ | Flat Roofs
+   n /gutter-installation/ | Gutter Installation
+   n /lincoln/ | Lincoln
+   n /metal-roofing/ | Metal Roofing
+   n /peoria/ | Peoria
+   n /residential/ | Residential
+   n /roof-cleaning/ | Roof Cleaning
+   n /roof-inspection/ | Roof Inspection
+   n /roof-installation/ | Roof Installation
+   n /roof-maintenance/ | Roof Maintenance
+   n /roof-repair/ | Roof Repair
+   n /roof-replacement/ | Roof Replacement
+   n /shingle-roofing/ | Shingle Roofing
+   n /skylight-installation/ | Skylight Installation
+   n /storm-damage-roof-repair/ | Storm Damage Roof Repair
+   n /tile-roofing/ | Tile Roofing

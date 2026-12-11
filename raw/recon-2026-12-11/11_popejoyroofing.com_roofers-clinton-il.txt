@@ -1,0 +1,38 @@
+===  https://www.popejoyroofing.com/roofers-clinton-il/
+status/final: 200 https://www.popejoyroofing.com/roofers-clinton-il/ | html bytes: 51975 | words: 750
+TITLE: Roofers Clinton IL | Trusted Local Roofing Contractors (54 chars)
+META: {'description': 'Need roofers in Clinton, IL? Popejoy Roofing is a local roofing contractor serving DeWitt County: roof repair, flashing & Malarkey shingle roofs. Free quotes.', 'robots': 'follow, index, max-snippet:-1, max-video-preview:-1, max-image-preview:large', 'og:site_name': 'Popejoy Roofing, Inc', 'generator': 'Site Kit by Google 1.193.0'}
+H1: ['Roofers Clinton IL – Local Roofing Contractors for DeWitt County']
+H2: ['Roofers in Clinton IL When You Need Them', 'What Our Roofers Can Do', 'How We Set Ourselves Apart', 'Contact Our Office', 'Contact Us']
+H3 count: 3 ['Inspection', 'Roofing', 'And More']
+SCHEMA: ['AdministrativeArea', 'Article', 'City', 'ContactPoint', 'ImageObject', 'Offer', 'OfferCatalog', 'Organization', 'Person', 'Place', 'PostalAddress', 'RoofingContractor', 'Service', 'State', 'WebPage', 'WebSite']
+FORMS: 0
+TEL count: 4 by region: {'header': 2, 'body': 1, 'footer': 1} numbers: {'2176002464': 2, '3092205359': 1, '3095304204': 1}
+phone-pattern in text: 4
+BUTTONS: [('header', 'design your own roof'), ('header', 'Request a Free Quote')]
+TRUST KEYWORDS: {'licensed': 1, 'insured': 1, 'warranty': 1, 'financing': 1, 'reviews': 3, 'Bloomington': 3, 'Normal': 3, 'Clinton': 6, 'Champaign': 3}
+INTERNAL LINKS: 24
+   h / | 
+   n /bloomington-normal-roofing-contractor/ | Bloomington-Normal
+   n /champaign-urbana-roofing-contractor/ | Champaign-Urbana
+   n /client-reviews/ | Client Reviews
+   n /contact-us/ | Contact Us
+   b /flashing-repair-champaign-il/ | flashing
+   h /free-estimate/ | Request a Free Quote
+   f /gallery/ | Portfolio
+   f /privacy-policy/ | Privacy Policy
+   b /roof-repair-champaign-il/ | roof repair
+   b /roof-replacement-champaign-il/ | replacement
+   b /roofing-company-clinton-il/ | small company
+   b /roofing-contractors-champaign-il/ | roofing contractor
+   b /roofing-contractors-clinton-il/ | contractors
+   n /roofing-exterior-services/ | Services
+   n /roofing-exterior-services/commercial-roofing/ | Commercial Roofing
+   n /roofing-exterior-services/commercial-roofing/versico-roofing-systems/ | Versico Roofing Systems
+   n /roofing-exterior-services/roof-installation-replacement/ | Roof Installation & Replacement
+   n /roofing-exterior-services/roof-installation-replacement/malarkey-shingles/ | Malarkey Shingles
+   n /roofing-exterior-services/roof-repair/ | Roof Repair
+   n /roofing-exterior-services/roof-repair/chimney-flashing-repair/ | Chimney & Flashing Repair
+   n /roofing-exterior-services/siding-installation/ | Siding Installation
+   b /roofs-champaign-il/ | roof
+   n /why-hire-us-for-your-roofing-job/ | Why Hire Us

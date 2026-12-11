@@ -1,0 +1,62 @@
+===  https://sundownexteriors.com/roofing-company-bloomington-il/
+status/final: 200 https://sundownexteriors.com/roofing-company-bloomington-il/ | html bytes: 128112 | words: 1011
+TITLE: Roofing Company in Bloomington, IL | Sundown Exteriors (54 chars)
+META: {'robots': 'index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1', 'description': 'If you’re looking for a roofing company in Bloomington, IL, nobody is as dedicated to your satisfaction as Sundown Exteriors. Learn more and contact us today.', 'og:site_name': 'Sundown Exteriors', 'generator': 'Elementor 4.4.2; features: e_font_icon_svg, additional_custom_breakpoints; settings: css_print_method-external, google_font-enabled, font_display-auto; capabilities: elements,publish'}
+H1: ['Roofing Company Bloomington, IL']
+H2: ['Get A Free Estimate', 'Hire a Top Rated Local® Roofing Company in Bloomington, IL', 'Is price a concern?', 'Why Trust Sundown Exteriors With Your Home?', 'Why Hire Sundown Exteriors over other Roofing Contractors in Bloomington, IL?', 'How We Serve Bloomington', 'Peace of Mind Guaranteed Every Time!', 'Repairs', 'Our Commitment to Our Customers', 'Affordable Roofing Options', 'Functional Design', 'We’re Dedicated to Bloomington']
+H3 count: 0 []
+SCHEMA: ['BreadcrumbList', 'EntryPoint', 'ImageObject', 'ListItem', 'Organization', 'PropertyValueSpecification', 'ReadAction', 'SearchAction', 'WebPage', 'WebSite']
+FORMS: 0
+TEL count: 9 by region: {'header': 2, 'body': 5, 'footer': 2} numbers: {'3092756801': 8, '2177379117': 1}
+phone-pattern in text: 6
+BUTTONS: [('body', '(309) 275-6801'), ('body', 'Call Now'), ('body', 'Request Roofing Pricing'), ('body', 'Or Call (309) 275-6801'), ('body', 'Get In Touch'), ('body', 'Free Roof Inspection'), ('body', 'Call Us Now')]
+TRUST KEYWORDS: {'licensed': 1, 'licen[cs]e ?(?:#|no\\.?|number)? ?:? ?\\d{4,}': 1, 'warranty': 4, 'guarantee': 1, 'years': 2, 'free estimate': 1, 'testimonial': 2, 'storm': 3, 'wind': 17, 'insurance claim': 2, 'insurance': 3, 'Bloomington': 19, 'Normal': 1, 'Peoria': 3}
+  snip: t peace of mind | Proudly Serving Central Illinois for Over 20 Years (309) 275-6801 Roofing Asphalt Shingles
+  snip: Go The Extra Mile To Make Sure Everything Is Done Perfectly 20+ Years Experience Serving The People Of Illino
+  snip: Illinois License #104016185 Privacy Policy
+INTERNAL LINKS: 45
+   h / | 
+   n /about-our-bloomington-general-contractor/ | About Us
+   n /areas-we-serve/ | Areas We Serve
+   n /asphalt-shingles/ | Asphalt Shingles
+   n /bay-windows/ | Bay Windows
+   n /blog/ | Learning Center
+   n /bow-windows/ | Bow Windows
+   n /casement-windows/ | Casement Windows
+   n /community-involvement/ | Community Involvement
+   n /door-replacement-installation/ | Doors
+   n /double-hung-windows/ | Double Hung Windows
+   n /entry-doors/ | Entry Doors
+   n /fixed-windows/ | Fixed Windows
+   n /frequently-asked-questions/ | Frequently Asked Questions
+   n /get-in-touch/ | Contact
+   n /gutter-installation/ | Gutters
+   n /insurance-claims/ | Insurance Claims
+   n /low-slope-roofing/ | Low Slope Roofing
+   n /metal-roofing/ | Metal Roofing
+   n /metal-siding/ | Metal Siding
+   n /our-team/ | Our Team
+   n /patio-doors/ | Patio Doors
+   n /price-comparison-guide/ | Price Comparison Guide
+   f /privacy-policy/ | Privacy Policy
+   n /recent-projects/ | Recent Projects
+   n /referrals/ | Referrals
+   n /repair-or-replace/ | Repair or Replace?
+   n /replacement-window-options/ | Replacement Window Options
+   n /roof-replacement-and-roof-installation/ | Roofing
+   n /roofing-company-bloomington-il/ | Bloomington
+   n /roofing-company-lincoln-il/ | Lincoln
+   n /roofing-company-peoria-il/ | Peoria
+   n /safety-and-warranties/ | Safety And Warranties
+   n /shutters/ | Shutters
+   n /siding-replacement-installation/ | Siding
+   n /skylight-windows/ | Skylights
+   n /slider-windows/ | Slider Windows
+   n /soffits-and-fascia/ | Soffits and Fascia
+   n /storm-doors/ | Storm Doors
+   n /sundown-exterior-careers/ | Careers
+   n /testimonials/ | Testimonials
+   n /video-gallery/ | Video Gallery
+   n /vinyl-siding/ | Vinyl Siding
+   n /window-replacement-installation/ | Windows
+   f /wp-content/uploads/2026/10/LICENSED-ROOFING-CONTRACTOR.pdf | Licensed Roofing Contractor

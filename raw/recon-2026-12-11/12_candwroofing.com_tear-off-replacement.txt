@@ -1,0 +1,27 @@
+===  https://candwroofing.com/tear-off-replacement/
+status/final: 200 https://candwroofing.com/tear-off-replacement/ | html bytes: 69187 | words: 485
+TITLE: Tear Off & Replacement - C & W Roofing (38 chars)
+META: {'description': 'THE ROOF REPLACEMENT AND TEAR-OFF PROCESS A roof replacement is essential for maintaining the safety, performance, and longevity of your home or building.', 'robots': 'follow, index, max-snippet:-1, max-video-preview:-1, max-image-preview:large', 'og:site_name': 'C and W Roofing', 'generator': 'Site Kit by Google 1.191.0'}
+H1: ['Tear Off & Replacement', 'THE IMPORTANCE OF ROOF REPLACEMENT AND TEAR-OFFS', 'THE IMPORTANCE OF ROOF REPLACEMENT AND TEAR-OFFS']
+H2: ['THE ROOF REPLACEMENT AND TEAR-OFF PROCESS', 'Services', 'Contact Info', 'Service Areas']
+H3 count: 0 []
+SCHEMA: ['Article', 'ImageObject', 'Organization', 'Person', 'WebPage', 'WebSite']
+FORMS: 1
+TEL count: 4 by region: {'header': 1, 'body': 1, 'footer': 2} numbers: {'3092751440': 4}
+phone-pattern in text: 2
+BUTTONS: [('nav', 'Search'), ('header', '(309) 275-1440'), ('body', 'Get Free Estimate'), ('body', 'Emergency Repair')]
+TRUST KEYWORDS: {'licensed': 1, 'insured': 1, 'years': 3, 'free estimate': 1, 'reviews': 1, 'emergency': 2, 'hail': 2, 'storm': 4, 'Bloomington': 5, 'Normal': 5, 'Clinton': 5, 'Hudson': 1}
+  snip: of its lifespan—most roofing materials last between 15 and 25 years, depending on the material type and qua
+  snip: of its lifespan—most roofing materials last between 15 and 25 years, depending on the material type and qua
+  snip: ssional Roofing Services in Bloomington-Normal, IL for Over 40 Years — Quality Craftsmanship, Honest Service
+INTERNAL LINKS: 10
+   h / | 
+   n /about/ | About
+   n /contact/ | Contact
+   n /gallery/ | Gallery
+   n /inspections-repairs/ | Inspections & Repairs
+   n /multi-home-roofing/ | Multi-Home Roofing
+   n /reviews/ | Reviews
+   n /services/ | Services
+   n /storm-hail-damage/ | Storm & Hail Damage
+   n /tear-off-replacement/ | Tear Off & Replacement

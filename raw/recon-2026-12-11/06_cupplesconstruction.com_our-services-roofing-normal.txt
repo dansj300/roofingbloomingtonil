@@ -1,0 +1,51 @@
+===  https://www.cupplesconstruction.com/our-services-roofing-normal/
+status/final: 200 https://www.cupplesconstruction.com/our-services-roofing-normal/ | html bytes: 114593 | words: 3105
+TITLE: Roofing Contractor Normal IL | GAF Master Elite | Cupples (57 chars)
+META: {'robots': 'index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1', 'description': 'Roof repair and replacement from a roofing company based in Normal, IL. GAF Master Elite, storm and insurance claim help.', 'og:site_name': 'Cupples Construction and Roofing', 'generator': 'Elementor 4.4.3; features: e_font_icon_svg, additional_custom_breakpoints; settings: css_print_method-external, google_font-enabled, font_display-swap'}
+H1: ['Roofing Contractor in Normal, IL']
+H2: ['Normal Is Home', 'What Working in Your Own Hometown Looks Like', 'Roofing Services in Normal, IL', 'Normal Roofing Conditions Worth Understanding', 'Materials and Warranty', 'How to Choose a Roofing Company in Normal, IL', 'Normal Neighborhoods Served', 'Why Cupples for Normal Roofing', 'Cupples Service Area Beyond Normal', 'Frequently Asked Questions: Normal Roofing', 'When You’re Ready', 'Other Services']
+H3 count: 23 ['service location', 'Roof Repair in Normal, IL', 'Roof Replacement', 'Storm Damage Response', 'Emergency Tarping and Active-Leak Stabilization', 'Roof Leak Detection', 'GAF Master Elite Installation', 'Roof Inspections', 'Open Prairie Wind Exposure', 'Spring Hail Season', 'Freeze-Thaw Cycles and Ice Dams', 'Mixed Housing Stock', 'Do you do roof repair in Normal, IL, or only replacements?', 'How much does a roof replacement cost in Normal?', 'How long does a Normal roof replacement take?']
+SCHEMA: ['Answer', 'BreadcrumbList', 'City', 'EducationalOccupationalCredential', 'EntryPoint', 'FAQPage', 'GeoCoordinates', 'ImageObject', 'ListItem', 'OpeningHoursSpecification', 'Organization', 'Person', 'PostalAddress', 'PropertyValueSpecification', 'Question', 'ReadAction', 'RoofingContractor', 'SearchAction', 'WebPage', 'WebSite']
+FORMS: 0
+TEL count: 3 by region: {'header': 1, 'body': 1, 'footer': 1} numbers: {'3098264377': 3}
+phone-pattern in text: 3
+BUTTONS: [('nav', 'X'), ('header', "Let's Talk"), ('body', 'Lets Talk About Your Roofing'), ('body', 'Call Brian & The Family')]
+TRUST KEYWORDS: {'licensed': 3, 'insured': 3, 'Roofing License': 1, 'warranty': 21, 'years': 4, 'financing': 1, 'GAF': 18, 'emergency': 6, '24/7': 1, 'hail': 17, 'storm': 21, 'wind': 12, 'insurance claim': 4, 'insurance': 8, 'ice dam': 2, 'tarp': 3, 'McLean County': 3, 'Bloomington': 9, 'Normal': 65, 'Champaign': 2, 'Peoria': 3, 'family': 6, 'veteran': 1}
+INTERNAL LINKS: 37
+   h / | 
+   b /2025/08/14/storm-damage-roof-repair-bloomington-normal-il/ | storm damage roof repair in Bloomington and Normal
+   b /2026/01/08/class-4-roof-shingles-advanced-impact-protection-for-modern-roofing-systems/ | Class 4 impact-resistant shingles
+   b /2026/01/21/what-homeowners-should-know-about-illinois-roofing-requirements/ | guide to Illinois roofing requirements
+   b /2026/01/31/winter-proofing-your-roof-illinois-snow-seasons/ | Winter-proofing your roof for Illinois snow season
+   b /2026/02/09/the-silent-roof-failures-that-dont-leak-until-its-too-late/ | the silent roof failures that don’t leak until it’
+   b /2026/02/13/why-good-enough-roofing-installations-fail-prematurely/ | why “good enough” roofing installations fail prema
+   b /2026/02/18/how-roof-ventilation-mistakes-shorten-shingle-lifespan/ | How roof ventilation mistakes shorten shingle life
+   b /2026/03/12/complete-guide-to-roof-inspections-in-illinois/ | complete guide to roof inspections in Illinois
+   b /2026/03/14/signs-you-need-roof-repair-before-it-starts-leaking/ | the signs you need roof repair before it starts le
+   b /2026/03/17/roof-repair-vs-roof-replacement-which-is-better-for-illinois-homes/ | roof repair vs replacement guide
+   b /2026/03/24/how-to-spot-hail-damage-on-your-roof/ | how to spot hail damage guide
+   b /2026/03/26/storm-damage-roof-inspection-checklist-for-illinois-homeowners/ | storm damage roof inspection checklist
+   b /2026/03/29/what-to-do-after-a-roof-storm-in-illinois/ | what to do after a roof storm in Illinois guide
+   b /2026/06/29/roof-financing-illinois/ | roof financing in Illinois
+   n /about-us-blog/ | Blog
+   n /about-us-our-team/ | Our Team
+   n /about-us-our-work/ | Our Work
+   n /contact-us/ | Contact Us
+   b /emergency-roofing-illinois/ | Emergency Roofing Illinois page
+   b /gaf-master-elite-roofing-illinois/ | GAF Master Elite warranty path
+   n /our-services-commercial/ | Commercial
+   n /our-services-gutters/ | Gutters
+   b /our-services-roofing-bloomington/ | the Bloomington roofing contractor page
+   b /our-services-roofing-champaign/ | Champaign roofing page
+   f /our-services-roofing-decatur/ | Decatur
+   f /our-services-roofing-effingham/ | Effingham
+   f /our-services-roofing-normal/ | Normal
+   b /our-services-roofing-peoria/ | Peoria roofing page
+   f /our-services-roofing-springfield/ | Springfield
+   f /our-services-roofing-urbana/ | Urbana
+   n /our-services-roofing/ | Roofing
+   n /our-services-siding/ | Siding
+   b /roof-leak-detection-illinois/ | Roof Leak Detection Illinois page
+   n /service-area/ | Service Area
+   b /storm-damage-roof-repair-illinois/ | Storm Damage Roof Repair Illinois page
+   f /terms-and-conditions/ | © 2026 Cupples Construction. All rights reserved. 

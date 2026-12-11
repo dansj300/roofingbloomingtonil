@@ -1,0 +1,76 @@
+Browser captures, 2026-12-11 (Claude, built-in browser, JavaScript extraction of structure only; no page text copied).
+Used for sites that refuse plain downloads (Cloudflare "Just a moment..." 403: All Seasons Roofing; connection failures: Central Roofing) or that build navigation in JavaScript (Aloha).
+Fields: title (length), meta description, H1, H2, H3 count, words, forms, schema types, tel links by region:number, phone-pattern count in text, buttons by region, keyword counts, internal links (region letter + link text).
+
+=== https://allseasonsroofing-il.com/  (homepage)
+title: Roofing & Siding Contractors | All Seasons Roofing (50)
+meta: All Seasons Roofing - Certified roofing and siding contractor in Bloomington, IL. ...
+H1: "PREFERRED Exterior Specialists"
+H2: We've Got You Covered | Do you have an insurance claim? | We would love to hear from you!
+H3 count 6 | words 375 | forms 1
+schema: LocalBusiness, PostalAddress, GeoCoordinates, FAQPage, Question, Answer
+tel: body:3095851439 x1 | phone pattern in text: 2 (also "GIVE US A CALL 309-585-1439" in header as plain text, not a link)
+buttons: Get an Estimate | Our Services | Join Our Team | Leave a Review | LEARN MORE | Send Message
+keywords: insurance 2, Bloomington 2, Normal 1, family 1
+internal links (16): / | /about-us/about-asr | /about-us/blogs | /about-us/privacy-policy | /services/roofing | /services/siding | /services/gutters | /services/windows | /products | /contact-us/contact-us | /contact-us/join-the-team | /home | /contact-us | /about-us | /services | /sitemap
+No town pages.
+
+=== https://allseasonsroofing-il.com/services/roofing  (main service page)
+title: Roofers in Bloomington IL | All Seasons Roofing (47)
+meta: ...CertainTeed certified roofing contractor serving Bloomington-Normal and the surrounding areas...
+H1: "ROOFING"
+H2: Repair and Replacement | (2 empty) | Roofing Contractors in Bloomington & Pontiac IL | We would love to hear from you!
+H3: Asphalt Shingles | Metal Roofing | Rubber Flat Roofing
+words 304 | forms 1 | schema: LocalBusiness, FAQPage
+tel: body:3095851439 x1
+buttons: Get an Estimate | Learn More | Send Message
+keywords: CertainTeed 1, Owens Corning 1, Bloomington 4
+
+=== https://www.centralroofingllc.net/  (homepage)
+title: Illinois Roofing Contractor | Central Roofing | Central Illinois (64)
+meta: ...commercial roofing and residential Illinois roofing contractor and also ranked as a top 100 roofing company in the country!
+H1: Central Roofing LLC - Your Illinois Trusted Roofing Contractor
+H2: Residential Roofing | Commercial Roofing | Central Roofing Also Offers Storm Damage Services | We Are A Top Rated Illinois Roofing Contractor! | GET A FREE ROOFING ESTIMATE
+words 934 | forms 2 | schema: Organization, WebPage, BreadcrumbList, WebSite (no LocalBusiness/RoofingContractor)
+tel links: 0 (phone appears 3 times as plain text, not tappable)
+buttons: Residential Services | Commercial Services | LEARN MORE | slider controls | footer: REQUEST AN ESTIMATE
+keywords: licensed 1, insured 1, Illinois license number pattern (104.0...) 1, reviews 1, emergency 1, storm 2, insurance 1, Bloomington 2, family 1
+internal links (header menu): /commercial-roofing/ (+ epdm, tpo, coatings, pvc) | /stone-coated-steel/ | /modified-bitumen-roofing/ | /metal-roofing/ | /residential-roofing/ | /shingle-roof-installation/ | /roof-storm-damage-repair/ | /gallery/ | /central-roofing/ (About) | /contact-us-central-roofing-illinois/ | /roofing-blog/ | /careers/ | /roof-repairs/ | /privacy-policy/
+town pages (17, in header menu): /bloomington-roofing/ /bourbonnais-illinois-roofing/ /champaign-roofing/ /roofing-charleston-il/ /central-roofing-chatham-roofing-contractor/ /decatur-roofing/ /effingham-roofing/ /forsyth-roofing/ /kankakee-illinois-roofing/ /mahomet-roofing/ /mattoon-roofing/ /mt-zion-illinois-roofing/ /normal-illinois-roofing/ /shelbyville-illinois-roofing/ /springfield-illinois-roofing/ /roofing-urbana-il/ (URL pattern inconsistent)
+
+=== https://www.centralroofingllc.net/residential-roofing/  (main service page)
+title: Illinois Residential Roofing Experts: Shingles, Metal & More! (61)
+H1: Premium Residential Roofing: Excellence, Durability, and Style You Can Trust!
+H2: Protect Your Most Important Investment With A New Roof! | GET A FREE RESIDENTIAL ROOFING QUOTE | Illinois Residential Roofing Services | Residential Roofing Materials | ASPHALT SHINGLES | METAL | STONE COATED STEEL SHINGLES | GET A FREE ROOFING ESTIMATE
+H3 count 0 | words 576 | forms 1 | tel links 0, phone text 3
+buttons: SUBMIT A REQUEST FOR A FREE ESTIMATE! | SEE OUR FULL PHOTO GALLERY | SEE MORE INFO | PICK YOUR SHINGLES AND COLOR | REQUEST AN ESTIMATE
+keywords: license-number pattern 1, warranty 1, free estimate 2, Owens Corning 3, Bloomington 2
+
+=== https://www.centralroofingllc.net/normal-illinois-roofing/  (location page)
+title: Normal Illinois Roofing: Trusted & Top Rated Roofing Services (61)
+H1: Trusted & Top Rated Roofing Services  (no town in H1)
+H2: Expert Roofing in Normal Illinois | We are a top Normal roofing contractor that goes above and beyond expectations on every job. | GET A FREE ROOFING ESTIMATE
+H3 count 0 | words 991 | forms 2 | tel links 0, phone text 3
+keywords: licensed 1, insured 1, license-number pattern 1, since <year> 2, N years 1, reviews 2, storm 2, Bloomington 2, Normal 5, family 1. No permit, hail, neighborhood or Illinois State mention.
+
+=== https://alohabuilds.com/  (homepage; alohaconstructioninc.net redirects here)
+title: Roofing & Exterior Contractor | Northern IL & Southern WI | Aloha Construction (78)
+H1: 10 H1s (main: "Residential Roofing, Siding, Gutters & Windows in Illinois & Wisconsin", then blog card titles repeated, incl. "Hail Damage Roof Inspection in Illinois and Wisconsin")
+tel: header 800-555-1234 x1 (a placeholder-style number), body 847-540-7711 x4, footer 847-540-7711 x2, footer 309-573-5806 x1
+buttons: header SCHEDULE YOUR FREE INSPECTION | body SCHEDULE YOUR FREE INSPECTION, SPEAK WITH OUR TEAM, LEAVE A REVIEW, CALL NOW! | footer REQUEST INSPECTION
+keywords: licensed 1, insured 2, warranty 3, N years 3, financing 1, free inspection 9, GAF 1, Owens Corning 1, emergency 4, hail 8, storm 16, insurance 16, Bloomington 1, family 2
+internal links (46): /roofing-services/ /roofing-inspections/ /roofing-replacement/ /roofing-repair/ /siding-services/ (+inspections, replacement, repair) /gutter-services/ /window-services/ /emergency-services/ /service-areas/ /area/<town>/ (20 Chicago-area towns + /area/bloomington-normal/) /reviews/ /faqs/ /our-work/ /blog/ /financing/ /our-community/ /contact-us/ /about-us/
+
+=== https://alohabuilds.com/roofing-replacement/  (main service page)
+title: Roof Replacement Services | IL & WI | Aloha Construction (56)
+H1: PROFESSIONAL ROOF REPLACEMENT SERVICES
+H2: Illinois Service Areas | Wisconsin Service Areas | UPGRADE YOUR HOME WITH A NEW ROOF | ROOFING SYSTEMS WE REPLACE | SIGNS YOU MAY NEED A ROOF REPLACEMENT | REPAIR OR REPLACEMENT? WE'LL HELP YOU DECIDE | REPAIRS MAY BE RECOMMENDED IF: | REPLACEMENT MAY BE RECOMMENDED IF: | OUR PROCESS | ENHANCED PROTECTION BACKED BY GAF | READY TO DISCUSS YOUR ROOF REPLACEMENT PROJECT? | RECENT PROJECTS | SEE CLIENT TESTIMONIALS
+words 2011 | tel: header 800-555-1234, body 847 x3, footer 847 x2 + 309 x1
+keywords: warranty 7, N years 4, free inspection 3, GAF 10, hail 4, storm 7, insurance 6, Bloomington 1
+
+=== Location pages
+- https://www.alohaconstructioninc.net/clinton--il (the URL web search ranked for "roofing company Clinton IL"): HTTP 404, empty page.
+- https://alohabuilds.com/area/bloomington-normal/ : redirects to the general /service-areas/ page (title "Discover Our Service Areas | IL & WI", 553 words, Bloomington named once). No real Bloomington-Normal page.
+
+=== Skipped
+- https://ridgelineroofingme.com/ (ranked 3rd in web search for Clinton): Cloudflare 403 to plain download; toll-free 833 number and "me" domain suggest a non-local operator. Not captured; replaced by C & W Roofing (Clinton-based).

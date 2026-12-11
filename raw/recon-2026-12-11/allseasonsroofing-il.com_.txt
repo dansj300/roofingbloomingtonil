@@ -1,0 +1,14 @@
+===  https://allseasonsroofing-il.com/
+status/final: 403 https://allseasonsroofing-il.com/ | html bytes: 5216 | words: 3
+TITLE: Just a moment... (16 chars)
+META: {'robots': 'noindex,nofollow'}
+H1: []
+H2: []
+H3 count: 0 []
+SCHEMA: []
+FORMS: 0
+TEL count: 0 by region: {} numbers: {}
+phone-pattern in text: 0
+BUTTONS: []
+TRUST KEYWORDS: {}
+INTERNAL LINKS: 0

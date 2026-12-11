@@ -1,0 +1,67 @@
+===  https://sundownexteriors.com/
+status/final: 200 https://sundownexteriors.com/ | html bytes: 163012 | words: 1394
+TITLE: Quality Roofing in Bloomington IL, General Contractor | Sundown Exteriors (73 chars)
+META: {'robots': 'index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1', 'description': 'Expert roofing contractors in Bloomington, IL. We offer quality roof repair, replacement, siding, gutters, & windows near you. Free Estimate!', 'og:site_name': 'Sundown Exteriors', 'generator': 'Elementor 4.4.2; features: e_font_icon_svg, additional_custom_breakpoints; settings: css_print_method-external, google_font-enabled, font_display-auto; capabilities: elements,publish'}
+H1: ['Quality Roofing in Bloomington, IL']
+H2: ['Get A Free Estimate', 'Why Sundown Exteriors is the Right Roofing Contractor for You', 'We Specialize In Roofing, Siding & More', 'Our Partners', 'FLEXIBLE FINANCING OPTIONS AVAILABLE!', 'Our Roofing Service Warranty', 'Peace of Mind Guaranteed Every Time!', 'We Install Energy Efficient Skylights, Windows, and Doors', "The Expert Roof Repair Service You're Looking For", 'The Best Selection of Roofing Types', 'We Are Here to Help', 'What Central Illinois Homeowners Say', 'Hundreds of Happy Customers in Bloomington, IL.']
+H3 count: 3 ['How To Know When Your Siding Needs To Be Replaced', 'What Are the Warning Signs of Poor Attic Ventilation in Illinois Homes?', 'Why Ice Dams Are So Common on Illinois Roofs']
+SCHEMA: ['BreadcrumbList', 'EntryPoint', 'ImageObject', 'ListItem', 'Organization', 'PropertyValueSpecification', 'ReadAction', 'SearchAction', 'WebPage', 'WebSite']
+FORMS: 0
+TEL count: 6 by region: {'header': 2, 'body': 2, 'footer': 2} numbers: {'3092756801': 5, '2177379117': 1}
+phone-pattern in text: 4
+BUTTONS: [('body', 'Call Now'), ('body', '(309) 275-6801'), ('body', 'Contact Us For More Info'), ('body', 'About Us'), ('body', 'Free Roof Inspection'), ('body', 'View Our Reviews'), ('body', 'Read More...'), ('body', 'Read More...'), ('body', 'Read More...')]
+TRUST KEYWORDS: {'licensed': 1, 'licen[cs]e ?(?:#|no\\.?|number)? ?:? ?\\d{4,}': 1, 'warranty': 3, 'guarantee': 2, 'years': 4, 'financing': 2, 'free estimate': 1, 'reviews': 2, 'testimonial': 2, 'GAF': 1, 'CertainTeed': 2, 'Owens Corning': 2, 'storm': 5, 'wind': 22, 'insurance claim': 2, 'insurance': 4, 'ice dam': 2, 'tarp': 1, 'Bloomington': 13, 'Normal': 4, 'Peoria': 3}
+  snip: t peace of mind | Proudly Serving Central Illinois for Over 20 Years (309) 275-6801 Roofing Asphalt Shingles
+  snip: urable Roofing Beautiful Siding Tough Windows Amazing Doors 20+ Years Experience Serving The People Of Illino
+  snip: My windows were 30 years old and I love the new replacements! Mi
+  snip: oking a little worse for wear? Siding typically lasts 20 to 50 years, depending on the material and maintena
+  snip: Illinois License #104016185 Privacy Policy
+INTERNAL LINKS: 48
+   h / | 
+   n /about-our-bloomington-general-contractor/ | About Us
+   n /areas-we-serve/ | Areas We Serve
+   n /asphalt-shingles/ | Asphalt Shingles
+   b /attic-ventilation-warning-signs-illinois-homes/ | Read More...
+   n /bay-windows/ | Bay Windows
+   n /blog/ | Learning Center
+   n /bow-windows/ | Bow Windows
+   n /casement-windows/ | Casement Windows
+   n /community-involvement/ | Community Involvement
+   n /door-replacement-installation/ | Doors
+   n /double-hung-windows/ | Double Hung Windows
+   n /entry-doors/ | Entry Doors
+   n /fixed-windows/ | Fixed Windows
+   n /frequently-asked-questions/ | Frequently Asked Questions
+   n /get-in-touch/ | Contact
+   n /gutter-installation/ | Gutters
+   b /how-to-know-when-your-siding-needs-to-be-replaced/ | Read More...
+   n /insurance-claims/ | Insurance Claims
+   n /low-slope-roofing/ | Low Slope Roofing
+   n /metal-roofing/ | Metal Roofing
+   n /metal-siding/ | Metal Siding
+   n /our-team/ | Our Team
+   n /patio-doors/ | Patio Doors
+   n /price-comparison-guide/ | Price Comparison Guide
+   f /privacy-policy/ | Privacy Policy
+   n /recent-projects/ | Recent Projects
+   n /referrals/ | Referrals
+   n /repair-or-replace/ | Repair or Replace?
+   n /replacement-window-options/ | Replacement Window Options
+   n /roof-replacement-and-roof-installation/ | Roofing
+   n /roofing-company-bloomington-il/ | Bloomington
+   n /roofing-company-lincoln-il/ | Lincoln
+   n /roofing-company-peoria-il/ | Peoria
+   n /safety-and-warranties/ | Safety And Warranties
+   n /shutters/ | Shutters
+   n /siding-replacement-installation/ | Siding
+   n /skylight-windows/ | Skylights
+   n /slider-windows/ | Slider Windows
+   n /soffits-and-fascia/ | Soffits and Fascia
+   n /storm-doors/ | Storm Doors
+   n /sundown-exterior-careers/ | Careers
+   n /testimonials/ | Testimonials
+   n /video-gallery/ | Video Gallery
+   n /vinyl-siding/ | Vinyl Siding
+   b /why-ice-dams-common-illinois-roofs/ | Read More...
+   n /window-replacement-installation/ | Windows
+   f /wp-content/uploads/2026/10/LICENSED-ROOFING-CONTRACTOR.pdf | Licensed Roofing Contractor

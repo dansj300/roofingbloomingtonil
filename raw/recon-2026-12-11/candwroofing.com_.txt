@@ -1,0 +1,29 @@
+===  https://candwroofing.com/
+status/final: 200 https://candwroofing.com/ | html bytes: 127068 | words: 1268
+TITLE: Home - C & W Roofing (20 chars)
+META: {'description': '40+ years of trusted roofing expertise. From storm damage repair to complete roof replacements, we deliver quality craftsmanship with honest, transparent', 'robots': 'follow, index, max-snippet:-1, max-video-preview:-1, max-image-preview:large', 'og:site_name': 'C and W Roofing', 'generator': 'Site Kit by Google 1.191.0'}
+H1: ['Professional Roofing Services in Bloomington-Normal, IL and Nearby Communities']
+H2: ['Our Roofing Services', 'Why Choose C & W Roofing?', '40+ Years of Experience', 'Honest & Transparent', 'Quality Materials', 'Competitive Pricing', 'Local Expertise', 'What Our Customers Say', 'Ready to Get Started?', 'Services', 'Contact Info', 'Service Areas']
+H3 count: 0 []
+SCHEMA: ['AggregateRating', 'Article', 'Brand', 'ImageObject', 'Organization', 'Person', 'Product', 'Rating', 'Review', 'SearchAction', 'WebPage', 'WebSite']
+FORMS: 1
+TEL count: 8 by region: {'header': 1, 'body': 5, 'footer': 2} numbers: {'3092751440': 8}
+phone-pattern in text: 3
+BUTTONS: [('nav', 'Search'), ('header', '(309) 275-1440'), ('body', 'Get Free Estimate'), ('body', 'Emergency Repair'), ('body', 'Learn More'), ('body', 'Learn More'), ('body', 'Learn More'), ('body', 'Learn More'), ('body', 'Learn More'), ('body', '(309) 275-1440'), ('body', 'Email Us Today')]
+TRUST KEYWORDS: {'licensed': 2, 'insured': 2, 'years': 4, 'free estimate': 1, 'free inspection': 1, 'reviews': 2, 'CertainTeed': 2, 'emergency': 5, '24/7': 1, 'hail': 4, 'storm': 8, 'insurance claim': 1, 'insurance': 3, 'Bloomington': 5, 'Normal': 5, 'Clinton': 5, 'Hudson': 2, 'family': 2}
+  snip: g Services in Bloomington-Normal, IL and Nearby Communities 40+ years of trusted roofing expertise
+  snip: Get Free Estimate Emergency Repair Licensed & Insured 40+ Years Experience Certainteed Partner Our Roof
+  snip: Learn More Why Choose C & W Roofing? 40+ Years of Experience Decades of proven experti
+  snip: EXCELLENT Based on 47 reviews Posted on Google Lynn Kwitkowski 20 day
+  snip: ssional Roofing Services in Bloomington-Normal, IL for Over 40 Years — Quality Craftsmanship, Honest Service
+INTERNAL LINKS: 10
+   h / | 
+   n /about/ | About
+   n /contact/ | Contact
+   n /gallery/ | Gallery
+   n /inspections-repairs/ | Inspections & Repairs
+   n /multi-home-roofing/ | Multi-Home Roofing
+   n /reviews/ | Reviews
+   n /services/ | Services
+   n /storm-hail-damage/ | Storm & Hail Damage
+   n /tear-off-replacement/ | Tear Off & Replacement

@@ -1,0 +1,36 @@
+===  https://www.tjsroofingllc.com/
+status/final: 200 https://tjsroofingllc.com/ | html bytes: 36610 | words: 577
+TITLE: Tjs roofing (11 chars)
+META: {'og:site_name': "TJ's Roofing", 'description': ''}
+H1: ["TJ's Roofing"]
+H2: ['Because YOU Deserve the BEST!', "TJ's Roofing", 'Quality Contracting Services in Central Illinois', 'Our Services', 'Repairs, Installations, & More', 'GAF Certified Contractors', 'Proven Excellence', "Why TJ's Roofing", 'Because YOU deserve the BEST!', 'Attention Active Military, Veterans, & Retirees', 'Roof Discounts', "TJ's Roofing", 'Roofing Services in Bloomington, IL']
+H3 count: 12 ['Cities We Serve:', 'Quick Estimate', 'Roofing', 'Siding', 'Gutters', 'Fully Licensed & Insured', 'Quality Materials & Warranties', 'Detail-Oriented Craftsmanship', 'Customer Satisfaction Guaranteed', 'Sitemap', 'Location', 'Follow Us']
+SCHEMA: ['GeoCoordinates', 'PostalAddress', 'RoofingContractor', 'WebPage', 'WebSite']
+FORMS: 1
+TEL count: 3 by region: {'body': 3} numbers: {'3097060252': 3}
+phone-pattern in text: 2
+BUTTONS: []
+TRUST KEYWORDS: {'licensed': 1, 'insured': 1, 'warranty': 2, 'guarantee': 1, 'free estimate': 2, 'reviews': 3, 'GAF': 6, 'storm': 1, 'insurance': 1, 'Bloomington': 3, 'Normal': 1, 'Peoria': 1, 'veteran': 2}
+INTERNAL LINKS: 22
+   b / | 
+   b /About | About
+   b /About.htm | About
+   b /Contact-Us | CONTACT FOR MORE INFO
+   b /Gallery | Gallery
+   b /Gallery.htm | Gallery
+   b /Privacy | Privacy
+   b /Reviews | Reviews
+   b /Reviews.htm | Reviews
+   b /Roofing-Services | Roofing
+   b /Roofing-Services.htm | Roofing
+   b /Services | Services
+   b /gaf-cert23-overview | SEE PRODUCTS
+   b /gaf-cert23-overview.htm | GAF
+   b /ground-snow-removal-overview | Snow Removal
+   b /ground-snow-removal-overview.htm | Snow Removal
+   b /gutter-overview21 | Gutters
+   b /gutter-overview21.htm | Gutters
+   b /request-estimate | Estimates
+   b /request-estimate.htm | Estimates
+   b /siding-overview-1 | Siding
+   b /siding-overview-1.htm | Siding

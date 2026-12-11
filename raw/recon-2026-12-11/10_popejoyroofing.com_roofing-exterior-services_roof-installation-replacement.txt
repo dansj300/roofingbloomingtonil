@@ -1,0 +1,33 @@
+===  https://www.popejoyroofing.com/roofing-exterior-services/roof-installation-replacement/
+status/final: 200 https://www.popejoyroofing.com/roofing-exterior-services/roof-installation-replacement/ | html bytes: 73874 | words: 1496
+TITLE: Quality Roof Installation & Replacement | Popejoy Roofing (57 chars)
+META: {'description': 'Protect your home or business with expert roof installation & replacement from Popejoy. Call (309) 530-4204 for a quote.', 'robots': 'follow, index, max-snippet:-1, max-video-preview:-1, max-image-preview:large', 'og:site_name': 'Popejoy Roofing, Inc', 'generator': 'Site Kit by Google 1.193.0'}
+H1: ['Experienced Roof Installation & Replacement for Central Illinois Homes & Businesses']
+H2: ['Why a New Roof May Be Important to Your Home or Business', 'Our Proven Process for Roof Installation & Replacement', 'Key Benefits of Our Roof Installation & Replacement Services', 'Popejoy is the Local Expert for Roofing', 'Frequently Asked Questions about Roof Installation with Popejoy', 'A New Roof is Just the Start', 'Get Started with Your Roof Installation & Replacement', 'Contact Us']
+H3 count: 0 []
+SCHEMA: ['Answer', 'BreadcrumbList', 'City', 'ContactPoint', 'FAQPage', 'GeoCoordinates', 'ImageObject', 'ListItem', 'Offer', 'OfferCatalog', 'Organization', 'Place', 'PostalAddress', 'Question', 'Roofer', 'Service', 'WebPage', 'WebSite']
+FORMS: 0
+TEL count: 4 by region: {'header': 2, 'body': 1, 'footer': 1} numbers: {'2176002464': 2, '3092205359': 1, '3095304204': 1}
+phone-pattern in text: 4
+BUTTONS: [('header', 'design your own roof'), ('header', 'Request a Free Quote'), ('body', 'Get a Quote')]
+TRUST KEYWORDS: {'warranty': 3, 'guarantee': 1, 'years': 2, 'financing': 1, 'reviews': 3, 'hail': 1, 'storm': 3, 'Bloomington': 7, 'Normal': 5, 'Champaign': 7, 'family': 1}
+  snip: roof replacement instead of a repair? If your roof is over 20 years old, has widespread shingle damage, or
+INTERNAL LINKS: 18
+   h / | 
+   n /bloomington-normal-roofing-contractor/ | Bloomington-Normal
+   n /champaign-urbana-roofing-contractor/ | Champaign-Urbana
+   n /client-reviews/ | Client Reviews
+   n /contact-us/ | Contact Us
+   h /free-estimate/ | Request a Free Quote
+   f /gallery/ | Portfolio
+   f /privacy-policy/ | Privacy Policy
+   b /roof-replacement-central-illinois/ | surrounding Central Illinois communities
+   n /roofing-exterior-services/ | Services
+   n /roofing-exterior-services/commercial-roofing/ | Commercial Roofing
+   n /roofing-exterior-services/commercial-roofing/versico-roofing-systems/ | Versico Roofing Systems
+   n /roofing-exterior-services/roof-installation-replacement/ | Roof Installation & Replacement
+   n /roofing-exterior-services/roof-installation-replacement/malarkey-shingles/ | Malarkey Shingles
+   n /roofing-exterior-services/roof-repair/ | Roof Repair
+   n /roofing-exterior-services/roof-repair/chimney-flashing-repair/ | Chimney & Flashing Repair
+   n /roofing-exterior-services/siding-installation/ | Siding Installation
+   n /why-hire-us-for-your-roofing-job/ | Why Hire Us
