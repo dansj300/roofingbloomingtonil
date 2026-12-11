@@ -101,3 +101,25 @@ Build time covers the theme (header, footer, title map, schema script, copied an
 ## Decision
 **Option C, chosen by the owner 2026-12-11** (15 pages). Grow toward B after launch, starting with Metal Roofs (80 searches a month) and the guide pages (hail history, repair or replace, neighborhoods).
 - Surrounding towns: the four with search demand, Normal, Clinton, Pontiac and Hudson. Choosing C settles the town count at four for launch; a 5th or 6th town (owner's Q3 asked for 5 to 6) waits for data or the owner's word.
+
+## Build status (step 10, started 2026-12-11)
+Page markup lives in `pages/NN-slug.html`; schema files are built by `scripts/build-schema.py` into the theme's `schema/` folder. Theme (header, footer, page template, title map, photos) deployed 2026-12-11.
+
+| # | Page | Slug | Status |
+|---|---|---|---|
+| 1 | Home | / (front page) | markup handed to owner 2026-12-11 |
+| 2 | Services (hub) | /services/ | |
+| 3 | Roof Replacement | /services/roof-replacement/ | |
+| 4 | Roof Repair | /services/roof-repair/ | |
+| 5 | Hail Damage and Insurance Claims | /services/hail-damage/ | |
+| 6 | Service Areas (hub) | /service-areas/ | |
+| 7 | Normal, IL | /service-areas/normal-il/ | |
+| 8 | Hudson, IL | /service-areas/hudson-il/ | |
+| 9 | Clinton, IL | /service-areas/clinton-il/ | |
+| 10 | Pontiac, IL | /service-areas/pontiac-il/ | |
+| 11 | Roof Permits and Roofer Licenses | /roof-permits-licenses/ | |
+| 12 | About | /about/ | |
+| 13 | Contact (free estimate) | /contact/ | |
+| 14 | FAQ | /faq/ | |
+| 15 | Privacy Policy | /privacy-policy/ | |
+Page order: hubs before their spokes, so each spoke can be given its parent when created. Permits page sits at the top level (no guides hub in Option C).

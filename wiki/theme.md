@@ -7,3 +7,11 @@ Where all customization lives, so Blocksy can update without touching our work. 
 - Prefix for our names: `br-` in CSS, `br_` in PHP (Harrisburg uses `hr`, Metairie `mr`).
 - Brand colors are **placeholders** (copied from Metairie's starting set) until the owner confirms: `--br-primary #1f3f73`, `--br-accent #b8401f`, `--br-dark #161616`, `--br-light #fcfbf7`, `--br-alt #f3f1ea`.
 - Upload copy: `blocksy-child.zip` in the project root, for a one-time install through WordPress admin (Appearance > Themes > Add New > Upload Theme). After that, changes go over SFTP. The zip is kept out of git; the folder is what gets versioned.
+
+## Build (step 10, 2026-12-11)
+- Theme rebuilt from Metairie's (prefix `br`): `header.php` (top bar with phone, text brand "Bloomington Roofing" until a logo exists, menu location `br-primary`, call button), `footer.php` (closing call to action, link columns, disclosure slot), `page.php` (content only; the H1 lives in the page), `functions.php` (name, phone placeholder, disclosure constant, title and meta map, schema loader and fallback, image sizes, pages-only redirects, head trimming), `style.css` (Metairie's look, Domine and Poppins fonts, placeholder colors).
+- Blocksy's own stylesheet is not loaded, as on the sister sites; Blocksy must still be installed as the parent.
+- `BR_PHONE` is `[TRACKING NUMBER]` until the phone step; `BR_DISCLOSURE` is empty until the owner sends the wording (printed on the homepage footer only).
+- No address, hours, logo or favicon: none given yet.
+- Photos: 12 compressed copies in `assets/img/` (all under 100 kB). Left out: "Bloomington Roof Inspection Crew-5" (shirt reads "Central Illinois Roofing", another company's name), "Suburban Roof Renovation in Progress-2" (dumpster sign reads "Bloomington Roofing / Roofing · Siding · Gutters" and shows manufacturer-branded underlayment and bundles: implies a real job, siding and gutters, and a manufacturer tie), "Autumn Gutter Installation" (gutters, off the roofing-only brief).
+- Live check 2026-12-11: the site was running a theme named "Ipsum"; Blocksy (parent) is not installed. Owner to install Blocksy and activate "Bloomington Roofing".

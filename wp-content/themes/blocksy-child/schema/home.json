@@ -1,0 +1,80 @@
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "RoofingContractor",
+   "@id": "{{HOME}}/#business",
+   "name": "Bloomington Roofing",
+   "url": "{{HOME}}/",
+   "description": "Bloomington Roofing is a residential roofing contractor serving homes in Bloomington, IL and nearby towns, including Normal, Hudson, Clinton and Pontiac.",
+   "areaServed": [
+    {
+     "@type": "Place",
+     "name": "Bloomington, IL",
+     "containedInPlace": {
+      "@type": "AdministrativeArea",
+      "name": "McLean County, IL"
+     }
+    },
+    {
+     "@type": "Place",
+     "name": "Normal, IL",
+     "containedInPlace": {
+      "@type": "AdministrativeArea",
+      "name": "McLean County, IL"
+     }
+    },
+    {
+     "@type": "Place",
+     "name": "Hudson, IL",
+     "containedInPlace": {
+      "@type": "AdministrativeArea",
+      "name": "McLean County, IL"
+     }
+    },
+    {
+     "@type": "Place",
+     "name": "Clinton, IL",
+     "containedInPlace": {
+      "@type": "AdministrativeArea",
+      "name": "DeWitt County, IL"
+     }
+    },
+    {
+     "@type": "Place",
+     "name": "Pontiac, IL",
+     "containedInPlace": {
+      "@type": "AdministrativeArea",
+      "name": "Livingston County, IL"
+     }
+    }
+   ],
+   "slogan": "Residential roofing contractor serving Bloomington, IL"
+  },
+  {
+   "@type": "WebSite",
+   "@id": "{{HOME}}/#website",
+   "url": "{{HOME}}/",
+   "name": "Bloomington Roofing",
+   "inLanguage": "en-US",
+   "publisher": {
+    "@id": "{{HOME}}/#business"
+   }
+  },
+  {
+   "@type": "WebPage",
+   "@id": "{{HOME}}/#webpage",
+   "url": "{{HOME}}/",
+   "name": "Residential Roofing Contractor in Bloomington, IL",
+   "headline": "Residential Roofing Contractor in Bloomington, IL",
+   "description": "Bloomington Roofing, a residential roofing contractor in Bloomington, IL: roof replacement, repair and hail damage. Free estimate; reply in one business day.",
+   "inLanguage": "en-US",
+   "isPartOf": {
+    "@id": "{{HOME}}/#website"
+   },
+   "about": {
+    "@id": "{{HOME}}/#business"
+   }
+  }
+ ]
+}
