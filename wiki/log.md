@@ -7,3 +7,4 @@
 - 2026-12-11: Step 5/6. .gitignore (secrets, zips, deploy manifest, OS junk, photo originals). scripts/deploy.sh copied from Metairie. Test deploy of deploy-test.txt: uploaded, listed, served publicly (HTTP 200), then deleted and removed from the server. Theme folder now exists on Kinsta. Filed deploy.md.
 - 2026-12-11: GitHub push held: repo URL not given (placeholder in prompt); dansj300/roofingbloomingtonil not found.
 - 2026-12-11: Remote set to github.com/dansj300/roofingbloomingtonil. Push refused (403): token not yet scoped to this repo. Owner to add it.
+- 2026-12-11: Owner added the repo to the GitHub token. First successful push to github.com/dansj300/roofingbloomingtonil (main).

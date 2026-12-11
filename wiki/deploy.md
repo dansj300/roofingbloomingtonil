@@ -21,7 +21,7 @@ Copied from the Metairie build (itself copied from Harrisburg), where it is prov
 - **Consequence:** the deploy created the theme folder, so WordPress already sees "Bloomington Roofing" under Appearance → Themes. The owner should **Activate** it there rather than upload `blocksy-child.zip` (an upload would hit "destination folder already exists").
 
 ## GitHub
-- Private repo: github.com/dansj300/roofingbloomingtonil, branch `main` (owner, 2026-12-11). Remote added. First push refused 2026-12-11 with 403 "Permission denied": the repo exists but the keychain token does not cover it yet. Owner to add it to the token (steps below), then push.
+- Private repo: github.com/dansj300/roofingbloomingtonil, branch `main` (owner, 2026-12-11). Remote added. First push refused (403) until the owner added the repo to the fine-grained token; first successful push 2026-12-11.
 - The keychain token is limited to named repos: each new repo must be added (GitHub → Settings → Developer settings → Fine-grained tokens → edit → Repository access, Contents: Read and write). Source: Metairie `wiki/deploy.md`.
 
 ## Checking work
