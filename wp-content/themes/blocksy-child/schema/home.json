@@ -63,6 +63,16 @@
        "serviceType": "Roof replacement",
        "url": "{{HOME}}/services/roof-replacement/"
       }
+     },
+     {
+      "@type": "Offer",
+      "itemOffered": {
+       "@type": "Service",
+       "@id": "{{HOME}}/services/roof-repair/#service",
+       "name": "Roof Repair in Bloomington, IL",
+       "serviceType": "Roof repair",
+       "url": "{{HOME}}/services/roof-repair/"
+      }
      }
     ]
    }
