@@ -22,3 +22,4 @@
 - 2026-12-11: Owner chose structure Option C (15 pages, four surrounding towns). Filed in structure.md.
 - 2026-12-11: Step 10 started. Research filed (towns.md, raw/build-2026-12-11). Theme built from Metairie and deployed (17 files). schema script adapted. Home markup (pages/01-home.html) handed to owner with theme activation steps. Found: live site on theme "Ipsum", Blocksy not installed.
 - 2026-12-11: Home posted by owner; theme active (Blocksy + child), Site Title set. Fixed a redirect loop on / (br_pages_only redirected the blog front page to itself before a static front page was set). Services hub markup handed over.
+- 2026-12-11: Services posted and verified live. Roof Replacement markup handed over.

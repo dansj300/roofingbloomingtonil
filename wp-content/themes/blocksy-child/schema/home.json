@@ -49,7 +49,23 @@
      }
     }
    ],
-   "slogan": "Residential roofing contractor serving Bloomington, IL"
+   "slogan": "Residential roofing contractor serving Bloomington, IL",
+   "hasOfferCatalog": {
+    "@type": "OfferCatalog",
+    "name": "Residential roofing services in Bloomington, IL",
+    "itemListElement": [
+     {
+      "@type": "Offer",
+      "itemOffered": {
+       "@type": "Service",
+       "@id": "{{HOME}}/services/roof-replacement/#service",
+       "name": "Roof Replacement in Bloomington, IL",
+       "serviceType": "Roof replacement",
+       "url": "{{HOME}}/services/roof-replacement/"
+      }
+     }
+    ]
+   }
   },
   {
    "@type": "WebSite",
