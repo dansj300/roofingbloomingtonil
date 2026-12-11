@@ -24,3 +24,4 @@
 - 2026-12-11: Home posted by owner; theme active (Blocksy + child), Site Title set. Fixed a redirect loop on / (br_pages_only redirected the blog front page to itself before a static front page was set). Services hub markup handed over.
 - 2026-12-11: Services posted and verified live. Roof Replacement markup handed over.
 - 2026-12-11: Roof Replacement posted and verified live. Roof Repair markup handed over.
+- 2026-12-11: Roof Repair posted and verified live. Hail Damage markup handed over; claim and lien wording checked line by line against the IDFPR brochure (public adjuster mention dropped: not in source).

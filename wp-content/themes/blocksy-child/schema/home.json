@@ -73,6 +73,16 @@
        "serviceType": "Roof repair",
        "url": "{{HOME}}/services/roof-repair/"
       }
+     },
+     {
+      "@type": "Offer",
+      "itemOffered": {
+       "@type": "Service",
+       "@id": "{{HOME}}/services/hail-damage/#service",
+       "name": "Hail Damage Roof Repair in Bloomington, IL",
+       "serviceType": "Hail damage roof repair",
+       "url": "{{HOME}}/services/hail-damage/"
+      }
      }
     ]
    }
