@@ -117,8 +117,8 @@ Page markup lives in `pages/NN-slug.html`; schema files are built by `scripts/bu
 | 8 | Hudson, IL | /service-areas/hudson-il/ | posted, verified live 2026-12-11 |
 | 9 | Clinton, IL | /service-areas/clinton-il/ | posted, verified live 2026-12-11 |
 | 10 | Pontiac, IL | /service-areas/pontiac-il/ | posted, verified live 2026-12-11 |
-| 11 | Roof Permits and Roofer Licenses | /roof-permits-licenses/ | markup handed to owner 2026-12-11 |
-| 12 | About | /about/ | |
+| 11 | Roof Permits and Roofer Licenses | /roof-permits-licenses/ | posted, verified live 2026-12-11 |
+| 12 | About | /about/ | markup handed to owner 2026-12-11 |
 | 13 | Contact (free estimate) | /contact/ | |
 | 14 | FAQ | /faq/ | |
 | 15 | Privacy Policy | /privacy-policy/ | |
