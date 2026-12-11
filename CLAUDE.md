@@ -10,7 +10,7 @@ Build and maintain a local business microsite, optimized two ways:
 - Business name: Bloomington Roofing
 - Service: roofing services (residential)
 - Town: Bloomington, IL
-- Domain: RoofingBloomingtonIL.com
+- Domain: roofing-bloomingtonil.com (hyphenated, like roofing-harrisburgpa.com)
 - Stack: WordPress on Kinsta, Blocksy parent theme plus our own child theme, deployed over SFTP, versioned in a private GitHub repo.
 - Sister sites: same structure, features, design, look and feel as ../Roofing-HarrisburgPA.com and ../RoofingMetairieLA.com (read only). See wiki/business.md.
 

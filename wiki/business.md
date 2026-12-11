@@ -6,7 +6,7 @@ The facts about the business this site represents. Related: [niche.md](niche.md)
 - **Business name:** Bloomington Roofing
 - **Service:** roofing services (residential)
 - **Town:** Bloomington, IL
-- **Domain:** RoofingBloomingtonIL.com
+- **Domain:** roofing-bloomingtonil.com (owner bought it at Namecheap, 2026-12-11). The unhyphenated roofingbloomingtonil.com is someone else's; never use it. The project folder and GitHub repo keep the old spelling (names only, no effect on the site).
 - **Parent theme:** Blocksy, with our own child theme (see [theme.md](theme.md))
 
 ## Sister sites: same build (source: owner, 2026-12-11)
