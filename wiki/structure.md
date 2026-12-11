@@ -119,7 +119,7 @@ Page markup lives in `pages/NN-slug.html`; schema files are built by `scripts/bu
 | 10 | Pontiac, IL | /service-areas/pontiac-il/ | posted, verified live 2026-12-11 |
 | 11 | Roof Permits and Roofer Licenses | /roof-permits-licenses/ | posted, verified live 2026-12-11 |
 | 12 | About | /about/ | posted, verified live 2026-12-11 |
-| 13 | Contact (free estimate) | /contact/ | markup handed to owner 2026-12-11; owner installs Fluent Forms and sets the form id in the shortcode |
-| 14 | FAQ | /faq/ | |
+| 13 | Contact (free estimate) | /contact/ | posted 2026-12-11; form NOT live yet (plugin missing, id still X) |
+| 14 | FAQ | /faq/ | markup handed to owner 2026-12-11 |
 | 15 | Privacy Policy | /privacy-policy/ | |
 Page order: hubs before their spokes, so each spoke can be given its parent when created. Permits page sits at the top level (no guides hub in Option C).

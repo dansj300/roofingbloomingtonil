@@ -1,0 +1,214 @@
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "RoofingContractor",
+   "@id": "{{HOME}}/#business",
+   "name": "Bloomington Roofing",
+   "url": "{{HOME}}/",
+   "description": "Bloomington Roofing is a residential roofing contractor serving homes in Bloomington, IL and nearby towns, including Normal, Hudson, Clinton and Pontiac.",
+   "areaServed": [
+    {
+     "@type": "Place",
+     "name": "Bloomington, IL",
+     "containedInPlace": {
+      "@type": "AdministrativeArea",
+      "name": "McLean County, IL"
+     }
+    },
+    {
+     "@type": "Place",
+     "name": "Normal, IL",
+     "containedInPlace": {
+      "@type": "AdministrativeArea",
+      "name": "McLean County, IL"
+     }
+    },
+    {
+     "@type": "Place",
+     "name": "Hudson, IL",
+     "containedInPlace": {
+      "@type": "AdministrativeArea",
+      "name": "McLean County, IL"
+     }
+    },
+    {
+     "@type": "Place",
+     "name": "Clinton, IL",
+     "containedInPlace": {
+      "@type": "AdministrativeArea",
+      "name": "DeWitt County, IL"
+     }
+    },
+    {
+     "@type": "Place",
+     "name": "Pontiac, IL",
+     "containedInPlace": {
+      "@type": "AdministrativeArea",
+      "name": "Livingston County, IL"
+     }
+    }
+   ]
+  },
+  {
+   "@type": "WebSite",
+   "@id": "{{HOME}}/#website",
+   "url": "{{HOME}}/",
+   "name": "Bloomington Roofing",
+   "inLanguage": "en-US",
+   "publisher": {
+    "@id": "{{HOME}}/#business"
+   }
+  },
+  {
+   "@type": "FAQPage",
+   "@id": "{{HOME}}/faq/#webpage",
+   "url": "{{HOME}}/faq/",
+   "name": "Roofing Questions Answered for Bloomington, IL Homes",
+   "headline": "Roofing Questions from Bloomington, IL Homeowners",
+   "description": "Plain answers to roofing questions from Bloomington, IL homeowners: hail, insurance claims, permits, roofer licenses, repair or replace, free estimates.",
+   "inLanguage": "en-US",
+   "isPartOf": {
+    "@id": "{{HOME}}/#website"
+   },
+   "about": {
+    "@id": "{{HOME}}/#business"
+   },
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "Is the roof estimate really free?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "The roof estimate from Bloomington Roofing is free: we look at your roof in person and give you a written estimate at no charge, and you are under no obligation to go ahead. To set one up, schedule a free roof estimate or call the number at the top of this page."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "How quickly will I hear back?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "You will hear back from Bloomington Roofing within one business day. Call or send the form, and we reply to set a time to look at the roof. If water is coming in now, call instead of writing, since the phone is the faster way to reach us."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Do I need a permit to replace my roof in Bloomington, IL?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Roof work in Bloomington, IL is permitted by the City of Bloomington's Building Safety division on its Roof/Window/Siding Permit Application, and the city asks applicants to allow up to five business days. The contractor who pulls it must be registered with the City. Normal, Hudson, Clinton and Pontiac issue their own permits. All five are set out in our guide to roof permits and roofer licenses in Bloomington, IL."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "How do I check a roofer's license in Illinois?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Check a roofer's license in Illinois on the IDFPR License Look-Up, using the license number on the bid or contract. A licensed Illinois roofer's number starts with 104-, and the law requires it on every contract and bid."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Will a roofer pay my insurance deductible?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "No. Illinois law forbids a contractor from advertising or promising to pay or rebate any part of your insurance deductible to win the job. An offer like that is a reason to look elsewhere."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Can a roofer handle my insurance claim for me?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Not after a storm that damages more than one home: in that case Illinois law says a roofing contractor cannot represent you on the claim, and cannot call in or file the claim with your insurer for you. The claim stays between you and your insurance company. What we can do is inspect the roof, photograph the damage and give you a written estimate to use with the claim. See hail damage roof repair and insurance claims in Bloomington, IL."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Can I cancel a roofing contract if my insurance claim is denied?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Yes. After a hail or wind storm that damages more than one home, Illinois law lets you cancel a roofing contract within five business days of hearing from your insurer that all or part of the claim is not covered, and the contract must say so in bold type."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Will my homeowners insurance cover hail damage to the roof?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Whether homeowners insurance covers hail damage to a roof is decided by your policy and your insurance company. We give you photos of the damage and a written estimate of the repair to use with your claim, and we make no promise about what an insurer will pay."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "When is hail season in Bloomington, IL?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Hail season in Bloomington, IL runs mainly from April through June: 124 of the 193 hail reports in McLean County from 2000 through 2025 came in those three months, according to NOAA's Storm Events Database. Hail has also fallen outside it, including 2.75-inch stones at Normal in November 2013."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "How big does hail have to be to count as severe?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "The National Weather Service counts hail one inch across, about the size of a quarter, or larger as severe. In McLean County, 108 of the 193 hail reports from 2000 through 2025 reached that size."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Should I repair my roof or replace it?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Repair your roof when the damage is in one place and the rest of the roof is sound; replace it when the wear is spread across the whole roof. We tell you which it is, and why, at the estimate. Read more about roof repair in Bloomington, IL and roof replacement in Bloomington, IL."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Can I get a grant for a new roof in Pontiac, IL?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Homeowners in Pontiac, IL may qualify for the City of Pontiac's TIF I and TIF II Residential Roof Grant, which reimburses 50 to 90 percent of a new roof, up to $10,000, for owner-occupied single-family homes in those districts with an assessed value under $100,000. The details, including the lien the city places for the life of the grant, are on roofing in Pontiac, IL."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "How much does a new roof cost in Bloomington, IL?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "The cost of a new roof in Bloomington, IL depends on the roof, so we do not publish prices. You get a written figure, free, after we have seen yours. Bloomington Roofing does not do commercial roofing, siding, gutters or windows. The work is roofs on homes. See all residential roofing services in Bloomington, IL."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Which towns do you serve besides Bloomington, IL?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Besides Bloomington, IL, Bloomington Roofing serves Normal and Hudson in McLean County, Clinton in DeWitt County and Pontiac in Livingston County. Each has its own page: roofing in Normal, IL, roofing in Hudson, IL, roofing in Clinton, IL and roofing in Pontiac, IL. Or go back to the Bloomington Roofing home page."
+     }
+    }
+   ],
+   "breadcrumb": {
+    "@id": "{{HOME}}/faq/#breadcrumb"
+   }
+  },
+  {
+   "@type": "BreadcrumbList",
+   "@id": "{{HOME}}/faq/#breadcrumb",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Home",
+     "item": "{{HOME}}/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "Roofing Questions from Bloomington, IL Homeowners",
+     "item": "{{HOME}}/faq/"
+    }
+   ]
+  }
+ ]
+}
