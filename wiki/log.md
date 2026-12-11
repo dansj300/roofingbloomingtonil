@@ -29,3 +29,4 @@
 - 2026-12-11: Service Areas posted and verified live. Normal, IL markup handed over (permit wording kept at 'check with the Inspections Department'; historic-district roof review stated as unverified).
 - 2026-12-11: Normal posted and verified live. Hudson, IL markup handed over.
 - 2026-12-11: Hudson posted and verified live. Clinton, IL markup handed over.
+- 2026-12-11: Clinton posted and verified live. Pontiac, IL markup handed over (TIF roof grant, ice shield design criteria).
