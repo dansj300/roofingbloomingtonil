@@ -36,3 +36,4 @@
 - 2026-12-11: Contact posted; live check: shortcode shows as raw text with id X, Fluent Forms plugin file 404 (not installed). Fix steps sent to owner. FAQ markup handed over (14 questions, FAQPage schema).
 - 2026-12-11: Form fixed by owner; verified live (name, phone, email, address, town, 4-option dropdown, message; button reads 'Submit Form'). FAQ posted and verified (FAQPage schema). Privacy Policy markup handed over.
 - 2026-12-11: Privacy Policy posted. All 15 pages verified live (200, one H1, schema each, no broken internal links); sitemap and link audit added to structure.md. Menu and front-page instructions handed to owner.
+- 2026-12-15: Owner set the header menu; verified live (12 items, two dropdowns, all links 200). Static front page NOT in effect: / still serves the blog even uncached, /home/ serves Home. Also found: http:// is not redirected to https:// (both return 200). Both fixes are owner clicks (Settings > Reading; MyKinsta Force HTTPS).
