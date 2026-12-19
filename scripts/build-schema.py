@@ -13,8 +13,8 @@ with an error if any check fails.
 
 The phone comes from functions.php. While it is still the [TRACKING NUMBER]
 placeholder, no telephone is written. The address also comes from functions.php
-(owner, 2026-12-19) and is required on every page. No hours, ratings or prices:
-none exist yet (aeo-rules.md).
+(owner, 2026-12-19) and is required on every page, as are the opening hours
+(owner, 2026-12-19). No ratings or prices: none exist (aeo-rules.md).
 """
 import html, json, os, re, sys
 
@@ -27,6 +27,9 @@ php = open(os.path.join(THEME, 'functions.php')).read()
 NAME = re.search(r"define\( 'BR_NAME', '([^']+)' \);", php).group(1)
 PHONE = re.search(r"define\( 'BR_PHONE', '([^']+)' \);", php).group(1)
 PHONE_REAL = PHONE != PLACEHOLDER
+OPENS = re.search(r"define\( 'BR_OPENS', '(\d\d:\d\d)' \);", php).group(1)
+CLOSES = re.search(r"define\( 'BR_CLOSES', '(\d\d:\d\d)' \);", php).group(1)
+DAYS = ['Sunday', 'Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Saturday']
 ADDR = {k: re.search(r"define\( 'BR_%s', '([^']+)' \);" % k, php).group(1) for k in ('STREET', 'CITY', 'REGION', 'ZIP')}
 SEO = {m.group(1): (m.group(2).replace("\\'", "'"), m.group(3).replace("\\'", "'"))
        for m in re.finditer(r"^\s*'([^']*)'\s*=> array\( '((?:[^'\\]|\\.)*)', '((?:[^'\\]|\\.)*)' \),\s*$", php, re.M)}
@@ -107,6 +110,7 @@ def business(full):
                     'addressRegion': ADDR['REGION'], 'postalCode': ADDR['ZIP'], 'addressCountry': 'US'},
         'description': NAME + ' is a residential roofing contractor serving homes in Bloomington, IL and nearby towns, including Normal, Hudson, Clinton and Pontiac.',
         'areaServed': AREAS,
+        'openingHoursSpecification': [{'@type': 'OpeningHoursSpecification', 'dayOfWeek': DAYS, 'opens': OPENS, 'closes': CLOSES}],
     }
     if PHONE_REAL:
         b['telephone'] = '+1-' + PHONE
@@ -190,11 +194,9 @@ def check(key, raw):
     if len(biz) != 1: errs.append('expected one business node')
     else:
         b = biz[0]
-        for f in ('name', 'url', 'description', 'areaServed', 'address'):
+        for f in ('name', 'url', 'description', 'areaServed', 'address', 'openingHoursSpecification'):
             if not b.get(f): errs.append('business is missing ' + f)
         if PHONE_REAL and not b.get('telephone'): errs.append('business is missing telephone')
-        for banned_until_given in ('openingHoursSpecification',):
-            if banned_until_given in b: errs.append('not yet given by the owner: ' + banned_until_given)
         if PHONE_REAL and not b.get('telephone', '').endswith(PHONE): errs.append('phone does not match the visible number')
         if b.get('name') != NAME: errs.append('business name drift')
         if 'residential roofing contractor' not in b.get('description', ''): errs.append('service wording drift')

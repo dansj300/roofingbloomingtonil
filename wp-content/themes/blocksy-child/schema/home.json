@@ -57,6 +57,22 @@
      }
     }
    ],
+   "openingHoursSpecification": [
+    {
+     "@type": "OpeningHoursSpecification",
+     "dayOfWeek": [
+      "Sunday",
+      "Monday",
+      "Tuesday",
+      "Wednesday",
+      "Thursday",
+      "Friday",
+      "Saturday"
+     ],
+     "opens": "09:00",
+     "closes": "17:00"
+    }
+   ],
    "telephone": "+1-309-250-3740",
    "logo": "{{THEME}}/assets/img/bloomington-roofing-logo.jpg",
    "image": "{{THEME}}/assets/img/bloomington-roofing-logo.jpg",

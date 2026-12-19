@@ -24,7 +24,7 @@ Sources: the four core rules come from the owner's step 7 prompt (marked **Owner
 ## 3. LocalBusiness schema on every page (Owner)
 Schema is a block of structured data in the page code that tells machines who the business is.
 - Every page carries LocalBusiness schema in JSON-LD, output by the child theme. **Sisters use type `RoofingContractor`**, a LocalBusiness subtype on schema.org.
-- **Open question (from the owner's matching-service disclosure, [business.md](business.md)):** is `RoofingContractor` still the honest type once the footer says the site matches customers with providers? Decide at the build or AEO step; do not guess.
+- **Settled (2026-12-19):** `RoofingContractor` stays. The owner's disclosure went on the homepage footer, but the owner ruled that all copy keeps the contractor's "we" voice, and the schema matches that voice. See [business.md](business.md).
 - Fields match the visible page exactly: name, URL, phone, area served, services.
 - FAQ, breadcrumb and Service schema where the page has that content.
 - **Never invent schema data.** No ratings, review counts, opening hours, address, price range or founding date unless real and confirmed.
@@ -42,10 +42,8 @@ An answer engine can only cite a page it can find and read.
 - **Kinsta temporary addresses send a "noindex" header (Sisters).** Nothing is indexed until roofing-bloomingtonil.com is attached at the ship step; confirm the header is gone then.
 
 ## Open questions
-- `RoofingContractor` versus the disclosure (rule 3). Still open: no disclosure wording yet. Kept `RoofingContractor` in the AEO pass (it is a LocalBusiness subtype, which the owner's prompt asks for).
 - Which AI crawlers to name in `robots.txt`: nothing is blocked today (checked 2026-12-19), so nothing needs naming.
-- Opening hours: the owner's step 11 prompt asks for them; none supplied. Build script still refuses `openingHoursSpecification`.
-- "Based in Bloomington, IL": now possible in principle (address supplied), but the owner has not chosen it, and whether 1713 Tullamore Ave lies inside City limits is unverified. The build script still rejects "based in".
+- "Based in Bloomington, IL": now possible in principle (address supplied). Owner asked what is needed (2026-12-19); questions put to the owner. The build script still rejects "based in" until decided.
 - Outside listings: no Google Business Profile (owner decision); non-Google directories only, decided at the phone layer step.
 
 ## AEO pass, 2026-12-19 (step 11): what was done and what we learned
@@ -58,7 +56,7 @@ Pages were written to these rules from the start, so this was a cleanup. All 15 
 - Every page: `RoofingContractor` (a LocalBusiness subtype) with name, URL, description ("residential roofing contractor serving homes in Bloomington, IL and nearby towns, including Normal, Hudson, Clinton and Pontiac"), telephone `+1-309-250-3740`, PostalAddress (1713 Tullamore Ave, Suite A, Bloomington, IL 61704, US) and areaServed (five towns, each inside its county); plus `WebSite`, the page node and a breadcrumb trail (all but Home). Service and town pages add a `Service` with `serviceType`; FAQ is a `FAQPage` with all 14 questions.
 - **Home is the fullest:** adds logo, image, slogan, `ContactPoint` and the catalog of the three services.
 - The prompt's template placeholders map to: [BUSINESS NAME] = Bloomington Roofing, [TOWN] = Bloomington, IL, region = IL (in the address) plus counties (in areaServed). The "phone placeholder" is the real number, supplied 2026-12-19.
-- **Opening hours left out:** not supplied; rule 3 forbids inventing them.
+- ~~**Opening hours left out:** not supplied.~~ **Added 2026-12-19** (owner: same as the sisters): `OpeningHoursSpecification`, Sunday through Saturday, 09:00 to 17:00, on every page; the build script now requires it.
 - "Service type" for the business is carried by the type `RoofingContractor`, the description and the Service nodes; schema.org has no `serviceType` on a LocalBusiness.
 - Validated by `scripts/build-schema.py` (JSON parses, required fields, phone and address match, no forbidden fields, no placeholder) before deploy. Not done: Google's Rich Results Test, which needs the real domain (ship step).
 
@@ -93,7 +91,7 @@ All 15 are output by the theme (`br_seo_map()`); no admin edit needed. Two rewri
 ### Scorecard (2026-12-19)
 | Measure | Before | After |
 |---|---|---|
-| Pages with valid LocalBusiness schema | 15/15 | 15/15 (address and phone on all; hours 0/15, not supplied) |
+| Pages with valid LocalBusiness schema | 15/15 | 15/15 (address, phone and, from 2026-12-19, hours on all) |
 | Pages passing the liftable test | 12/15 | 15/15 (live, verified 2026-12-19) |
 | H2s that are buyer questions | 95/95 | 95/95; 8 answer openings fixed |
 | Entity drift | 8 found | 8 fixed (live, verified 2026-12-19) |

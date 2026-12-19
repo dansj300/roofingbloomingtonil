@@ -17,16 +17,21 @@ define( 'BR_NAME', 'Bloomington Roofing' );
 define( 'BR_PHONE', '309-250-3740' );
 define( 'BR_PLACEHOLDER', '[TRACKING NUMBER]' );
 
-// The owner's matching-service disclosure for the homepage footer (owner, Q1, 2026-12-11).
-// The owner supplies the wording; until then this stays empty and nothing is printed.
-define( 'BR_DISCLOSURE', '' );
+// The owner's referral-service disclosure for the homepage footer (owner's wording, 2026-12-19). Printed verbatim.
+define( 'BR_DISCLOSURE', 'This site is a free referral service connecting homeowners with qualified local contractors. All contractors are independent, fully-licensed service providers.' );
 
 // The business address, supplied by the owner 2026-12-19. Written exactly this way everywhere.
-// Shown in the footer, the Contact page and the schema. No opening hours: none given yet. Never invent them.
+// Shown in the footer, the Contact page and the schema.
 define( 'BR_STREET', '1713 Tullamore Ave, Suite A' );
 define( 'BR_CITY', 'Bloomington' );
 define( 'BR_REGION', 'IL' );
 define( 'BR_ZIP', '61704' );
+
+// Opening hours (owner, 2026-12-19: same as the Harrisburg and Metairie sites), the same every day of the week.
+// 24-hour times for the schema, plain words for the page.
+define( 'BR_OPENS', '09:00' );
+define( 'BR_CLOSES', '17:00' );
+define( 'BR_HOURS_TEXT', 'Open every day, 9 a.m. to 5 p.m.' );
 
 function br_phone() {
 	return BR_PHONE;
@@ -182,6 +187,14 @@ function br_head_meta() {
 				'addressCountry'  => 'US',
 			),
 			'description' => 'Residential roofing contractor serving Bloomington, IL and nearby towns.',
+			'openingHoursSpecification' => array(
+				array(
+					'@type'     => 'OpeningHoursSpecification',
+					'dayOfWeek' => array( 'Sunday', 'Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Saturday' ),
+					'opens'     => BR_OPENS,
+					'closes'    => BR_CLOSES,
+				),
+			),
 			'areaServed'  => array(
 				array( '@type' => 'City', 'name' => 'Bloomington, IL' ),
 				array( '@type' => 'City', 'name' => 'Normal, IL' ),

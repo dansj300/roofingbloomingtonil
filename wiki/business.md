@@ -20,7 +20,8 @@ Same **site structure, features, design, look and feel** as Harrisburg (`../Roof
 ## Model
 - Lead generation ("rank and rent"). No roofer is attached yet. Leads will be passed to, or the site rented to, a local roofer later.
 - **Disclosure (owner, Q1):** the homepage footer will carry language explaining that the site exists to match customers with service providers. **The owner supplies the wording; Claude does not draft it.**
-- **Conflict flagged:** the sister sites present as "a distinct local roofing service brand, not as a matching service". The disclosure changes that for Bloomington; the owner's instruction wins. Open for later steps: whether page copy still speaks as "we" the roofer; whether the schema still types the business as `RoofingContractor` (see [aeo-rules.md](aeo-rules.md)); homepage only or sitewide footer.
+- **Disclosure wording (owner, 2026-12-19), printed verbatim:** "This site is a free referral service connecting homeowners with qualified local contractors. All contractors are independent, fully-licensed service providers." Set in `functions.php` (`BR_DISCLOSURE`); printed in the footer of the homepage only, as the owner's Q1 instruction said ("the homepage footer"). It is the owner's statement, not Claude's: it promises every contractor is licensed, which Illinois requires of roofers anyway (IDFPR, see [towns.md](towns.md) and the Permits page), so the owner must only pass leads to, or rent to, a roofer holding an Illinois roofing license.
+- **Voice decided (owner, 2026-12-19):** all site copy stays in the voice of the contractor, "we", throughout, despite the disclosure. Earlier conflict (sister sites present as "a distinct local roofing service brand") resolved this way. Consequence: the schema keeps type `RoofingContractor`, which matches the voice (see [aeo-rules.md](aeo-rules.md)).
 
 ## The one action
 Every page drives to **schedule a free estimate**, by:
@@ -58,6 +59,7 @@ Recon (step 8, [recon-report.md](recon-report.md)) confirmed the order: hail and
 - Authoritative. Sounds like a native of the area who knows the people, knows the houses and roofs, and loves the area for its beauty and residential architecture.
 - No typical AI wording or tropes. In particular, no "it's not this, it's that" constructions.
 - Guard rail: the voice may sound local, but it never invents a person or a personal history.
+- **First person "we", as the contractor, on every page** (owner, 2026-12-19), even with the referral-service disclosure on the homepage.
 
 ## Approval
 Deploy first; the owner reviews on the live site.
@@ -71,7 +73,7 @@ Deploy first; the owner reviews on the live site.
 ## Open decisions
 - **Phone number: 309-250-3740** (owner, 2026-12-19). Set once in `functions.php` (`BR_PHONE`); the theme swaps the `[TRACKING NUMBER]` placeholder on every page, makes every call button tap-to-call (`tel:+13092503740`) and writes `+1-309-250-3740` into the schema. Page markup keeps the placeholder, so no re-paste is needed. OPEN: is it a call-tracking line, and are calls recorded? If either, the Privacy Policy must say so before launch (it currently promises to update first). Illinois generally requires every party's consent to record a private call (720 ILCS 5/14-2); owner to confirm with the provider or a lawyer, not legal advice.
 - **Address: 1713 Tullamore Ave, Suite A, Bloomington, IL 61704** (owner, 2026-12-19). Written exactly that way everywhere ("Ave", "Suite A"). Set in `functions.php` (`BR_STREET`, `BR_CITY`, `BR_REGION`, `BR_ZIP`); shown in the footer, the Contact page and the schema on all 15 pages (build script requires it). Mirrors Harrisburg. Not checked by Claude: what is at the address, or whether it lies inside City of Bloomington limits (a Bloomington mailing address is not proof), so no page says the business is "in the City" or invites walk-ins. No Google Business Profile still (see above).
-- **Hours:** not given; stay off the site and out of the schema; never invent them. The step 11 prompt asked for them in schema (2026-12-19); still waiting on the owner.
+- **Opening hours (owner, 2026-12-19): same as Harrisburg and Metairie, 9 a.m. to 5 p.m., every day (Sunday through Saturday).** Set once in `functions.php` (`BR_OPENS`, `BR_CLOSES`, `BR_HOURS_TEXT` = "Open every day, 9 a.m. to 5 p.m."); shown in the footer of every page, in the Contact page's address block (as Harrisburg) and in the schema on every page (build script requires it). A renting roofer must be able to keep these hours. Pages still promise "we reply within one business day".
 - **WordPress tagline:** "Residential roofing contractor serving Bloomington, IL" (owner changed it 2026-12-19 from "Roofing Services in Bloomington IL").
 - **Disclosure wording:** owner to supply.
 - **Logo and favicon:** supplied by the owner 2026-12-19 in `raw/` (`Bloomington Roofing Illinois Logo.png`, navy and red with the Illinois outline and star; `Navy House Logo with Illinois Star.png`, a square "BR" icon). In use on the site; see [theme.md](theme.md).
