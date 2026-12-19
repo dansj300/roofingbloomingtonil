@@ -5,7 +5,7 @@ Where all customization lives, so Blocksy can update without touching our work. 
 - Path: `wp-content/themes/blocksy-child/` (same as the sister sites).
 - Files: `style.css` (theme header: Theme Name "Bloomington Roofing", Template "blocksy", Version 1.0, plus brand color variables) and `functions.php` (loads Blocksy's stylesheet, then ours). Nothing else yet.
 - Prefix for our names: `br-` in CSS, `br_` in PHP (Harrisburg uses `hr`, Metairie `mr`).
-- Brand colors are **placeholders** (copied from Metairie's starting set) until the owner confirms: `--br-primary #1f3f73`, `--br-accent #b8401f`, `--br-dark #161616`, `--br-light #fcfbf7`, `--br-alt #f3f1ea`.
+- Brand colors: started as Metairie's placeholders; **matched to the logo 2026-12-19 (owner)**. See "Brand colors" below.
 - Upload copy: `blocksy-child.zip` in the project root, for a one-time install through WordPress admin (Appearance > Themes > Add New > Upload Theme). After that, changes go over SFTP. The zip is kept out of git; the folder is what gets versioned.
 
 ## Build (step 10, 2026-12-11)
@@ -21,4 +21,12 @@ Where all customization lives, so Blocksy can update without touching our work. 
 - Header logo: `assets/img/bloomington-roofing-logo.jpg`, 440x150, 33 KB, JPEG (the original has a white background and no transparency, which suits the white header). Shown 64px tall on desktop, 50px on phones (`.br-header .br-logo`). Replaces the text brand; alt text is the business name. Footer keeps the text name on the dark background.
 - Favicon: `favicon-32.png`, `favicon-192.png`, `apple-touch-icon` `favicon-180.png`, printed by `br_favicon()` in the head. The original's inside is transparent, so the copies sit on a white rounded tile to stay readable on dark browser tabs.
 - Schema: the home page's business node carries `logo` and `image` (the header logo), as on Harrisburg; the PHP fallback carries `logo`.
+
+## Brand colors (owner, 2026-12-19: "Match the logo")
+- Measured from the logo original by averaging its pixel clusters: navy **#08213e**, red **#a0191b**, gold **#c29c52**.
+- `--br-navy #08213e`: headings, menu links, top bar, navy strip, footer, form focus ring, phone browser bar (`theme-color`).
+- `--br-accent #a0191b` (hover `--br-accent-d #7f1416`): buttons, links, numbered steps, closing call-to-action band, form button.
+- `--br-gold #c29c52`: a 4px rule along the top of the footer only.
+- Unchanged: body text `#161616`, cream page `#fcfbf7`, alternate bands `#f3f1ea`, lines `#e4e0d6`.
+- Contrast (WCAG): white on red 7.8:1, white on navy 15.8:1, red links on cream 7.6:1, footer text `#c9d1dc` on navy 10.3:1, legal `#a6b3c4` on navy 7.4:1. All pass AA, most AAA.
 

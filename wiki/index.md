@@ -10,7 +10,7 @@ The wiki is Claude's memory and instructions for this build. Read this first, th
 - [recon-report.md](recon-report.md): competitor recon summary: comparison table, price of entry, gaps, what it takes to win
 - [competitors.md](competitors.md): per-site detail for the nine sites (Bloomington, Normal, Clinton)
 - [structure.md](structure.md): site structure: Option C chosen (15 pages); A and B kept as the growth path
-- [theme.md](theme.md): the Blocksy child theme, its files, prefix and placeholder colors
+- [theme.md](theme.md): the Blocksy child theme, its files, prefix, logo, favicon and brand colors
 - [deploy.md](deploy.md): the deploy script, the change loop, test run, GitHub
 - [hosting.md](hosting.md): Kinsta hosting, the domain roofing-bloomingtonil.com (Namecheap), the other spelling to avoid
 - [log.md](log.md): every change, dated

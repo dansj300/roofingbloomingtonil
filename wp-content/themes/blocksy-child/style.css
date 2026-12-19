@@ -6,21 +6,22 @@ Version: 1.1
 Text Domain: blocksy-child
 */
 /* Brand colors. PLACEHOLDER values carried from the sister sites: owner to confirm. */
-:root{--br-ink:#161616;--br-bg:#fcfbf7;--br-alt:#f3f1ea;--br-accent:#b8401f;--br-accent-d:#96311a;--br-navy:#1f3f73;--br-line:#e4e0d6;--br-w:1180px}
+/* colors measured from the owner's logo (2026-12-19): navy #08213e, red #a0191b, gold #c29c52 */
+:root{--br-ink:#161616;--br-bg:#fcfbf7;--br-alt:#f3f1ea;--br-accent:#a0191b;--br-accent-d:#7f1416;--br-navy:#08213e;--br-gold:#c29c52;--br-line:#e4e0d6;--br-w:1180px}
 body.br{margin:0;background:var(--br-bg);color:var(--br-ink);font-family:Poppins,system-ui,sans-serif;font-size:17px;line-height:1.65}
-.br h1,.br h2,.br h3,.br .br-brand{font-family:Domine,Georgia,serif;font-weight:700;line-height:1.2;color:var(--br-ink);margin:0 0 .6em}
+.br h1,.br h2,.br h3,.br .br-brand{font-family:Domine,Georgia,serif;font-weight:700;line-height:1.2;color:var(--br-navy);margin:0 0 .6em}
 .br h1{font-size:clamp(30px,4.2vw,42px)}.br h2{font-size:clamp(25px,3.2vw,34px)}.br h3{font-size:20px}
 .br p{margin:0 0 1em}.br a{color:var(--br-accent)}.br img{max-width:100%;height:auto;display:block}
 .br-wrap{max-width:var(--br-w);margin:0 auto;padding:0 24px}
 /* top bar and header */
-.br-topbar{background:var(--br-accent);color:#fff;text-align:center;font-size:14px;padding:6px 12px}
+.br-topbar{background:var(--br-navy);color:#fff;text-align:center;font-size:14px;padding:6px 12px}
 .br-topbar a{color:#fff;font-weight:600}
 .br-header{background:#fff;border-bottom:1px solid var(--br-line);position:sticky;top:0;z-index:50}
 .br-header .br-wrap{display:flex;align-items:center;gap:24px;min-height:72px}
 .br-brand{font-size:20px;text-decoration:none;color:var(--br-ink)!important;margin:0 auto 0 0!important}
 .br-nav ul{list-style:none;display:flex;gap:26px;margin:0;padding:0}
 .br-nav li{position:relative}
-.br-nav a{color:var(--br-ink);text-decoration:none;font-size:15px;font-weight:500;padding:8px 0;display:block}
+.br-nav a{color:var(--br-navy);text-decoration:none;font-size:15px;font-weight:500;padding:8px 0;display:block}
 .br-nav a:hover{color:var(--br-accent)}
 .br-nav ul ul{display:none;position:absolute;top:100%;left:-14px;background:#fff;border:1px solid var(--br-line);border-radius:8px;padding:8px 14px;min-width:230px;flex-direction:column;gap:0;box-shadow:0 8px 24px rgba(0,0,0,.08)}
 .br-nav li:hover>ul,.br-nav li:focus-within>ul{display:flex}
@@ -61,12 +62,12 @@ body.br{margin:0;background:var(--br-bg);color:var(--br-ink);font-family:Poppins
 .br-cta .br-cta-title{font-family:Domine,Georgia,serif;font-weight:700;line-height:1.2;font-size:clamp(25px,3.2vw,34px);color:#fff;margin:0 auto .6em}.br-cta p{max-width:640px;margin:0 auto 1.4em}
 .br-cta .br-btn{background:#fff;color:var(--br-accent)!important;border-color:#fff;margin:6px}
 .br-cta .br-btn--ghost{background:transparent;color:#fff!important}
-.br-footer{background:var(--br-ink);color:#d9d6ce;padding:56px 0 28px;font-size:15px}
+.br-footer{background:var(--br-navy);border-top:4px solid var(--br-gold);color:#c9d1dc;padding:56px 0 28px;font-size:15px}
 .br-footer .br-cols{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:36px}
 .br-footer .br-foot-title,.br-footer .br-brand{color:#fff;font-size:17px;margin-bottom:.8em}.br-footer .br-foot-title{font-family:Domine,Georgia,serif;font-weight:700;line-height:1.25}
 .br-footer ul{list-style:none;margin:0;padding:0}.br-footer li{margin-bottom:8px}
-.br-footer a{color:#d9d6ce;text-decoration:none}.br-footer a:hover{color:#fff;text-decoration:underline}
-.br-legal{border-top:1px solid #333;margin-top:36px;padding-top:20px;font-size:13.5px;color:#a9a69e}
+.br-footer a{color:#c9d1dc;text-decoration:none}.br-footer a:hover{color:#fff;text-decoration:underline}
+.br-legal{border-top:1px solid rgba(255,255,255,.16);margin-top:36px;padding-top:20px;font-size:13.5px;color:#a6b3c4}
 @media(max-width:900px){
 .br-toggle{display:block}.br-header .br-btn{display:none}
 .br-nav{display:none;position:absolute;left:0;right:0;top:100%;background:#fff;border-bottom:1px solid var(--br-line);padding:10px 24px 18px}
@@ -82,9 +83,9 @@ body.br{margin:0;background:var(--br-bg);color:var(--br-ink);font-family:Poppins
 .br-form .fluentform{margin-top:1.4em}
 .br-form .fluentform .ff-el-input--label label{font-weight:600;font-size:15px;color:var(--br-ink)}
 .br-form .fluentform .ff-el-form-control{font:inherit;font-size:16px;padding:12px 14px;border:1px solid #cfcabd;border-radius:8px;background:#fff;color:var(--br-ink);width:100%;box-sizing:border-box}
-.br-form .fluentform .ff-el-form-control:focus{outline:2px solid #1f3f73;outline-offset:1px;border-color:#1f3f73}
-.br-form .fluentform .ff-btn-submit{font:inherit;font-weight:600;background:#b8401f!important;color:#fff!important;border:0;border-radius:8px;padding:14px 26px;cursor:pointer}
-.br-form .fluentform .ff-btn-submit:hover{background:#9c3519!important}
+.br-form .fluentform .ff-el-form-control:focus{outline:2px solid var(--br-navy);outline-offset:1px;border-color:var(--br-navy)}
+.br-form .fluentform .ff-btn-submit{font:inherit;font-weight:600;background:var(--br-accent)!important;color:#fff!important;border:0;border-radius:8px;padding:14px 26px;cursor:pointer}
+.br-form .fluentform .ff-btn-submit:hover{background:var(--br-accent-d)!important}
 
 .br-outside{margin-top:1.4em;font-size:16px}
 
@@ -110,6 +111,6 @@ body.br{margin:0;background:var(--br-bg);color:var(--br-ink);font-family:Poppins
 @media (max-width:900px){.br-header .br-logo img{height:50px}}
 .br-header .br-brand span{color:var(--br-accent)}
 /* Owner's matching-service disclosure (homepage footer, wording from the owner) */
-.br-disclosure{font-size:13.5px;color:#a9a69e;margin:14px 0 0}
+.br-disclosure{font-size:13.5px;color:#a6b3c4;margin:14px 0 0}
 /* Data tables and source lines */
 .br-main .wp-block-table figcaption{font-size:14px;color:#555}

@@ -205,6 +205,8 @@ function br_favicon() {
 	echo '<link rel="icon" type="image/png" sizes="32x32" href="' . esc_url( $base . 'favicon-32.png' ) . '">' . "\n";
 	echo '<link rel="icon" type="image/png" sizes="192x192" href="' . esc_url( $base . 'favicon-192.png' ) . '">' . "\n";
 	echo '<link rel="apple-touch-icon" sizes="180x180" href="' . esc_url( $base . 'favicon-180.png' ) . '">' . "\n";
+	// Tints the phone browser's address bar in the logo navy.
+	echo '<meta name="theme-color" content="#08213e">' . "\n";
 }
 add_action( 'wp_head', 'br_favicon', 4 );
 
