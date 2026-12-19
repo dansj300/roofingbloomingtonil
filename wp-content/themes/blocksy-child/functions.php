@@ -308,6 +308,11 @@ function br_trim_head() {
 	remove_action( 'wp_enqueue_scripts', 'wp_enqueue_emoji_styles' );
 	remove_action( 'wp_head', 'wp_shortlink_wp_head', 10 );
 	remove_action( 'template_redirect', 'wp_shortlink_header', 11 );
+	// Pre-launch inspection (2026-12-19): drop head links a brochure site never uses (RSD/xmlrpc, oEmbed discovery, REST link).
+	remove_action( 'wp_head', 'rsd_link' );
+	remove_action( 'wp_head', 'wp_oembed_add_discovery_links' );
+	remove_action( 'wp_head', 'rest_output_link_wp_head', 10 );
+	remove_action( 'template_redirect', 'rest_output_link_header', 11 );
 }
 add_action( 'init', 'br_trim_head' );
 

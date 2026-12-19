@@ -25,3 +25,6 @@ raw/SEO Book.pdf
 # Owner's logo and favicon originals (web copies go into the theme)
 raw/Bloomington Roofing Illinois Logo.png
 raw/Navy House Logo with Illinois Star.png
+
+# Local preview config for inspection relays (machine-specific)
+.claude/launch.json
