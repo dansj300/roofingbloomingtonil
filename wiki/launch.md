@@ -1,0 +1,36 @@
+# Launch: pre-launch inspection and ship list
+
+Related: [hosting.md](hosting.md), [deploy.md](deploy.md), [aeo-rules.md](aeo-rules.md), [structure.md](structure.md), [theme.md](theme.md). Mirrors Harrisburg's and Metairie's launch.md (2026-12-01, 2026-12-04).
+
+## Pre-launch inspection, 2026-12-19 (run against the Kinsta temporary address)
+| # | Check | Result |
+|---|---|---|
+| 1 | Internal links | **Pass.** 15 internal targets across all pages (menu, footer, body), all 200; an unknown address returns 404. 21 outside links: 19 answer 200; the two City of Bloomington pages refuse automated checks (403) and were opened in a browser: both load and still say what the site cites (Roof/Window/Siding Permit Application; contractor registration required). |
+| 2 | Titles and H1 | **Pass.** 15 unique titles, 36 to 53 characters; exactly one H1 per page. |
+| 3 | Phone | **Pass.** 309-250-3740 on all 15 pages; 75 tap-to-call links, all `tel:+13092503740`. The only other numbers are government offices quoted in the copy (Hudson, Clinton, Pontiac, IDFPR). |
+| 4 | Placeholders | **Pass.** No "[", TODO, lorem, example or "placeholder" in any page's text or attributes; no `[TRACKING NUMBER]` or shortcode left in the served HTML. (The form's `placeholder=` hint attributes are meant to be there.) |
+| 5 | Images | **Pass.** 13 images (logo plus 12 photos), all with alt text, all 200, none broken in a browser. |
+| 6 | Sitemap, robots, noindex | **Pass.** `/sitemap.xml` 301s to `/wp-sitemap.xml`, which lists exactly the 15 pages. `robots.txt` blocks only /wp-admin/ and names the sitemap. No noindex meta tag on any page (WordPress's "discourage search engines" is off). The temporary address sends `x-robots-tag: noindex`, as Kinsta does on temporary addresses: **re-check on the real domain.** |
+| 7 | SSL | **Pass.** Every http address (home, inner pages, sitemap) and www 301s in one step to https. No http:// resources in the pages or stylesheets. |
+| 8 | Mobile | **Pass.** At 375 px on all 15 pages: nothing wider than the screen, no broken images, menu opens with all 12 links (sub-items stacked under Services and Service Areas), tap-to-call uses the one number, form fits (335 px), logo 50 px tall, header call button hidden in favor of the top bar. The three wide tables (Permits, Service Areas) scroll sideways inside their own box. Tested through a local relay (`.claude/launch.json`, kept out of git) so the site address never appeared in tool output. |
+| 9 | Speed | **Pass.** First byte 0.09 to 0.16 s cached, 0.12 to 0.2 s uncached; Brotli; about 15 to 16 kB of HTML per page; CSS about 19 kB, one 10 kB script; photos 86 to 98 kB, only the first loads up front, the rest lazy; font preconnect present. Easy win applied: unused head links removed (RSD/xmlrpc, oEmbed discovery, REST link). Not done: dropping Blocksy's own stylesheet (16 kB) risks the layout; left alone, as on the sisters. |
+| 10 | Schema | **Pass.** 15 of 15 valid `RoofingContractor` with zero drift: name, phone, address, hours, "based in Bloomington, IL", page title, description and H1 all match the visible page; FAQ schema matches the page 14 of 14. |
+
+### Fixed through the theme at the inspection
+- Head trimmed: `rsd_link`, `wp_oembed_add_discovery_links`, `rest_output_link_wp_head` and the REST `Link` header removed (`br_trim_head()`). The REST API itself still works (the form uses admin-ajax).
+- Nothing needed the admin.
+
+## The ship list (handed to the owner 2026-12-19)
+### 1. DNS at Namecheap
+Domain DNS is Namecheap BasicDNS (nameservers dns1/dns2.registrar-servers.com), checked 2026-12-19. Today: `@` A 192.64.119.181 (Namecheap parking), `www` CNAME parkingpage.namecheap.com, and Namecheap email forwarding (five eforward MX records and SPF TXT `v=spf1 include:spf.efwd.registrar-servers.com ~all`).
+- MyKinsta first: Sites → site → Domains → Add domain → `roofing-bloomingtonil.com`, "Add www. subdomain" on → **Quick setup** (new domain, no traffic; Kinsta: may cause 1 to 3 minutes of downtime). MyKinsta shows the A record value; it is site-specific (Kinsta docs, updated August 5, 2026).
+- Expected value: the temporary Kinsta address resolves to 162.159.134.42 and 162.159.135.42, and the live sisters point at those same two (Harrisburg .134, Metairie .135). **Use the value MyKinsta shows.**
+- At Namecheap (Advanced DNS): delete the `@` parking record and the `www` CNAME (Kinsta: remove conflicting records for the same host, even of another type); add A `@` and A `www` to the Kinsta IP, TTL Automatic. Leave the email-forwarding MX and SPF records alone.
+- Then: "OK, I've done it"; make primary; confirm Force HTTPS still on; clear cache; set `SITE_URL` to `https://roofing-bloomingtonil.com`. Kinsta says www ↔ root redirects are not automatic: check www after launch (both sisters 301 www to the root).
+### 2. Sitemap
+`https://roofing-bloomingtonil.com/wp-sitemap.xml`, submitted in Google Search Console and Bing Webmaster Tools after the domain is live. (Harrisburg's owner chose Omega Indexer over Search Console on 2026-12-02 to keep sites off one Google account; owner's call here too. IndexNow, as on Harrisburg, can be added after launch.)
+### 3. Brave
+`https://search.brave.com/submit-url` (opened 2026-12-19: "Insert the URL to be re-fetched", one "Enter a valid url" box, Submit). Submit `https://roofing-bloomingtonil.com/`.
+
+## After the domain points at Kinsta
+Claude re-runs the full inspection on the real domain: noindex header gone, http and www redirect in one step, no temporary-address references, canonical, sitemap and schema on the real domain, email-forwarding records intact. Owner: a test through the Contact form on the real domain (confirm the entry and the email), tap the number on a real phone.

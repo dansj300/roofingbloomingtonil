@@ -12,5 +12,6 @@ The wiki is Claude's memory and instructions for this build. Read this first, th
 - [structure.md](structure.md): site structure: Option C chosen (15 pages); A and B kept as the growth path
 - [theme.md](theme.md): the Blocksy child theme, its files, prefix, logo, favicon and brand colors
 - [deploy.md](deploy.md): the deploy script, the change loop, test run, GitHub
+- [launch.md](launch.md): pre-launch inspection (ten checks, 2026-12-19), the ship list (Namecheap DNS to Kinsta, sitemap, Brave) and after-launch checks
 - [hosting.md](hosting.md): Kinsta hosting, the domain roofing-bloomingtonil.com (Namecheap), the other spelling to avoid
 - [log.md](log.md): every change, dated
