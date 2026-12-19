@@ -94,13 +94,14 @@ All 15 are output by the theme (`br_seo_map()`); no admin edit needed. Two rewri
 | Measure | Before | After |
 |---|---|---|
 | Pages with valid LocalBusiness schema | 15/15 | 15/15 (address and phone on all; hours 0/15, not supplied) |
-| Pages passing the liftable test | 12/15 | 15/15 in `pages/`; live once re-pasted |
+| Pages passing the liftable test | 12/15 | 15/15 (live, verified 2026-12-19) |
 | H2s that are buyer questions | 95/95 | 95/95; 8 answer openings fixed |
-| Entity drift | 8 found | 7 fixed, 1 waiting on the owner's tagline click |
+| Entity drift | 8 found | 8 fixed (live, verified 2026-12-19) |
 | Meta descriptions under 160, with service and town | 14/15 | 15/15 |
 
 ### Open after this pass
-- Owner re-pastes 11 pages (Home, Services, Hail Damage, Service Areas, Normal, Hudson, Clinton, Pontiac, Permits, FAQ, Privacy) plus the Contact address paragraph.
-- Owner changes the Tagline to "Residential roofing contractor serving Bloomington, IL".
-- Until FAQ is re-pasted, its schema carries the new answer wording and the live page the old.
+- ~~Owner re-pastes 11 pages plus the Contact address paragraph.~~ Done 2026-12-19 as targeted in-editor edits, one page at a time (far less work than full re-pastes for one-to-three-line changes). Two slips caught by the live check and fixed: Service Areas got a duplicated phrase (the "…" excerpt was pasted in), and Contact's address landed inside the previous paragraph with raw line breaks. **Lesson:** never give an excerpt with "…" as paste text; give the whole replacement paragraph. For multi-line blocks (address), hand over block markup for the code editor, not plain lines.
+- ~~Tagline~~ Done: "Residential roofing contractor serving Bloomington, IL" (verified in /wp-json/).
+- FAQ schema and the visible FAQ match, 14 of 14 answers. All 15 live pages match `pages/`.
+- Still open: opening hours (not supplied); disclosure wording and voice; "based in Bloomington, IL" (owner's choice). **Step 11 complete.**
 
