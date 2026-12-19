@@ -14,7 +14,7 @@
 <div class="br-topbar">Serving Bloomington, IL and nearby towns. Call <a href="<?php echo esc_attr( br_phone_href() ); ?>"><?php echo esc_html( br_phone() ); ?></a></div>
 <header class="br-header">
 	<div class="br-wrap">
-		<a class="br-brand" href="<?php echo esc_url( home_url( '/' ) ); ?>" aria-label="<?php echo esc_attr( BR_NAME ); ?>, home page">Bloomington <span>Roofing</span></a>
+		<a class="br-brand br-logo" href="<?php echo esc_url( home_url( '/' ) ); ?>"><img src="<?php echo esc_url( get_stylesheet_directory_uri() . '/assets/img/bloomington-roofing-logo.jpg' ); ?>" alt="<?php echo esc_attr( BR_NAME ); ?>" width="440" height="150"></a>
 		<button class="br-toggle" type="button" aria-expanded="false" aria-controls="br-nav">Menu</button>
 		<nav class="br-nav" id="br-nav" aria-label="Main">
 			<?php

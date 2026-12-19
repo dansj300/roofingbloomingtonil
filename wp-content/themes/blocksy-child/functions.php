@@ -172,6 +172,7 @@ function br_head_meta() {
 			'@id'         => home_url( '/#business' ),
 			'name'        => BR_NAME,
 			'url'         => home_url( '/' ),
+			'logo'        => get_stylesheet_directory_uri() . '/assets/img/bloomington-roofing-logo.jpg',
 			'address'     => array(
 				'@type'           => 'PostalAddress',
 				'streetAddress'   => BR_STREET,
@@ -197,6 +198,15 @@ function br_head_meta() {
 	echo '<script type="application/ld+json">' . $json . '</script>' . "\n";
 }
 add_action( 'wp_head', 'br_head_meta', 5 );
+
+// Favicon: the small icon in the browser tab and on phone home screens (owner's icon, 2026-12-19).
+function br_favicon() {
+	$base = get_stylesheet_directory_uri() . '/assets/img/';
+	echo '<link rel="icon" type="image/png" sizes="32x32" href="' . esc_url( $base . 'favicon-32.png' ) . '">' . "\n";
+	echo '<link rel="icon" type="image/png" sizes="192x192" href="' . esc_url( $base . 'favicon-192.png' ) . '">' . "\n";
+	echo '<link rel="apple-touch-icon" sizes="180x180" href="' . esc_url( $base . 'favicon-180.png' ) . '">' . "\n";
+}
+add_action( 'wp_head', 'br_favicon', 4 );
 
 // Speed: give each theme photo its width and height, load the first one first and the rest when scrolled to.
 function br_image_attrs( $content ) {

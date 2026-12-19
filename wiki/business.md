@@ -73,7 +73,7 @@ Deploy first; the owner reviews on the live site.
 - **Address: 1713 Tullamore Ave, Suite A, Bloomington, IL 61704** (owner, 2026-12-19). Written exactly that way everywhere ("Ave", "Suite A"). Set in `functions.php` (`BR_STREET`, `BR_CITY`, `BR_REGION`, `BR_ZIP`); shown in the footer, the Contact page and the schema on all 15 pages (build script requires it). Mirrors Harrisburg. Not checked by Claude: what is at the address, or whether it lies inside City of Bloomington limits (a Bloomington mailing address is not proof), so no page says the business is "in the City" or invites walk-ins. No Google Business Profile still (see above).
 - **Hours:** not given; stay off the site and out of the schema; never invent them.
 - **Disclosure wording:** owner to supply.
-- **Logo and favicon:** owner to supply in `raw/`.
+- **Logo and favicon:** supplied by the owner 2026-12-19 in `raw/` (`Bloomington Roofing Illinois Logo.png`, navy and red with the Illinois outline and star; `Navy House Logo with Illinois Star.png`, a square "BR" icon). In use on the site; see [theme.md](theme.md). Their navy (about #0f2747) and red (about #a51c20) differ from the theme's placeholder colors (accent #b8401f, navy #1f3f73); matching them is the owner's call.
 - **Brand colors:** placeholders in the theme; owner to confirm. See [theme.md](theme.md).
 - **Business email:** sister sites use `info@` forwarded through Mailgun. Not set up here.
 

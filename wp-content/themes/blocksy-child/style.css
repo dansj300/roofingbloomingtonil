@@ -104,6 +104,10 @@ body.br{margin:0;background:var(--br-bg);color:var(--br-ink);font-family:Poppins
 
 /* Text brand until the owner supplies a logo */
 .br-header .br-brand{font-size:22px;letter-spacing:.01em}
+/* owner's logo in the header (2026-12-19) */
+.br-header .br-logo{display:block;line-height:0;padding:6px 0}
+.br-header .br-logo img{height:64px;width:auto;display:block}
+@media (max-width:900px){.br-header .br-logo img{height:50px}}
 .br-header .br-brand span{color:var(--br-accent)}
 /* Owner's matching-service disclosure (homepage footer, wording from the owner) */
 .br-disclosure{font-size:13.5px;color:#a9a69e;margin:14px 0 0}

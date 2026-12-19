@@ -111,6 +111,8 @@ def business(full):
     if PHONE_REAL:
         b['telephone'] = '+1-' + PHONE
     if full:
+        b['logo'] = '{{THEME}}/assets/img/bloomington-roofing-logo.jpg'
+        b['image'] = '{{THEME}}/assets/img/bloomington-roofing-logo.jpg'
         b['slogan'] = 'Residential roofing contractor serving Bloomington, IL'
         if PHONE_REAL:
             b['contactPoint'] = {'@type': 'ContactPoint', 'telephone': '+1-' + PHONE, 'contactType': 'customer service',

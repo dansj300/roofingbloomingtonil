@@ -58,6 +58,8 @@
     }
    ],
    "telephone": "+1-309-250-3740",
+   "logo": "{{THEME}}/assets/img/bloomington-roofing-logo.jpg",
+   "image": "{{THEME}}/assets/img/bloomington-roofing-logo.jpg",
    "slogan": "Residential roofing contractor serving Bloomington, IL",
    "contactPoint": {
     "@type": "ContactPoint",
