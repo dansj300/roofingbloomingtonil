@@ -69,7 +69,9 @@ Deploy first; the owner reviews on the live site.
 **No Google Business Profile** for this or any of the owner's rank-and-rent sites (owner decision 2026-12-04, carried over on Q1). Google's policy lists lead-generation businesses as ineligible (https://support.google.com/business/answer/13762416, cited by Metairie). Do not suggest GBP setup at the phone layer step; outside listings, if any, are non-Google directories.
 
 ## Open decisions
-- **Phone, address, hours:** not yet (owner, Q4). Pages use the `[TRACKING NUMBER]` placeholder, set once in the theme. Address and hours stay off the site and out of the schema until given; never invent them.
+- **Phone number: 309-250-3740** (owner, 2026-12-19). Set once in `functions.php` (`BR_PHONE`); the theme swaps the `[TRACKING NUMBER]` placeholder on every page, makes every call button tap-to-call (`tel:+13092503740`) and writes `+1-309-250-3740` into the schema. Page markup keeps the placeholder, so no re-paste is needed. OPEN: is it a call-tracking line, and are calls recorded? If either, the Privacy Policy must say so before launch (it currently promises to update first). Illinois generally requires every party's consent to record a private call (720 ILCS 5/14-2); owner to confirm with the provider or a lawyer, not legal advice.
+- **Address: 1713 Tullamore Ave, Suite A, Bloomington, IL 61704** (owner, 2026-12-19). Written exactly that way everywhere ("Ave", "Suite A"). Set in `functions.php` (`BR_STREET`, `BR_CITY`, `BR_REGION`, `BR_ZIP`); shown in the footer, the Contact page and the schema on all 15 pages (build script requires it). Mirrors Harrisburg. Not checked by Claude: what is at the address, or whether it lies inside City of Bloomington limits (a Bloomington mailing address is not proof), so no page says the business is "in the City" or invites walk-ins. No Google Business Profile still (see above).
+- **Hours:** not given; stay off the site and out of the schema; never invent them.
 - **Disclosure wording:** owner to supply.
 - **Logo and favicon:** owner to supply in `raw/`.
 - **Brand colors:** placeholders in the theme; owner to confirm. See [theme.md](theme.md).
@@ -79,6 +81,6 @@ Deploy first; the owner reviews on the live site.
 1. Carry over sister rules? Yes, all; plus the matching-service disclosure.
 2. Top billing besides replacement? Hail and storm damage.
 3. Surrounding towns? Normal plus recon picks, 5 to 6 in all, if demand is present.
-4. Phone, address, hours? Later.
+4. Phone, address, hours? Later. (Phone and address supplied 2026-12-19; hours still not.)
 5. Local knowledge? Nothing new; careful recon of page-1 sites; page-1 ranking is the priority.
 6. Extra rules? None. Ahrefs stays allowed for read-only research.

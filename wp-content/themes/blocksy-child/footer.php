@@ -16,6 +16,7 @@
 			<div>
 				<p class="br-brand"><?php echo esc_html( BR_NAME ); ?></p>
 				<p>Residential roofing contractor serving Bloomington, IL and nearby towns in McLean, DeWitt and Livingston counties.</p>
+				<p class="br-address"><?php echo esc_html( BR_STREET ); ?><br><?php echo esc_html( BR_CITY . ', ' . BR_REGION . ' ' . BR_ZIP ); ?></p>
 				<p><a href="<?php echo esc_attr( br_phone_href() ); ?>"><?php echo esc_html( br_phone() ); ?></a></p>
 			</div>
 			<div>

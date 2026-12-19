@@ -6,6 +6,14 @@
    "@id": "{{HOME}}/#business",
    "name": "Bloomington Roofing",
    "url": "{{HOME}}/",
+   "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "1713 Tullamore Ave, Suite A",
+    "addressLocality": "Bloomington",
+    "addressRegion": "IL",
+    "postalCode": "61704",
+    "addressCountry": "US"
+   },
    "description": "Bloomington Roofing is a residential roofing contractor serving homes in Bloomington, IL and nearby towns, including Normal, Hudson, Clinton and Pontiac.",
    "areaServed": [
     {
@@ -49,7 +57,15 @@
      }
     }
    ],
+   "telephone": "+1-309-250-3740",
    "slogan": "Residential roofing contractor serving Bloomington, IL",
+   "contactPoint": {
+    "@type": "ContactPoint",
+    "telephone": "+1-309-250-3740",
+    "contactType": "customer service",
+    "areaServed": "US-IL",
+    "availableLanguage": "English"
+   },
    "hasOfferCatalog": {
     "@type": "OfferCatalog",
     "name": "Residential roofing services in Bloomington, IL",

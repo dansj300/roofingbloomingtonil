@@ -12,8 +12,9 @@ skipped (the theme prints its plain fallback schema for them). It exits
 with an error if any check fails.
 
 The phone comes from functions.php. While it is still the [TRACKING NUMBER]
-placeholder, no telephone is written. No address, hours, ratings or prices:
-none exist yet (owner, Q4; aeo-rules.md).
+placeholder, no telephone is written. The address also comes from functions.php
+(owner, 2026-12-19) and is required on every page. No hours, ratings or prices:
+none exist yet (aeo-rules.md).
 """
 import html, json, os, re, sys
 
@@ -26,6 +27,7 @@ php = open(os.path.join(THEME, 'functions.php')).read()
 NAME = re.search(r"define\( 'BR_NAME', '([^']+)' \);", php).group(1)
 PHONE = re.search(r"define\( 'BR_PHONE', '([^']+)' \);", php).group(1)
 PHONE_REAL = PHONE != PLACEHOLDER
+ADDR = {k: re.search(r"define\( 'BR_%s', '([^']+)' \);" % k, php).group(1) for k in ('STREET', 'CITY', 'REGION', 'ZIP')}
 SEO = {m.group(1): (m.group(2).replace("\\'", "'"), m.group(3).replace("\\'", "'"))
        for m in re.finditer(r"^\s*'([^']*)'\s*=> array\( '((?:[^'\\]|\\.)*)', '((?:[^'\\]|\\.)*)' \),\s*$", php, re.M)}
 
@@ -101,6 +103,8 @@ def business(full):
         '@id': BIZ,
         'name': NAME,
         'url': url(''),
+        'address': {'@type': 'PostalAddress', 'streetAddress': ADDR['STREET'], 'addressLocality': ADDR['CITY'],
+                    'addressRegion': ADDR['REGION'], 'postalCode': ADDR['ZIP'], 'addressCountry': 'US'},
         'description': NAME + ' is a residential roofing contractor serving homes in Bloomington, IL and nearby towns, including Normal, Hudson, Clinton and Pontiac.',
         'areaServed': AREAS,
     }
@@ -184,15 +188,16 @@ def check(key, raw):
     if len(biz) != 1: errs.append('expected one business node')
     else:
         b = biz[0]
-        for f in ('name', 'url', 'description', 'areaServed'):
+        for f in ('name', 'url', 'description', 'areaServed', 'address'):
             if not b.get(f): errs.append('business is missing ' + f)
         if PHONE_REAL and not b.get('telephone'): errs.append('business is missing telephone')
-        for banned_until_given in ('address', 'openingHoursSpecification'):
+        for banned_until_given in ('openingHoursSpecification',):
             if banned_until_given in b: errs.append('not yet given by the owner: ' + banned_until_given)
         if PHONE_REAL and not b.get('telephone', '').endswith(PHONE): errs.append('phone does not match the visible number')
         if b.get('name') != NAME: errs.append('business name drift')
         if 'residential roofing contractor' not in b.get('description', ''): errs.append('service wording drift')
-        if 'based in' in b.get('description', ''): errs.append('"based in" needs a real address')
+        if 'based in' in b.get('description', ''): errs.append('"based in" is not used in the schema description')
+        if b.get('address', {}).get('streetAddress') != ADDR['STREET']: errs.append('address drift')
         if not any(a['name'] == 'Bloomington, IL' for a in b.get('areaServed', [])): errs.append('town wording drift')
         for banned in ('geo', 'aggregateRating', 'review', 'priceRange', 'foundingDate'):
             if banned in b: errs.append('unconfirmed fact in schema: ' + banned)

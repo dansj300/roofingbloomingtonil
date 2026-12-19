@@ -29,7 +29,7 @@ Schema is a block of structured data in the page code that tells machines who th
 - FAQ, breadcrumb and Service schema where the page has that content.
 - **Never invent schema data.** No ratings, review counts, opening hours, address, price range or founding date unless real and confirmed.
 - **How (Sisters):** a build script, `scripts/build-schema.py`, generates one JSON-LD file per page into the theme, refuses forbidden fields, and is re-run before any deploy that changes a title, meta description, phone, H1 or FAQ. Mirror it at the build step.
-- Google lists `address` as the one required property for its LocalBusiness rich result (https://developers.google.com/search/docs/appearance/structured-data/local-business, cited by Sisters). Until the owner gives an address, the markup is valid but not eligible for that feature; towns go in `areaServed`.
+- Google lists `address` as the one required property for its LocalBusiness rich result (https://developers.google.com/search/docs/appearance/structured-data/local-business, cited by Sisters). The owner gave the address 2026-12-19 (see [business.md](business.md)), so every page's business node now carries `address`; towns stay in `areaServed`.
 
 ## 4. Eligibility in the indexes AI reads (Owner)
 An answer engine can only cite a page it can find and read.

@@ -12,16 +12,21 @@ if ( ! defined( 'ABSPATH' ) ) {
 
 define( 'BR_NAME', 'Bloomington Roofing' );
 
-// The business phone number. The owner wires the real number at the phone step.
+// The business phone number, supplied by the owner 2026-12-19.
 // Change it here only, then run scripts/build-schema.py; the header, footer and every page pick it up.
-define( 'BR_PHONE', '[TRACKING NUMBER]' );
+define( 'BR_PHONE', '309-250-3740' );
 define( 'BR_PLACEHOLDER', '[TRACKING NUMBER]' );
 
 // The owner's matching-service disclosure for the homepage footer (owner, Q1, 2026-12-11).
 // The owner supplies the wording; until then this stays empty and nothing is printed.
 define( 'BR_DISCLOSURE', '' );
 
-// No street address or opening hours: none given yet (owner, Q4). Never invent them.
+// The business address, supplied by the owner 2026-12-19. Written exactly this way everywhere.
+// Shown in the footer, the Contact page and the schema. No opening hours: none given yet. Never invent them.
+define( 'BR_STREET', '1713 Tullamore Ave, Suite A' );
+define( 'BR_CITY', 'Bloomington' );
+define( 'BR_REGION', 'IL' );
+define( 'BR_ZIP', '61704' );
 
 function br_phone() {
 	return BR_PHONE;
@@ -160,13 +165,21 @@ function br_head_meta() {
 	// Schema for this page, built and validated by scripts/build-schema.py.
 	$json = ( null !== $key ) ? br_schema_json( $key ) : '';
 	if ( '' === $json ) {
-		// Fallback: the plain business facts. No address, hours or ratings until they are real.
+		// Fallback: the plain business facts. No hours or ratings until they are real.
 		$schema = array(
 			'@context'    => 'https://schema.org',
 			'@type'       => 'RoofingContractor',
 			'@id'         => home_url( '/#business' ),
 			'name'        => BR_NAME,
 			'url'         => home_url( '/' ),
+			'address'     => array(
+				'@type'           => 'PostalAddress',
+				'streetAddress'   => BR_STREET,
+				'addressLocality' => BR_CITY,
+				'addressRegion'   => BR_REGION,
+				'postalCode'      => BR_ZIP,
+				'addressCountry'  => 'US',
+			),
 			'description' => 'Residential roofing contractor serving Bloomington, IL and nearby towns.',
 			'areaServed'  => array(
 				array( '@type' => 'City', 'name' => 'Bloomington, IL' ),
