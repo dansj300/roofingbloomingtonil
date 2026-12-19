@@ -108,7 +108,7 @@ def business(full):
         'url': url(''),
         'address': {'@type': 'PostalAddress', 'streetAddress': ADDR['STREET'], 'addressLocality': ADDR['CITY'],
                     'addressRegion': ADDR['REGION'], 'postalCode': ADDR['ZIP'], 'addressCountry': 'US'},
-        'description': NAME + ' is a residential roofing contractor serving homes in Bloomington, IL and nearby towns, including Normal, Hudson, Clinton and Pontiac.',
+        'description': NAME + ' is a residential roofing contractor based in Bloomington, IL, serving homes there and in nearby towns, including Normal, Hudson, Clinton and Pontiac.',
         'areaServed': AREAS,
         'openingHoursSpecification': [{'@type': 'OpeningHoursSpecification', 'dayOfWeek': DAYS, 'opens': OPENS, 'closes': CLOSES}],
     }
@@ -200,7 +200,7 @@ def check(key, raw):
         if PHONE_REAL and not b.get('telephone', '').endswith(PHONE): errs.append('phone does not match the visible number')
         if b.get('name') != NAME: errs.append('business name drift')
         if 'residential roofing contractor' not in b.get('description', ''): errs.append('service wording drift')
-        if 'based in' in b.get('description', ''): errs.append('"based in" is not used in the schema description')
+        if 'based in Bloomington, IL' not in b.get('description', ''): errs.append('description lost "based in Bloomington, IL" (owner, 2026-12-19)')
         if b.get('address', {}).get('streetAddress') != ADDR['STREET']: errs.append('address drift')
         if not any(a['name'] == 'Bloomington, IL' for a in b.get('areaServed', [])): errs.append('town wording drift')
         for banned in ('geo', 'aggregateRating', 'review', 'priceRange', 'foundingDate'):

@@ -17,7 +17,7 @@ Sources: the four core rules come from the owner's step 7 prompt (marked **Owner
 ## 2. Name, service and town identical everywhere (Owner)
 - Written exactly the same on every page, header, footer, title tags, schema and any outside listing: **Bloomington Roofing** · **residential roofing contractor** · **Bloomington, IL**. See [business.md](business.md).
 - **Town wording (Sisters, tightened for Bloomington):** "Bloomington, IL" (and "Normal, IL" and so on) wherever the town is named as a place in a title, heading, first paragraph or first answer sentence. The bare name only as a describing word ("Bloomington homeowners"), in official names ("City of Bloomington", "McLean County"), and in the Census Bureau's own label. Reason: Bloomington, IN and Bloomington, MN compete for the same name.
-- **"Based in Bloomington, IL"** only once the owner supplies a real address (Sisters: no "based in" without one).
+- **"Based in Bloomington, IL" is now used (owner, 2026-12-19)**, worded exactly that way everywhere; never "in the City of Bloomington" (city limits unverified for 1713 Tullamore Ave). Applied: schema description on every page (build script fails without it), footer description, meta descriptions for Home, Service Areas and About, and the first paragraphs of Home, About, Service Areas and the four town pages. "There" may stand for "Bloomington, IL" only in the same sentence that names it (Metairie rule).
 - Phone and address, once they exist, identical everywhere, character for character.
 - The WordPress Site Title must read "Bloomington Roofing" (Sisters: it leaks into feeds and the head of every page). Owner's click, at build time.
 
@@ -43,7 +43,7 @@ An answer engine can only cite a page it can find and read.
 
 ## Open questions
 - Which AI crawlers to name in `robots.txt`: nothing is blocked today (checked 2026-12-19), so nothing needs naming.
-- "Based in Bloomington, IL": now possible in principle (address supplied). Owner asked what is needed (2026-12-19); questions put to the owner. The build script still rejects "based in" until decided.
+- ~~"Based in Bloomington, IL"~~ Decided 2026-12-19: yes (see rule 2).
 - Outside listings: no Google Business Profile (owner decision); non-Google directories only, decided at the phone layer step.
 
 ## AEO pass, 2026-12-19 (step 11): what was done and what we learned

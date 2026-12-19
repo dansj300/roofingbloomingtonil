@@ -96,18 +96,18 @@ add_action( 'wp_enqueue_scripts', 'br_assets', 30 );
  */
 function br_seo_map() {
 	return array(
-		''                              => array( 'Residential Roofing Contractor in Bloomington, IL', 'Bloomington Roofing, a residential roofing contractor in Bloomington, IL: roof replacement, repair and hail damage. Free estimate; reply in one business day.' ),
+		''                              => array( 'Residential Roofing Contractor in Bloomington, IL', 'Residential roofing contractor based in Bloomington, IL: Bloomington Roofing replaces and repairs roofs and fixes hail damage. Reply in one business day.' ),
 		'services'                      => array( 'Residential Roofing Services in Bloomington, IL', 'Bloomington Roofing offers roof replacement, roof repair and hail damage repair for homes in Bloomington, IL and nearby towns. Free estimate.' ),
 		'services/roof-replacement'     => array( 'Roof Replacement in Bloomington, IL | Free Estimate', 'Roof replacement in Bloomington, IL: the old roof comes off to the deck and a new one goes on, under a City of Bloomington roof permit. Free estimate.' ),
 		'services/roof-repair'          => array( 'Roof Repair in Bloomington, IL | Free Estimate', 'Roof repair in Bloomington, IL for leaks, hail-bruised or missing shingles, failed flashing and ice dams. We find where the water gets in. Free estimate.' ),
 		'services/hail-damage'          => array( 'Hail Damage Roof Repair and Claims in Bloomington, IL', 'Hail damage roof repair in Bloomington, IL: a full roof check after the storm, temporary cover, and what Illinois law says about your insurance claim.' ),
-		'service-areas'                 => array( 'Roofing Service Areas Near Bloomington, IL', 'Roof replacement, repair and hail damage repair for homes in Bloomington, IL, Normal, Hudson, Clinton and Pontiac. Free estimate, reply in one business day.' ),
+		'service-areas'                 => array( 'Roofing Service Areas Near Bloomington, IL', 'Based in Bloomington, IL, Bloomington Roofing repairs and replaces roofs in Normal, Hudson, Clinton and Pontiac too. Free estimate, reply in one business day.' ),
 		'service-areas/normal-il'       => array( 'Residential Roofing Contractor in Normal, IL', 'Bloomington Roofing replaces and repairs roofs on homes in Normal, IL, with the Town of Normal permit checked first. Free estimate, reply in one business day.' ),
 		'service-areas/hudson-il'       => array( 'Residential Roofing Contractor in Hudson, IL', 'Bloomington Roofing replaces and repairs roofs on homes in Hudson, IL, under the Village of Hudson building permit. Free estimate, reply in one business day.' ),
 		'service-areas/clinton-il'      => array( 'Residential Roofing Contractor in Clinton, IL', 'Bloomington Roofing replaces and repairs roofs on homes in Clinton, IL, under the City of Clinton roof permit. Free estimate, reply in one business day.' ),
 		'service-areas/pontiac-il'      => array( 'Residential Roofing Contractor in Pontiac, IL', 'Bloomington Roofing replaces and repairs roofs in Pontiac, IL: city roof permit, ice shield rule and the TIF roof grant explained. Free estimate.' ),
 		'roof-permits-licenses'         => array( 'Roof Permits and Roofer Licenses in Bloomington, IL', 'Who issues roof permits in Bloomington, IL, Normal, Hudson, Clinton and Pontiac, and how to check an Illinois roofing license before you sign.' ),
-		'about'                         => array( 'About Bloomington Roofing in Bloomington, IL', 'Bloomington Roofing is a residential roofing contractor serving Bloomington, IL and nearby towns, homes only: what we do, where we work, how to reach us.' ),
+		'about'                         => array( 'About Bloomington Roofing in Bloomington, IL', 'Bloomington Roofing is a residential roofing contractor based in Bloomington, IL, homes only: what we do, which towns we serve, how to reach us.' ),
 		'contact'                       => array( 'Schedule a Free Roof Estimate in Bloomington, IL', 'To schedule a free roof estimate in Bloomington, IL, call Bloomington Roofing or send the short form, and we reply within one business day.' ),
 		'faq'                           => array( 'Roofing Questions Answered for Bloomington, IL Homes', 'Plain answers to roofing questions from Bloomington, IL homeowners: hail, insurance claims, permits, roofer licenses, repair or replace, free estimates.' ),
 		'privacy-policy'                => array( 'Privacy Policy | Bloomington Roofing', 'How Bloomington Roofing, a residential roofing contractor serving Bloomington, IL, collects and uses the details you give when you ask for a roof estimate.' ),
@@ -186,7 +186,7 @@ function br_head_meta() {
 				'postalCode'      => BR_ZIP,
 				'addressCountry'  => 'US',
 			),
-			'description' => 'Residential roofing contractor serving Bloomington, IL and nearby towns.',
+			'description' => 'Residential roofing contractor based in Bloomington, IL, serving homes there and in nearby towns.',
 			'openingHoursSpecification' => array(
 				array(
 					'@type'     => 'OpeningHoursSpecification',

@@ -14,7 +14,7 @@
     "postalCode": "61704",
     "addressCountry": "US"
    },
-   "description": "Bloomington Roofing is a residential roofing contractor serving homes in Bloomington, IL and nearby towns, including Normal, Hudson, Clinton and Pontiac.",
+   "description": "Bloomington Roofing is a residential roofing contractor based in Bloomington, IL, serving homes there and in nearby towns, including Normal, Hudson, Clinton and Pontiac.",
    "areaServed": [
     {
      "@type": "Place",
@@ -91,7 +91,7 @@
    "url": "{{HOME}}/service-areas/",
    "name": "Roofing Service Areas Near Bloomington, IL",
    "headline": "Roofing Service Areas Near Bloomington, IL",
-   "description": "Roof replacement, repair and hail damage repair for homes in Bloomington, IL, Normal, Hudson, Clinton and Pontiac. Free estimate, reply in one business day.",
+   "description": "Based in Bloomington, IL, Bloomington Roofing repairs and replaces roofs in Normal, Hudson, Clinton and Pontiac too. Free estimate, reply in one business day.",
    "inLanguage": "en-US",
    "isPartOf": {
     "@id": "{{HOME}}/#website"

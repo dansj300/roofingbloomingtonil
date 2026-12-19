@@ -14,7 +14,7 @@
     "postalCode": "61704",
     "addressCountry": "US"
    },
-   "description": "Bloomington Roofing is a residential roofing contractor serving homes in Bloomington, IL and nearby towns, including Normal, Hudson, Clinton and Pontiac.",
+   "description": "Bloomington Roofing is a residential roofing contractor based in Bloomington, IL, serving homes there and in nearby towns, including Normal, Hudson, Clinton and Pontiac.",
    "areaServed": [
     {
      "@type": "Place",
@@ -91,7 +91,7 @@
    "url": "{{HOME}}/about/",
    "name": "About Bloomington Roofing in Bloomington, IL",
    "headline": "About Bloomington Roofing",
-   "description": "Bloomington Roofing is a residential roofing contractor serving Bloomington, IL and nearby towns, homes only: what we do, where we work, how to reach us.",
+   "description": "Bloomington Roofing is a residential roofing contractor based in Bloomington, IL, homes only: what we do, which towns we serve, how to reach us.",
    "inLanguage": "en-US",
    "isPartOf": {
     "@id": "{{HOME}}/#website"
