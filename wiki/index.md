@@ -6,7 +6,7 @@ The wiki is Claude's memory and instructions for this build. Read this first, th
 - [niche.md](niche.md): roofing in Bloomington, IL: search demand (two Ahrefs batches), competition, recon findings, leads to verify
 - [towns.md](towns.md): Bloomington, IL and surrounding towns: verified facts, town search demand, competitor coverage, unverified leads
 - [on-page-rules.md](on-page-rules.md): how every page is written: first paragraph, H1, titles, question H2s, hub and spoke links
-- [aeo-rules.md](aeo-rules.md): answer engine rules: quotable content, identical name/service/town, schema, index eligibility
+- [aeo-rules.md](aeo-rules.md): answer engine rules: quotable content, identical name/service/town, schema, index eligibility; step 11 AEO pass results and scorecard (2026-12-19)
 - [recon-report.md](recon-report.md): competitor recon summary: comparison table, price of entry, gaps, what it takes to win
 - [competitors.md](competitors.md): per-site detail for the nine sites (Bloomington, Normal, Clinton)
 - [structure.md](structure.md): site structure: Option C chosen (15 pages); A and B kept as the growth path

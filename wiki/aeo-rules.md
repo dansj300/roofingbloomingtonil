@@ -42,6 +42,65 @@ An answer engine can only cite a page it can find and read.
 - **Kinsta temporary addresses send a "noindex" header (Sisters).** Nothing is indexed until roofing-bloomingtonil.com is attached at the ship step; confirm the header is gone then.
 
 ## Open questions
-- `RoofingContractor` versus the disclosure (rule 3).
-- Which AI crawlers to name in `robots.txt`, from each engine's current documentation. Verify at the AEO pass.
+- `RoofingContractor` versus the disclosure (rule 3). Still open: no disclosure wording yet. Kept `RoofingContractor` in the AEO pass (it is a LocalBusiness subtype, which the owner's prompt asks for).
+- Which AI crawlers to name in `robots.txt`: nothing is blocked today (checked 2026-12-19), so nothing needs naming.
+- Opening hours: the owner's step 11 prompt asks for them; none supplied. Build script still refuses `openingHoursSpecification`.
+- "Based in Bloomington, IL": now possible in principle (address supplied), but the owner has not chosen it, and whether 1713 Tullamore Ave lies inside City limits is unverified. The build script still rejects "based in".
 - Outside listings: no Google Business Profile (owner decision); non-Google directories only, decided at the phone layer step.
+
+## AEO pass, 2026-12-19 (step 11): what was done and what we learned
+Done on the owner's step 11 prompt, mirroring Harrisburg (2026-12-01) and Metairie (2026-12-04). See [log.md](log.md).
+
+### Starting point
+Pages were written to these rules from the start, so this was a cleanup. All 15 live pages matched `pages/` except Contact (the owner has not yet pasted the address paragraph). Every page already served valid schema and one meta description under 160 characters, through the theme.
+
+### Schema (rule 3)
+- Every page: `RoofingContractor` (a LocalBusiness subtype) with name, URL, description ("residential roofing contractor serving homes in Bloomington, IL and nearby towns, including Normal, Hudson, Clinton and Pontiac"), telephone `+1-309-250-3740`, PostalAddress (1713 Tullamore Ave, Suite A, Bloomington, IL 61704, US) and areaServed (five towns, each inside its county); plus `WebSite`, the page node and a breadcrumb trail (all but Home). Service and town pages add a `Service` with `serviceType`; FAQ is a `FAQPage` with all 14 questions.
+- **Home is the fullest:** adds logo, image, slogan, `ContactPoint` and the catalog of the three services.
+- The prompt's template placeholders map to: [BUSINESS NAME] = Bloomington Roofing, [TOWN] = Bloomington, IL, region = IL (in the address) plus counties (in areaServed). The "phone placeholder" is the real number, supplied 2026-12-19.
+- **Opening hours left out:** not supplied; rule 3 forbids inventing them.
+- "Service type" for the business is carried by the type `RoofingContractor`, the description and the Service nodes; schema.org has no `serviceType` on a LocalBusiness.
+- Validated by `scripts/build-schema.py` (JSON parses, required fields, phone and address match, no forbidden fields, no placeholder) before deploy. Not done: Google's Rich Results Test, which needs the real domain (ship step).
+
+### Liftable first paragraphs
+Test applied, as an answer engine would: names the business, says what it does, names the town with ", IL", says how fast, and quotes cleanly with nothing around it. 12 of 15 passed. Failed and rewritten:
+- **Roof Permits and Licenses (worst):** "...and this guide sets out which office issues it in each town..." depended on the page and never said what the business is. Now: "Bloomington Roofing, a residential roofing contractor, pulls the roof permit for every job in Bloomington, IL and nearby towns, where each town issues its own roof permit and every roofing contractor must hold an Illinois roofing license."
+- Hail Damage: "we cover what is open" was unclear out of context; now "we put a temporary cover over any opening".
+- Privacy Policy: dropped "This page explains what we collect..." (page-dependent).
+- Length is not part of the test. The book's 300-character guide is a target, not a fail: first paragraphs run 264 to 339 characters, in line with the sisters (268 to 459).
+
+### Question coverage
+All 95 H2s on the 15 pages were already questions. Fixed 8 answer openings: 6 bare "Yes." / "No." (Hail Damage, Hudson, Pontiac, Permits, FAQ twice), 1 "It may:" (Normal), 1 "every service on this page" (Services). Each now opens with a full sentence that restates the subject.
+
+### Entity sweep (live site, before fixes)
+- "Bloomington Roofing": 164 occurrences, 0 variants. "residential roofing contractor": 41, 0 variants for the business ("a roofing contractor" in sentences about Illinois law means roofers in general, not drift). "Bloomington, IL": 327. "Normal, IL": 73.
+- **Drift found: 8.** (1) Home "Bloomington, Illinois"; (2) Service Areas "Bloomington and Normal"; (3) Clinton "than Bloomington"; (4, 5) two Normal H2s with bare "Normal"; (6) Pontiac H2 "Pontiac's building code"; (7) Permits meta description "Bloomington, Normal, ... and Pontiac, IL"; (8) WordPress tagline "Roofing Services in Bloomington IL" (shows in /wp-json/ and anywhere WordPress uses it).
+- **Fixed: 7** (6 in `pages/`, the owner re-pastes; 1 in the theme, deployed). The tagline is the owner's click in Settings → General.
+
+### Wording rules settled in this pass
+- **Owner's "identical" rule beats the book's "vary the place name" tip.** No "Bloomington, Illinois" in page text; always "Bloomington, IL" (on-page-rules.md updated).
+- **Allowed exceptions, confirmed:** a town list after an anchored town ("Bloomington, IL and four nearby towns: Normal and Hudson..."); a repeat of the town later in a sentence that already says "Normal, IL"; possessives used as describing words ("Clinton's homes"); official names ("City of Pontiac's building code").
+- **"Normal" never stands alone in a heading**, even as a describing word ("a Normal historic district" reads as the everyday word). Write "a historic district in Normal, IL".
+- **Every promise of speed reads "one business day"**, including meta descriptions.
+- A second paragraph may say "This page explains..." (the book's teaser); the first paragraph may not.
+
+### Meta descriptions
+All 15 are output by the theme (`br_seo_map()`); no admin edit needed. Two rewritten: Permits (town anchored) and Service Areas (now names the services and the reply time). All under 160; the build script fails any over 159 or without a town with ", IL".
+
+### Eligibility (rule 4)
+`robots.txt` blocks only /wp-admin/ and lists the sitemap. The temporary Kinsta address still sends `x-robots-tag: noindex`, expected until the ship step. WordPress Site Title reads "Bloomington Roofing".
+
+### Scorecard (2026-12-19)
+| Measure | Before | After |
+|---|---|---|
+| Pages with valid LocalBusiness schema | 15/15 | 15/15 (address and phone on all; hours 0/15, not supplied) |
+| Pages passing the liftable test | 12/15 | 15/15 in `pages/`; live once re-pasted |
+| H2s that are buyer questions | 95/95 | 95/95; 8 answer openings fixed |
+| Entity drift | 8 found | 7 fixed, 1 waiting on the owner's tagline click |
+| Meta descriptions under 160, with service and town | 14/15 | 15/15 |
+
+### Open after this pass
+- Owner re-pastes 11 pages (Home, Services, Hail Damage, Service Areas, Normal, Hudson, Clinton, Pontiac, Permits, FAQ, Privacy) plus the Contact address paragraph.
+- Owner changes the Tagline to "Residential roofing contractor serving Bloomington, IL".
+- Until FAQ is re-pasted, its schema carries the new answer wording and the live page the old.
+

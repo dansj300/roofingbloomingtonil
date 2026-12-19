@@ -12,14 +12,14 @@ Sources: the owner's step 7 prompt (marked **Owner**), and the owner's SEO book,
 5. **Hub and spoke internal links with descriptive anchors.**
 
 ## Bloomington-specific (Claude, from the 2026-12-11 market check in [niche.md](niche.md))
-- **Always "Bloomington, IL" or "Bloomington, Illinois", never bare "Bloomington"**, in titles, H1s, first paragraphs and headings. Bloomington, Indiana and Bloomington, Minnesota are bigger in search; a bare name invites the wrong intent. Name McLean County where it helps.
+- **Always "Bloomington, IL", never bare "Bloomington"** ("Bloomington, Illinois" dropped at the AEO pass, 2026-12-19), in titles, H1s, first paragraphs and headings. Bloomington, Indiana and Bloomington, Minnesota are bigger in search; a bare name invites the wrong intent. Name McLean County where it helps.
 - **Normal needs its state too.** "Normal, IL", never bare "Normal" as a place: the word is an everyday adjective.
 - **Page-1 benchmark (owner, Q5).** Before writing any page, recon's notes on the page-1 sites for that page's search set the minimum: topics covered, questions answered, depth. Match or beat it, in our own words.
 
 ## Top of the page
 - First paragraph: the single most essential answer in 300 characters or less. Plain, not flowery, not a teaser. Usually written last. It is the best shot at a featured snippet. (Book p. 80)
 - No phrase in the intro that narrows the topic by accident. (Book p. 81)
-- Use variations of the place name in the intro ("Bloomington, Illinois" and "Bloomington, IL"). (Book p. 81)
+- ~~Use variations of the place name in the intro ("Bloomington, Illinois" and "Bloomington, IL"). (Book p. 81)~~ Overruled by the owner's identical-wording rule at the AEO pass (2026-12-19): always "Bloomington, IL". See [aeo-rules.md](aeo-rules.md).
 - H1 holds the primary keyword and still reads well to a person. (Book p. 59)
 - After the intro, a short reassurance paragraph that shows we understand why they came, then a short teaser of what the page covers. (Book pp. 78-79)
 
