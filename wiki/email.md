@@ -52,7 +52,9 @@ Passwords and API keys are typed by the owner straight into Mailgun, Gmail or Wo
 - Owner switched the address to `contact@` and set the route: Match recipient `contact@roofing-bloomingtonil.com`, forward to the owner and the VA, stop(), priority 0. Probe (no message sent): mxb.mailgun.org (34.149.254.5) `250 Recipient address accepted`; mxa.mailgun.org (34.36.182.139) still `550 5.7.1 Relaying denied`, though it accepts the sister sites' addresses. Because a 550 is a permanent refusal, a sender that reaches mxa first may bounce instead of trying mxb. Re-check after Mailgun syncs; open a Mailgun support ticket if mxa keeps refusing.
 - (Superseded) Mailgun logs show the test messages accepted and delivered, but nothing appeared in Gmail. Being checked: whether the test was sent from the same Gmail it forwards to (Gmail hides those), the forward address in the route, and Gmail spam and All Mail.
 
+- **Working 2026-12-20:** both Mailgun mail servers accept contact@ (probe 250 on both); the owner's test emails arrive. Remaining optional steps: F (reply from contact@ in Gmail) and G (site form emails through Mailgun).
+
 ## Open
-- Owner to do steps A–E and report; Claude then re-checks public DNS (MX, SPF, DKIM, DMARC).
+- ~~Owner to do steps A–E.~~ Done and tested 2026-12-20.
 - Whether a Namecheap `info@` forward was already created on 2026-12-19 (it stops working at step B3 either way).
 - Mailgun's on-screen labels were not checked inside the control panel (Claude has no Mailgun login); menu names follow Mailgun's docs.

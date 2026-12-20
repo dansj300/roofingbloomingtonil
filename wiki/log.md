@@ -61,3 +61,4 @@
 - 2026-12-20: Mailgun probe: mxa.mailgun.org answers 'Relaying denied' for info@roofing-bloomingtonil.com (sister-site addresses accepted). Domain not yet active for receiving in Mailgun; owner to fix DKIM/DMARC/CNAME hosts and verify. Noted in email.md.
 - 2026-12-20: Mailgun domain verified; DNS hosts fixed and confirmed. Mailgun still rejects info@ (no matching route on mxb, relaying denied on mxa); owner to check the route. Noted in email.md.
 - 2026-12-20: Owner decision: business email is contact@roofing-bloomingtonil.com (replaces info@). Mailgun route set. mxb accepts contact@; mxa still refuses. Citation spreadsheet regenerated with contact@; business.md, citations.md, email.md and index updated.
+- 2026-12-20: Owner confirms test emails to contact@roofing-bloomingtonil.com arrive. Mailgun email setup complete.
