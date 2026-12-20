@@ -112,5 +112,7 @@ body.br{margin:0;background:var(--br-bg);color:var(--br-ink);font-family:Poppins
 .br-header .br-brand span{color:var(--br-accent)}
 /* Owner's matching-service disclosure (homepage footer, wording from the owner) */
 .br-disclosure{font-size:13.5px;color:#a6b3c4;margin:14px 0 0}
+.br-recording{font-size:13.5px;color:#a6b3c4;margin-top:-6px}
+.br-recording a{color:#c9d1dc}
 /* Data tables and source lines */
 .br-main .wp-block-table figcaption{font-size:14px;color:#555}

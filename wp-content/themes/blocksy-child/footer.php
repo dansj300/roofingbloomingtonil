@@ -19,6 +19,7 @@
 				<p class="br-address"><?php echo esc_html( BR_STREET ); ?><br><?php echo esc_html( BR_CITY . ', ' . BR_REGION . ' ' . BR_ZIP ); ?></p>
 				<p class="br-hours"><?php echo esc_html( BR_HOURS_TEXT ); ?></p>
 				<p><a href="<?php echo esc_attr( br_phone_href() ); ?>"><?php echo esc_html( br_phone() ); ?></a></p>
+				<p class="br-recording">Calls to this number are recorded. <a href="<?php echo esc_url( home_url( '/privacy-policy/' ) ); ?>">Privacy policy</a></p>
 			</div>
 			<div>
 				<p class="br-foot-title">Roofing services</p>
