@@ -81,7 +81,7 @@ Deploy first; the owner reviews on the live site.
 - **Disclosure wording:** owner to supply.
 - **Logo and favicon:** supplied by the owner 2026-12-19 in `raw/` (`Bloomington Roofing Illinois Logo.png`, navy and red with the Illinois outline and star; `Navy House Logo with Illinois Star.png`, a square "BR" icon). In use on the site; see [theme.md](theme.md).
 - **Brand colors:** matched to the logo (owner, 2026-12-19): navy #08213e, red #a0191b, gold #c29c52. See [theme.md](theme.md).
-- **Business email: `info@roofing-bloomingtonil.com`** (owner, 2026-12-19), for directory listings. Forwarding via Namecheap email forwarding (sister sites use Mailgun). Not shown on the website; see [citations.md](citations.md).
+- **Business email: `info@roofing-bloomingtonil.com`** (owner, 2026-12-19), for directory listings. Owner asked 2026-12-20 to run it through Mailgun like the sister sites; steps in [email.md](email.md). Until then, Namecheap email forwarding. Not shown on the website; see [citations.md](citations.md).
 
 ## Interview record, step 7 (owner, 2026-12-11)
 1. Carry over sister rules? Yes, all; plus the matching-service disclosure.
