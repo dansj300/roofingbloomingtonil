@@ -90,7 +90,7 @@ body.br{margin:0;background:var(--br-bg);color:var(--br-ink);font-family:Poppins
 .br-outside{margin-top:1.4em;font-size:16px}
 
 /* Tables (Census figures on the service area pages) */
-.br .wp-block-table{margin:0 0 1em;overflow-x:auto}
+.br .wp-block-table{margin:0 auto 1em;overflow-x:auto}
 .br .wp-block-table table{width:100%;border-collapse:collapse;font-size:15px;background:#fff}
 .br .wp-block-table th,.br .wp-block-table td{border:1px solid var(--br-line);padding:8px 10px;text-align:left;vertical-align:top}
 .br .wp-block-table th{background:var(--br-alt);font-weight:600}
