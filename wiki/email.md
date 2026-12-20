@@ -43,6 +43,12 @@ Owner asked 2026-12-20 how to create the business email for this site through Ma
 
 Passwords and API keys are typed by the owner straight into Mailgun, Gmail or WordPress. They never go in chat, in `.env` or in this repo.
 
+## Progress (2026-12-20)
+- Live (checked by Claude in DNS): MX mxa/mxb.mailgun.org; SPF `v=spf1 include:mailgun.org ~all`; website A and www unchanged (162.159.134.42).
+- Namecheap's first MX save failed with a blank error and the page showed parked-domain default records; the owner had been signed out. After signing in again, the saves worked. Lesson: do the MX switch (Custom MX) before editing the SPF record.
+- DKIM (selector `mx`), DMARC and tracking CNAME were saved with the full domain in the Host field, so Namecheap doubled it (`_dmarc.roofing-bloomingtonil.com.roofing-bloomingtonil.com`, etc.). Fix: Host must be only `mx._domainkey`, `_dmarc`, `email`.
+- Mailgun logs show the test messages accepted and delivered, but nothing appeared in Gmail. Being checked: whether the test was sent from the same Gmail it forwards to (Gmail hides those), the forward address in the route, and Gmail spam and All Mail.
+
 ## Open
 - Owner to do steps A–E and report; Claude then re-checks public DNS (MX, SPF, DKIM, DMARC).
 - Whether a Namecheap `info@` forward was already created on 2026-12-19 (it stops working at step B3 either way).
