@@ -16,4 +16,4 @@ The wiki is Claude's memory and instructions for this build. Read this first, th
 - [citations.md](citations.md): citation spreadsheet for the VA (46 free directories, no address verification), NAP and canonical values, what was left out and why
 - [hosting.md](hosting.md): Kinsta hosting, the domain roofing-bloomingtonil.com (Namecheap), the other spelling to avoid
 - [log.md](log.md): every change, dated
-- [email.md](email.md): business email through Mailgun: current DNS, Namecheap record steps, route for info@, send-as and form-mail options
+- [email.md](email.md): business email through Mailgun: current DNS, Namecheap record steps, route for contact@, send-as and form-mail options

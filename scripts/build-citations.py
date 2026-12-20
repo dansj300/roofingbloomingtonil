@@ -25,7 +25,7 @@ START = [
     ['Rule 6: logins', 'Use the business email for every account. Record the login email on each row. Passwords go in the owner\'s password manager, never in this sheet.'],
     ['Rule 7: no Google', 'Do not create a Google Business Profile, and do not import from one (owner decision). Apple Maps and Foursquare are left out on purpose (see the "Left out" tab).'],
     ['Tracking', 'For every row fill in Status (Live / Pending / Skipped - reason), Date submitted, Login email and the live listing URL once it appears. Social profile URLs go back to the owner: they get added to the website.'],
-    ['Before you start', 'The owner confirms info@roofing-bloomingtonil.com is receiving mail (send it a test). Confirmation links from every directory go there.'],
+    ['Before you start', 'The owner confirms contact@roofing-bloomingtonil.com is receiving mail (send it a test). Confirmation links from every directory go there.'],
 ]
 
 NAP = [
@@ -43,7 +43,7 @@ NAP = [
     ['Phone, international', '+1-309-250-3740', 'As in the website schema.'],
     ['Website', SITE, 'Always the home page, with https and the hyphen. Never roofingbloomingtonil.com (someone else owns it).'],
     ['Contact / estimate page', SITE + 'contact/', 'Where a site asks for a booking or quote link.'],
-    ['Business email', 'info@roofing-bloomingtonil.com', 'Decided by the owner 2026-12-19. Use it for every account. It forwards to the owner\'s inbox (Namecheap email forwarding); the owner confirms it works before the VA starts.'],
+    ['Business email', 'contact@roofing-bloomingtonil.com', 'Decided by the owner 2026-12-20 (replaces info@). Use it for every account. It forwards through Mailgun to the owner and the VA; the owner confirms it works before the VA starts.'],
     ['Hours', 'Monday to Sunday, 9:00 AM to 5:00 PM', 'Open every day, same hours. Same as the website and schema.'],
     ['Primary category', 'Roofing Contractor', 'Pick the closest match: Roofing Contractor, Roofer, Roofing Service.'],
     ['Extra categories (if allowed)', 'Roof Repair; Roof Replacement; Storm Damage Repair', 'Only roofing. No siding, gutters or windows.'],

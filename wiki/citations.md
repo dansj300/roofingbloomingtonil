@@ -21,7 +21,7 @@ A spreadsheet of 40 to 50 **no-cost** directory citations for the owner's VA to 
 - Left out, with reasons in the sheet: Google Business Profile (owner decision; lead generation ineligible), Apple Business (new locations verified by documents such as a business license or utility bill: Apple support and third-party guides), Foursquare (free route is a postcard, otherwise a fee: third-party guides, conflicting), Angi/HomeAdvisor (paid), BuildZoom (tied to contractor license records), eLocal and HomeYou (pay per lead/call), Judy's Book (paid), n49 (Canada), Opendi (no US site), Roofer911 (a roofer's site), RoofersCoffeeShop (no free listing found), CallUpContact and Yelu (parked domains), AmericanTowns (winding down), MapQuest (no free route found), Directory-Free and Crunchbase (not local), Insider Pages (no add page), Fixr (no free profile found).
 
 ## Open
-- **Business email: `info@roofing-bloomingtonil.com`** (owner, 2026-12-19). To be created as a Namecheap email forward to the owner's inbox (MX records already present); owner sends a test before the VA starts.
+- **Business email: `contact@roofing-bloomingtonil.com`** (owner, 2026-12-20; replaced info@, chosen 2026-12-19). Forwarded through Mailgun to the owner and the VA; see [email.md](email.md). Owner sends a test before the VA starts.
 - Verification calls and texts reach the call tracking line (recording notice plays first); the VA must coordinate with the owner for codes.
 - Directory policies on lead-generation businesses and shared or virtual addresses vary; a listing can be removed if a directory decides the business doesn't qualify. Not checked per directory.
 - When social profiles exist, add their URLs to the schema as `sameAs` (theme change, Claude).
