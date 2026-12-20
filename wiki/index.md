@@ -13,5 +13,6 @@ The wiki is Claude's memory and instructions for this build. Read this first, th
 - [theme.md](theme.md): the Blocksy child theme, its files, prefix, logo, favicon and brand colors
 - [deploy.md](deploy.md): the deploy script, the change loop, test run, GitHub
 - [launch.md](launch.md): pre-launch inspection (ten checks, 2026-12-19), the ship list (Namecheap DNS to Kinsta, sitemap, Brave) and after-launch checks
+- [citations.md](citations.md): citation spreadsheet for the VA (46 free directories, no address verification), NAP and canonical values, what was left out and why
 - [hosting.md](hosting.md): Kinsta hosting, the domain roofing-bloomingtonil.com (Namecheap), the other spelling to avoid
 - [log.md](log.md): every change, dated
