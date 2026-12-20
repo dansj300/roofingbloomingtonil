@@ -40,3 +40,20 @@ Claude re-runs the full inspection on the real domain: noindex header gone, http
 - `SITE_URL` in `.env` now points at the real domain. Certificate valid (curl verify OK).
 - **Not done: the domain is not primary yet.** WordPress still treats the temporary Kinsta address as its home: every http, www and root address 301s to the temporary address. Canonicals, `robots.txt` and the sitemap still name it. Fix (owner, MyKinsta): Domains, then ⋮, then Make primary domain, then clear cache. Re-check after.
 - Slip: one check printed the temporary address before masking. From here on, inspection output masks `*.kinsta.cloud`.
+
+## LIVE on the real domain, 2026-12-19
+Owner made roofing-bloomingtonil.com primary in MyKinsta, kept Force HTTPS on and cleared the cache. Claude re-ran the full inspection on the real domain. **All ten checks pass.**
+- Every http, www and www+https address 301s in one step to `https://roofing-bloomingtonil.com/...`; `/sitemap.xml` 301s to `/wp-sitemap.xml`; unknown addresses 404; the leftover "Hello world!" address 301s home.
+- The noindex header is gone; no noindex meta tag. No page mentions the temporary Kinsta address (0 references across 15 pages). Canonicals, `robots.txt`, the sitemap (15 pages, all on the real domain) and the schema all use the real domain.
+- 35 internal addresses (pages, CSS, JS, images) all 200. 15 unique titles of 36 to 53 characters, one H1 each. One phone number, 75 tap-to-call links to `+13092503740`. Zero placeholder hits. 13 images with alt text. No http:// resources.
+- Mobile (375 px, real domain): nothing overflows, menu opens with 12 links, one tel link, no broken images.
+- Speed: first byte 0.07 to 0.16 s, Brotli, Kinsta cache HIT, 15 to 19 kB of HTML.
+- Schema: 15 of 15 valid, zero drift.
+- DNS: 162.159.134.42 for root and www; Namecheap email forwarding records (5 MX, SPF) intact.
+
+### Left for the owner after launch
+- Submit `https://roofing-bloomingtonil.com/wp-sitemap.xml` in Bing Webmaster Tools, and in Google Search Console unless the owner uses Omega Indexer as on Harrisburg.
+- Submit `https://roofing-bloomingtonil.com/` at https://search.brave.com/submit-url.
+- Send a test through the Contact form on the real domain and confirm the entry and the email.
+- Tap the number on a real phone.
+- Still open: call-tracking/recording disclosure in the Privacy Policy (Illinois all-party consent, 720 ILCS 5/14-2), if calls are recorded.
