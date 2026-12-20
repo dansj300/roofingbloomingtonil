@@ -34,3 +34,9 @@ Domain DNS is Namecheap BasicDNS (nameservers dns1/dns2.registrar-servers.com), 
 
 ## After the domain points at Kinsta
 Claude re-runs the full inspection on the real domain: noindex header gone, http and www redirect in one step, no temporary-address references, canonical, sitemap and schema on the real domain, email-forwarding records intact. Owner: a test through the Contact form on the real domain (confirm the entry and the email), tap the number on a real phone.
+
+## Go-live check, 2026-12-19 (owner said "live")
+- DNS: done. Public DNS (1.1.1.1, 8.8.8.8) answers 162.159.134.42 for the root and www. Namecheap email forwarding (5 MX, SPF) intact. No `_acme-challenge` record, which Quick setup doesn't need.
+- `SITE_URL` in `.env` now points at the real domain. Certificate valid (curl verify OK).
+- **Not done: the domain is not primary yet.** WordPress still treats the temporary Kinsta address as its home: every http, www and root address 301s to the temporary address. Canonicals, `robots.txt` and the sitemap still name it. Fix (owner, MyKinsta): Domains, then ⋮, then Make primary domain, then clear cache. Re-check after.
+- Slip: one check printed the temporary address before masking. From here on, inspection output masks `*.kinsta.cloud`.
