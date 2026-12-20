@@ -56,4 +56,4 @@ Owner made roofing-bloomingtonil.com primary in MyKinsta, kept Force HTTPS on an
 - Submit `https://roofing-bloomingtonil.com/` at https://search.brave.com/submit-url.
 - Send a test through the Contact form on the real domain and confirm the entry and the email.
 - Tap the number on a real phone.
-- Call recording: owner confirmed 2026-12-19 that calls are recorded. Footer notice live; Privacy Policy wording handed to the owner; caller announcement to be confirmed at the provider. See business.md.
+- Call recording: owner confirmed 2026-12-19 that calls are recorded. Footer notice live; Privacy Policy updated and verified live 2026-12-19; caller announcement is the owner's setting at the provider. See business.md.
