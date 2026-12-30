@@ -324,3 +324,41 @@ function br_resource_hints( $urls, $relation_type ) {
 	return $urls;
 }
 add_filter( 'wp_resource_hints', 'br_resource_hints', 10, 2 );
+
+// Outbound links on the Home page, under the towns list. One entry per site, one line each.
+// 'lead' is the bold opening, 'before' runs up to the link. Add an entry here and deploy; no page re-paste.
+function br_outbound_links() {
+	return array(
+		array(
+			'lead'   => 'Need concrete work too?',
+			'before' => 'For a driveway, patio or foundation in Bloomington, IL, see',
+			'text'   => 'Bloomington Concrete',
+			'url'    => 'https://bloomingtonilconcrete.com/',
+		),
+	);
+}
+
+function br_outbound_lines( $content ) {
+	if ( ! is_front_page() || ! in_the_loop() || ! is_main_query() ) {
+		return $content;
+	}
+	$marker = 'All roofing service areas near Bloomington, IL</a></li>';
+	$at     = strpos( $content, $marker );
+	$end    = false === $at ? false : strpos( $content, '</ul>', $at );
+	if ( false === $end ) {
+		return $content;
+	}
+	$lines = '';
+	foreach ( br_outbound_links() as $l ) {
+		$lines .= sprintf(
+			'<p class="br-outside"><strong>%s</strong> %s <a href="%s">%s</a>.</p>',
+			esc_html( $l['lead'] ),
+			esc_html( $l['before'] ),
+			esc_url( $l['url'] ),
+			esc_html( $l['text'] )
+		);
+	}
+	$end += strlen( '</ul>' );
+	return substr( $content, 0, $end ) . $lines . substr( $content, $end );
+}
+add_filter( 'the_content', 'br_outbound_lines', 25 );
