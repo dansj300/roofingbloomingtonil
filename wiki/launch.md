@@ -57,3 +57,10 @@ Owner made roofing-bloomingtonil.com primary in MyKinsta, kept Force HTTPS on an
 - Send a test through the Contact form on the real domain and confirm the entry and the email.
 - Tap the number on a real phone.
 - Call recording: owner confirmed 2026-12-19 that calls are recorded. Footer notice live; Privacy Policy updated and verified live 2026-12-19; caller announcement is the owner's setting at the provider. See business.md.
+
+## Outbound links to other sites (Home page)
+- Built through the theme, never by re-pasting the page, as on the sister sites (Harrisburg and Metairie `wiki/launch.md`). `br_outbound_links()` in `functions.php` is the list (`lead`, `before`, `text`, `url`); `br_outbound_lines()` prints one line per entry on the front page only, right after the towns list in "Which towns near Bloomington, IL do you serve?". Marker: `All roofing service areas near Bloomington, IL</a></li>`; if that list item is ever reworded, the lines disappear until the marker is updated.
+- `pages/01-home.html` is unchanged, so live Home has one paragraph the file does not; page checks must allow for it.
+- **2026-12-30, first link (owner):** https://bloomingtonilconcrete.com/ (returns 200, no redirect). Line: "Need concrete work too? For a driveway, patio or foundation in Bloomington, IL, see Bloomington Concrete." The sister sites' "Outside our area?" wording does not fit a business in the same town. Plain link, no rel attribute, same tab, like the sister sites.
+- Name difference: the owner calls it "Bloomington Concrete"; the site calls itself "Bloomington IL Concrete" and says it is a referral site. The owner's name is used as the link text, and the line does not call it a contractor or recommend it.
+- It did not link back to this site when checked 2026-12-30. Google's spam policy names excessive link exchanges: https://developers.google.com/search/docs/essentials/spam-policies
